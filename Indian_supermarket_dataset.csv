@@ -1,0 +1,2001 @@
+Order ID,Order Date,Category,Product Name,Region,City,Segment,Sales,Profit,Quantity,Payment Mode,Ship Mode
+ORD00001,14-04-2024,Office Supplies,Pen,East,Ranchi,Home Office,4197.94,1724.16,12,UPI,First Class
+ORD00002,08-09-2025,Technology,Webcam,South,Bengaluru,Consumer,543.98,224.42,9,UPI,Standard
+ORD00003,12-06-2024,Office Supplies,Tape,South,Bengaluru,Home Office,6793.21,2640.68,1,Card,Second Class
+ORD00004,18-12-2024,Furniture,Desk,West,Pune,Home Office,1622.93,564.83,6,Card,Standard
+ORD00005,25-09-2025,Office Supplies,Calculator,East,Patna,Corporate,1274.12,487.64,11,UPI,Standard
+ORD00006,26-08-2024,Office Supplies,Pen,East,Ranchi,Consumer,3495.68,1343.2,2,Card,Second Class
+ORD00007,30-11-2025,Furniture,Cabinet,West,Pune,Home Office,5393.53,1250.92,12,Cash,First Class
+ORD00008,05-12-2025,Office Supplies,Paper,West,Mumbai,Home Office,6987.68,2739.32,11,Cash,First Class
+ORD00009,04-08-2024,Furniture,Chair,West,Mumbai,Home Office,12095.18,4106.73,2,UPI,Second Class
+ORD00010,28-07-2025,Technology,Tablet,South,Chennai,Home Office,6936.89,2733.47,4,Card,First Class
+ORD00011,20-05-2025,Office Supplies,Marker,South,Hyderabad,Consumer,3367.88,340.11,9,Cash,Standard
+ORD00012,25-06-2025,Technology,Keyboard,South,Chennai,Corporate,1046.56,363.53,8,UPI,Standard
+ORD00013,09-04-2025,Office Supplies,Pen,North,Chandigarh,Consumer,5168.61,1977.51,3,UPI,First Class
+ORD00014,16-10-2025,Furniture,Wardrobe,West,Ahmedabad,Home Office,13698.15,2079.28,5,UPI,Standard
+ORD00015,05-09-2025,Technology,Scanner,West,Ahmedabad,Corporate,14307.15,1874.61,1,Card,Standard
+ORD00016,28-03-2024,Technology,Scanner,North,Delhi,Home Office,963.08,143.3,2,Card,Standard
+ORD00017,24-06-2025,Office Supplies,Paper,West,Ahmedabad,Home Office,7181.71,2011.44,5,Card,Standard
+ORD00018,13-06-2025,Office Supplies,Stapler,North,Jaipur,Corporate,14927.73,3583.38,8,Cash,Standard
+ORD00019,08-01-2024,Technology,Monitor,North,Delhi,Consumer,8865.8,3616.84,4,UPI,First Class
+ORD00020,12-10-2024,Technology,Mouse,East,Kolkata,Home Office,12908.57,6088.42,4,Card,Standard
+ORD00021,06-04-2024,Office Supplies,Paper,South,Bengaluru,Consumer,11790.83,2086.99,4,UPI,Second Class
+ORD00022,23-10-2025,Furniture,Bed,South,Hyderabad,Consumer,12971.17,6204.52,11,Cash,Second Class
+ORD00023,08-03-2025,Office Supplies,Envelope,East,Kolkata,Consumer,2954.69,843.52,3,Card,Second Class
+ORD00024,16-01-2024,Technology,Monitor,South,Chennai,Consumer,1558.84,372.78,9,Cash,Standard
+ORD00025,23-01-2025,Furniture,Stool,South,Bengaluru,Consumer,12983.29,1804.97,3,Card,Second Class
+ORD00026,08-11-2025,Furniture,Sofa,South,Chennai,Home Office,14364.03,1462.7,9,Card,Standard
+ORD00027,17-11-2024,Technology,Printer,West,Mumbai,Consumer,8729.79,2471.59,12,Cash,First Class
+ORD00028,11-03-2024,Furniture,Wardrobe,West,Mumbai,Home Office,14415.61,6745.86,3,Cash,First Class
+ORD00029,24-03-2024,Technology,Phone,East,Ranchi,Corporate,3768.61,988.1,10,UPI,First Class
+ORD00030,28-09-2024,Office Supplies,Tape,North,Jaipur,Corporate,3143.46,671.2,4,Cash,First Class
+ORD00031,14-04-2025,Office Supplies,File Folder,South,Hyderabad,Home Office,13942.37,1752.64,1,UPI,Standard
+ORD00032,07-09-2024,Technology,Router,West,Ahmedabad,Corporate,4051.49,513.31,2,Card,Standard
+ORD00033,09-01-2024,Furniture,Wardrobe,North,Chandigarh,Home Office,14759.41,2614.78,9,UPI,Second Class
+ORD00034,08-06-2024,Office Supplies,Pen,West,Pune,Corporate,1819.89,832.03,9,Card,First Class
+ORD00035,14-09-2024,Technology,Scanner,West,Ahmedabad,Consumer,9550.15,3766.64,8,Cash,First Class
+ORD00036,14-06-2024,Furniture,Sofa,East,Kolkata,Home Office,5069.99,2269.69,5,Card,First Class
+ORD00037,12-07-2025,Office Supplies,Marker,East,Kolkata,Consumer,1221.13,179.21,3,Card,First Class
+ORD00038,01-01-2025,Office Supplies,Paper,South,Bengaluru,Consumer,723.25,256.13,1,UPI,Standard
+ORD00039,07-06-2024,Office Supplies,Pen,North,Chandigarh,Consumer,13273.61,4479.17,10,Cash,Standard
+ORD00040,16-11-2025,Furniture,Chair,West,Ahmedabad,Home Office,13874.86,2595.23,7,Cash,Second Class
+ORD00041,24-12-2024,Technology,Monitor,South,Bengaluru,Corporate,12893.04,5299.38,8,Cash,Standard
+ORD00042,25-12-2024,Technology,Mouse,South,Hyderabad,Home Office,4251.19,2007.55,5,UPI,Second Class
+ORD00043,17-08-2025,Office Supplies,Tape,North,Delhi,Corporate,1818.59,203.39,3,Cash,Standard
+ORD00044,28-04-2024,Office Supplies,Marker,North,Chandigarh,Corporate,11817.78,3846.01,9,UPI,Standard
+ORD00045,17-11-2025,Furniture,Chair,South,Bengaluru,Consumer,7846.81,1391.99,11,Card,Second Class
+ORD00046,03-06-2025,Technology,Scanner,North,Chandigarh,Corporate,12735.43,2701.16,5,UPI,Second Class
+ORD00047,24-11-2025,Furniture,Bed,North,Chandigarh,Home Office,1996.59,662.51,7,Cash,First Class
+ORD00048,16-03-2025,Office Supplies,File Folder,South,Chennai,Home Office,12522.51,4739.14,4,UPI,First Class
+ORD00049,22-06-2024,Furniture,Stool,South,Hyderabad,Home Office,10166.85,3004.61,12,Cash,Second Class
+ORD00050,13-11-2024,Office Supplies,Clipboard,North,Delhi,Consumer,12294.51,2453.3,11,Cash,Standard
+ORD00051,28-02-2025,Technology,Laptop,West,Pune,Home Office,9207.98,1773.5,8,UPI,Standard
+ORD00052,19-04-2024,Office Supplies,Marker,South,Hyderabad,Corporate,3735.37,887.44,1,Cash,Standard
+ORD00053,12-04-2025,Office Supplies,Tape,South,Bengaluru,Consumer,8405.35,1118.01,2,Card,First Class
+ORD00054,12-03-2025,Office Supplies,Tape,North,Jaipur,Home Office,9228.52,1959.13,9,Card,Standard
+ORD00055,17-06-2025,Office Supplies,Calculator,South,Hyderabad,Corporate,11301.47,1854.06,5,UPI,Standard
+ORD00056,07-07-2025,Furniture,Stool,East,Ranchi,Consumer,4357.35,1705.09,6,Cash,Standard
+ORD00057,09-07-2025,Technology,Phone,West,Ahmedabad,Corporate,3287.9,1098.33,6,Card,Standard
+ORD00058,24-01-2025,Technology,Phone,South,Chennai,Corporate,14196.32,6987.25,10,Cash,Second Class
+ORD00059,13-08-2024,Furniture,Bed,South,Chennai,Corporate,11237.98,3164.02,10,Cash,Second Class
+ORD00060,18-06-2024,Furniture,Stool,East,Patna,Corporate,5108.33,1166.45,7,Cash,First Class
+ORD00061,14-03-2025,Office Supplies,Notebook,South,Chennai,Consumer,8509.44,4162.47,11,Card,Standard
+ORD00062,11-10-2024,Technology,Printer,South,Hyderabad,Corporate,3253.74,1201.48,7,Card,Standard
+ORD00063,11-02-2024,Furniture,Chair,East,Patna,Consumer,3440.91,1626.01,11,Cash,Standard
+ORD00064,11-08-2024,Technology,Webcam,West,Mumbai,Corporate,1980.69,459.95,10,UPI,Second Class
+ORD00065,15-11-2024,Furniture,Desk,East,Kolkata,Home Office,14474.34,6611.31,1,UPI,Second Class
+ORD00066,14-12-2025,Furniture,Bookcase,East,Ranchi,Corporate,10390.15,2588.22,2,UPI,First Class
+ORD00067,02-06-2025,Technology,Webcam,East,Patna,Home Office,8037.9,1892.05,2,Card,Standard
+ORD00068,25-12-2025,Furniture,Stool,East,Patna,Consumer,14415.73,3542.9,8,Card,Standard
+ORD00069,21-04-2025,Office Supplies,Tape,North,Chandigarh,Corporate,12142.17,3457.25,8,UPI,First Class
+ORD00070,06-08-2025,Furniture,Cabinet,West,Mumbai,Home Office,4256.03,1360.56,8,UPI,Second Class
+ORD00071,14-12-2024,Furniture,Chair,South,Hyderabad,Corporate,2809.41,1166.33,5,UPI,First Class
+ORD00072,20-02-2025,Furniture,Wardrobe,East,Ranchi,Corporate,14226.13,6625.89,12,UPI,Standard
+ORD00073,18-02-2025,Office Supplies,Calculator,South,Hyderabad,Home Office,11914.7,5513.87,4,Cash,Second Class
+ORD00074,17-07-2025,Office Supplies,Clipboard,North,Jaipur,Corporate,8346.75,3025.67,12,Card,First Class
+ORD00075,02-05-2024,Furniture,Sofa,North,Jaipur,Home Office,3535.02,747.61,6,UPI,First Class
+ORD00076,03-09-2025,Technology,Mouse,West,Ahmedabad,Corporate,7314.56,1537.27,9,Cash,Standard
+ORD00077,07-10-2024,Furniture,Bookcase,North,Delhi,Consumer,4603.79,998.07,3,Cash,First Class
+ORD00078,05-05-2025,Furniture,Desk,South,Bengaluru,Corporate,13103.52,3542.86,8,Card,Standard
+ORD00079,13-08-2025,Technology,Printer,South,Bengaluru,Home Office,12349.52,4195.34,2,UPI,Standard
+ORD00080,12-09-2025,Technology,Keyboard,North,Delhi,Home Office,14909.38,6748.27,7,UPI,Standard
+ORD00081,08-11-2024,Office Supplies,Marker,South,Hyderabad,Home Office,4530.56,1198.74,7,UPI,Standard
+ORD00082,02-09-2024,Office Supplies,Pen,West,Ahmedabad,Consumer,3244.28,765.09,3,UPI,Standard
+ORD00083,25-08-2024,Technology,Laptop,South,Hyderabad,Corporate,10371.63,3236.31,1,UPI,Second Class
+ORD00084,26-08-2025,Office Supplies,Calculator,East,Ranchi,Home Office,3578.01,1410.37,11,Cash,Second Class
+ORD00085,14-03-2024,Technology,Router,West,Ahmedabad,Consumer,2319.94,913.47,3,Cash,Second Class
+ORD00086,16-02-2025,Office Supplies,Clipboard,North,Jaipur,Corporate,1952.87,438.48,12,UPI,First Class
+ORD00087,10-09-2025,Furniture,Stool,East,Ranchi,Corporate,693.93,227.05,6,Cash,Standard
+ORD00088,26-04-2025,Technology,Webcam,East,Ranchi,Home Office,12339.18,3325.42,3,UPI,Second Class
+ORD00089,22-12-2024,Furniture,Desk,South,Chennai,Corporate,12232.25,1374.63,8,Card,Second Class
+ORD00090,14-02-2025,Office Supplies,Pen,West,Pune,Home Office,6233.51,1881.35,11,Cash,Second Class
+ORD00091,02-01-2024,Technology,Scanner,North,Jaipur,Home Office,1827.23,348.97,9,UPI,Second Class
+ORD00092,28-03-2025,Furniture,Chair,West,Ahmedabad,Consumer,5490.51,1083.95,11,Cash,Second Class
+ORD00093,07-10-2025,Office Supplies,Paper,North,Jaipur,Home Office,13224.61,4048.26,1,Cash,First Class
+ORD00094,17-04-2025,Technology,Printer,East,Ranchi,Consumer,6179.06,2534.15,2,UPI,Standard
+ORD00095,12-04-2025,Furniture,Sofa,North,Jaipur,Home Office,12537.39,1352.81,4,Cash,Second Class
+ORD00096,14-12-2024,Technology,Webcam,West,Mumbai,Home Office,4216.09,775.75,7,Card,Standard
+ORD00097,19-07-2025,Furniture,Sofa,South,Bengaluru,Home Office,6753.56,2068.37,6,Card,Second Class
+ORD00098,14-02-2024,Furniture,Bookcase,West,Ahmedabad,Corporate,5806.27,915.04,7,UPI,Second Class
+ORD00099,22-05-2025,Office Supplies,Marker,South,Chennai,Consumer,11906.67,2847.98,3,Cash,First Class
+ORD00100,27-05-2024,Office Supplies,Envelope,East,Patna,Corporate,1585.7,215.38,1,UPI,Standard
+ORD00101,02-12-2024,Technology,Tablet,North,Jaipur,Home Office,9386.57,3200.88,2,UPI,Second Class
+ORD00102,20-08-2024,Furniture,Stool,East,Ranchi,Home Office,1119.47,277.11,5,Cash,Second Class
+ORD00103,28-11-2024,Technology,Monitor,South,Bengaluru,Consumer,10440.62,1447.39,1,Card,Second Class
+ORD00104,23-06-2024,Furniture,Bed,West,Mumbai,Consumer,8014.38,2192.96,3,Cash,First Class
+ORD00105,15-10-2025,Furniture,Dining Table,West,Pune,Corporate,13701.15,6066.22,8,Card,Second Class
+ORD00106,19-12-2024,Office Supplies,Notebook,South,Hyderabad,Home Office,10196.4,4453.89,8,Card,First Class
+ORD00107,19-04-2024,Furniture,Sofa,South,Hyderabad,Consumer,3068.33,1062.02,8,Card,First Class
+ORD00108,09-02-2025,Furniture,Dining Table,North,Chandigarh,Corporate,4498.94,489.58,11,Cash,First Class
+ORD00109,12-08-2024,Office Supplies,Notebook,South,Hyderabad,Home Office,11658.54,4756.13,6,Cash,First Class
+ORD00110,04-02-2024,Furniture,Desk,East,Ranchi,Home Office,9730.48,3662.81,8,Card,First Class
+ORD00111,06-07-2025,Technology,Monitor,North,Jaipur,Corporate,11237.46,4829.23,3,UPI,First Class
+ORD00112,27-04-2024,Furniture,Desk,North,Jaipur,Corporate,14514.02,5543.53,6,Cash,Standard
+ORD00113,06-05-2024,Technology,Phone,North,Delhi,Corporate,11881.16,5874.43,9,Card,First Class
+ORD00114,27-04-2025,Office Supplies,File Folder,South,Chennai,Consumer,14110.35,6443.65,4,UPI,First Class
+ORD00115,05-11-2024,Furniture,Dining Table,West,Ahmedabad,Home Office,1041.93,177.61,12,Card,Standard
+ORD00116,04-07-2025,Technology,Laptop,East,Patna,Consumer,14939.32,6775.76,4,Card,Second Class
+ORD00117,01-11-2025,Furniture,Wardrobe,South,Chennai,Consumer,11159.81,4890.13,7,Card,First Class
+ORD00118,06-01-2025,Furniture,Sofa,East,Ranchi,Consumer,5620.9,1813.57,4,UPI,Second Class
+ORD00119,03-04-2024,Office Supplies,Envelope,East,Patna,Home Office,4210.63,474.61,8,Cash,First Class
+ORD00120,01-08-2025,Office Supplies,Clipboard,East,Kolkata,Consumer,11823.24,4759.71,3,Cash,First Class
+ORD00121,03-01-2024,Technology,Webcam,West,Mumbai,Corporate,4995.54,2202.92,10,Cash,Standard
+ORD00122,01-01-2025,Office Supplies,File Folder,West,Mumbai,Consumer,9949.76,4872.28,1,UPI,Second Class
+ORD00123,06-03-2024,Technology,Keyboard,North,Delhi,Corporate,1988.7,659.48,2,Card,Second Class
+ORD00124,05-11-2025,Office Supplies,Clipboard,East,Patna,Home Office,7607.2,926.81,1,Card,Second Class
+ORD00125,17-05-2025,Office Supplies,Notebook,East,Patna,Home Office,12724.75,4192.68,2,Card,Standard
+ORD00126,15-07-2025,Technology,Scanner,West,Mumbai,Home Office,1980.25,495.6,10,Card,Second Class
+ORD00127,27-04-2024,Office Supplies,Tape,North,Jaipur,Home Office,7632.71,2502.92,12,UPI,First Class
+ORD00128,12-02-2025,Office Supplies,Stapler,South,Hyderabad,Corporate,13332.56,4459.4,8,UPI,Standard
+ORD00129,30-04-2025,Furniture,Bed,North,Chandigarh,Consumer,3897.86,462.14,11,Cash,Standard
+ORD00130,02-03-2024,Technology,Phone,East,Ranchi,Home Office,11108.06,1947.16,9,UPI,First Class
+ORD00131,22-02-2024,Furniture,Table,South,Hyderabad,Corporate,13116.75,1620.55,7,UPI,Second Class
+ORD00132,24-12-2024,Furniture,Table,West,Mumbai,Home Office,9885.37,4055.99,2,Card,Standard
+ORD00133,20-09-2025,Furniture,Dining Table,West,Pune,Home Office,12692.81,1398.51,10,UPI,First Class
+ORD00134,13-12-2024,Technology,Webcam,North,Delhi,Corporate,2788.2,610.39,5,Cash,Standard
+ORD00135,03-04-2024,Technology,Webcam,South,Bengaluru,Home Office,2213.93,546.25,1,UPI,Standard
+ORD00136,04-08-2025,Furniture,Bed,South,Hyderabad,Home Office,2445.4,917.87,6,Cash,Standard
+ORD00137,12-05-2025,Technology,Keyboard,East,Ranchi,Home Office,1315.56,424.6,7,Card,Second Class
+ORD00138,30-08-2025,Furniture,Bookcase,East,Patna,Corporate,6505.71,2515.77,11,UPI,First Class
+ORD00139,04-11-2024,Furniture,Chair,West,Pune,Consumer,14768.24,7060.51,4,Cash,Second Class
+ORD00140,24-01-2025,Furniture,Cabinet,East,Kolkata,Home Office,7511.04,2461.65,3,UPI,Standard
+ORD00141,20-01-2024,Office Supplies,Tape,North,Delhi,Corporate,6016.36,1222.42,7,Cash,Second Class
+ORD00142,22-01-2024,Office Supplies,Marker,South,Chennai,Corporate,9638.11,3702.9,7,Cash,First Class
+ORD00143,14-02-2025,Furniture,Cabinet,East,Patna,Home Office,12682.82,5107.03,10,Cash,Second Class
+ORD00144,26-04-2024,Furniture,Cabinet,West,Pune,Home Office,11708.86,5496.7,11,UPI,Standard
+ORD00145,08-09-2025,Furniture,Cabinet,West,Mumbai,Consumer,1631.79,648.82,3,UPI,Standard
+ORD00146,20-10-2025,Technology,Tablet,South,Chennai,Home Office,11422.17,3660.1,10,UPI,Second Class
+ORD00147,08-10-2024,Office Supplies,Envelope,West,Pune,Home Office,1117.47,361.07,5,Cash,Second Class
+ORD00148,19-03-2024,Office Supplies,Pen,North,Jaipur,Home Office,6833.52,3261.26,5,Cash,First Class
+ORD00149,12-02-2024,Office Supplies,Tape,South,Hyderabad,Corporate,8746.91,1034.82,12,UPI,First Class
+ORD00150,17-12-2024,Technology,Scanner,South,Chennai,Home Office,2347.83,1115.81,2,Cash,First Class
+ORD00151,19-06-2025,Office Supplies,Paper,East,Kolkata,Home Office,10643.56,1102.73,9,Cash,Second Class
+ORD00152,08-10-2025,Furniture,Sofa,South,Hyderabad,Home Office,11639.53,2658.94,1,Card,Standard
+ORD00153,02-06-2024,Furniture,Table,South,Hyderabad,Corporate,3854.74,614.34,10,Cash,First Class
+ORD00154,12-05-2024,Office Supplies,Paper,North,Jaipur,Home Office,14518.68,3202.94,7,UPI,Standard
+ORD00155,20-12-2025,Furniture,Wardrobe,South,Chennai,Home Office,11895.76,2078.5,11,UPI,First Class
+ORD00156,15-12-2024,Technology,Phone,North,Delhi,Corporate,5502.71,2354.58,4,Cash,Standard
+ORD00157,23-06-2025,Technology,Keyboard,East,Patna,Consumer,12681.98,5827.92,9,UPI,Second Class
+ORD00158,18-06-2024,Office Supplies,Paper,South,Bengaluru,Home Office,2517.48,421.58,10,Card,Standard
+ORD00159,27-08-2024,Furniture,Cabinet,West,Pune,Home Office,9197.87,1830.78,8,Cash,Second Class
+ORD00160,15-10-2024,Furniture,Bookcase,North,Chandigarh,Corporate,14212.24,1509.68,8,UPI,First Class
+ORD00161,07-05-2025,Furniture,Desk,West,Ahmedabad,Corporate,2162.14,864.85,11,UPI,Standard
+ORD00162,09-06-2025,Office Supplies,Tape,East,Patna,Consumer,1349.74,588.32,8,Card,Standard
+ORD00163,29-08-2024,Technology,Tablet,North,Delhi,Corporate,6281.96,2144.78,6,Cash,Second Class
+ORD00164,20-05-2024,Technology,Laptop,North,Delhi,Consumer,12603.73,3025.09,3,Card,Second Class
+ORD00165,19-09-2024,Office Supplies,Paper,South,Hyderabad,Consumer,9268.69,1275.9,1,Cash,First Class
+ORD00166,18-02-2024,Office Supplies,Clipboard,South,Bengaluru,Consumer,11664.97,4723.66,2,Card,First Class
+ORD00167,17-01-2024,Office Supplies,Calculator,East,Kolkata,Home Office,12566.65,3770.85,9,UPI,First Class
+ORD00168,02-03-2025,Technology,Keyboard,North,Jaipur,Consumer,123.31,44.25,10,UPI,First Class
+ORD00169,21-07-2025,Technology,Router,North,Delhi,Consumer,14305.71,4039.46,9,Card,Second Class
+ORD00170,19-12-2024,Technology,Phone,North,Jaipur,Consumer,11235.02,4012.73,2,UPI,First Class
+ORD00171,28-06-2024,Office Supplies,Pen,North,Delhi,Home Office,760.6,214.18,11,Card,First Class
+ORD00172,27-10-2024,Furniture,Desk,West,Mumbai,Consumer,10769.07,1319.84,1,Cash,Standard
+ORD00173,16-09-2024,Technology,Scanner,North,Chandigarh,Consumer,6033.54,1048.86,8,UPI,Standard
+ORD00174,23-03-2025,Furniture,Cabinet,East,Ranchi,Corporate,5045.68,2271.62,6,UPI,Second Class
+ORD00175,30-09-2024,Furniture,Cabinet,West,Pune,Consumer,10411.82,3676.01,9,UPI,Second Class
+ORD00176,07-11-2025,Technology,Phone,West,Ahmedabad,Corporate,4477.12,2054.82,6,Card,Second Class
+ORD00177,27-12-2024,Office Supplies,Marker,West,Ahmedabad,Home Office,6714.23,2156.26,12,Card,Second Class
+ORD00178,26-11-2025,Office Supplies,Notebook,East,Ranchi,Consumer,9598.94,3404.51,12,Cash,Standard
+ORD00179,05-01-2025,Office Supplies,Calculator,East,Kolkata,Corporate,1101.78,207.79,6,UPI,Standard
+ORD00180,20-05-2024,Office Supplies,Paper,South,Hyderabad,Home Office,5643.0,1099.07,10,Card,Second Class
+ORD00181,31-01-2025,Furniture,Sofa,West,Mumbai,Home Office,486.11,206.88,9,Cash,Second Class
+ORD00182,23-07-2024,Furniture,Stool,West,Ahmedabad,Consumer,4355.1,581.01,8,Cash,Standard
+ORD00183,14-11-2025,Furniture,Desk,South,Bengaluru,Corporate,12176.65,1375.66,6,UPI,Standard
+ORD00184,15-10-2025,Office Supplies,Tape,North,Jaipur,Consumer,12785.29,2752.37,12,Card,First Class
+ORD00185,21-07-2025,Technology,Monitor,West,Mumbai,Home Office,3627.37,1096.88,6,Card,Second Class
+ORD00186,05-05-2025,Office Supplies,Paper,East,Kolkata,Home Office,4708.43,471.61,12,Card,Second Class
+ORD00187,13-06-2025,Office Supplies,Pen,West,Pune,Corporate,9670.84,3094.77,11,Cash,First Class
+ORD00188,07-05-2024,Office Supplies,Clipboard,West,Mumbai,Home Office,6546.01,888.39,1,Cash,Second Class
+ORD00189,17-10-2024,Technology,Keyboard,North,Chandigarh,Consumer,3459.51,418.62,9,Card,Standard
+ORD00190,29-05-2025,Office Supplies,Tape,North,Delhi,Home Office,9412.83,2393.01,2,Cash,First Class
+ORD00191,31-07-2025,Office Supplies,Paper,West,Ahmedabad,Consumer,9404.74,1309.14,6,Cash,Standard
+ORD00192,16-10-2025,Technology,Webcam,North,Chandigarh,Consumer,3241.04,878.79,10,Card,First Class
+ORD00193,31-10-2024,Office Supplies,File Folder,North,Jaipur,Corporate,3748.68,663.74,7,Cash,First Class
+ORD00194,27-05-2024,Technology,Keyboard,South,Hyderabad,Corporate,7315.34,3060.67,10,UPI,Second Class
+ORD00195,22-11-2024,Office Supplies,Envelope,South,Bengaluru,Consumer,11433.91,3361.66,2,Card,Standard
+ORD00196,22-09-2025,Furniture,Stool,West,Mumbai,Corporate,1542.49,592.19,7,Cash,Standard
+ORD00197,23-04-2025,Furniture,Dining Table,North,Delhi,Corporate,11470.51,3449.11,9,Card,Second Class
+ORD00198,27-12-2024,Technology,Monitor,South,Chennai,Consumer,6912.74,2790.73,10,Cash,Second Class
+ORD00199,17-05-2024,Furniture,Dining Table,South,Hyderabad,Corporate,8096.69,1304.63,7,UPI,Second Class
+ORD00200,20-07-2025,Furniture,Cabinet,East,Patna,Corporate,862.25,237.35,6,Cash,Second Class
+ORD00201,07-02-2025,Office Supplies,Calculator,North,Chandigarh,Corporate,10237.94,4632.42,2,Card,First Class
+ORD00202,09-02-2024,Furniture,Desk,West,Ahmedabad,Consumer,7685.93,2305.54,1,UPI,Second Class
+ORD00203,19-09-2025,Furniture,Wardrobe,South,Bengaluru,Corporate,9133.28,2683.34,6,Cash,Second Class
+ORD00204,30-07-2025,Office Supplies,File Folder,North,Chandigarh,Corporate,12441.51,3571.51,12,Card,Standard
+ORD00205,05-12-2025,Furniture,Cabinet,East,Patna,Home Office,8797.16,1594.91,12,Cash,First Class
+ORD00206,06-10-2025,Furniture,Sofa,West,Ahmedabad,Home Office,865.19,266.32,9,UPI,Second Class
+ORD00207,27-03-2025,Technology,Mouse,East,Ranchi,Corporate,14228.26,6488.68,1,Card,Standard
+ORD00208,04-03-2024,Furniture,Bookcase,South,Chennai,Home Office,11647.09,1534.99,12,Cash,First Class
+ORD00209,15-04-2025,Technology,Router,North,Chandigarh,Home Office,7227.73,2524.43,3,Card,First Class
+ORD00210,18-08-2024,Furniture,Sofa,South,Bengaluru,Corporate,14364.33,5579.07,5,Card,First Class
+ORD00211,07-10-2024,Technology,Tablet,North,Jaipur,Corporate,5297.17,670.2,12,Cash,First Class
+ORD00212,24-10-2024,Office Supplies,Tape,South,Hyderabad,Consumer,12293.82,1452.59,3,Card,First Class
+ORD00213,05-07-2025,Technology,Scanner,South,Chennai,Corporate,3921.02,1209.12,4,UPI,First Class
+ORD00214,16-11-2025,Furniture,Desk,East,Ranchi,Home Office,11139.28,4503.47,1,Cash,First Class
+ORD00215,20-05-2024,Technology,Laptop,East,Patna,Consumer,5021.37,1561.84,11,UPI,Standard
+ORD00216,19-10-2024,Furniture,Stool,South,Chennai,Home Office,3071.89,351.53,6,Cash,Standard
+ORD00217,28-06-2024,Office Supplies,Clipboard,West,Ahmedabad,Corporate,11106.43,1775.55,1,Cash,Standard
+ORD00218,10-01-2024,Furniture,Stool,West,Ahmedabad,Corporate,14435.76,1870.65,1,UPI,First Class
+ORD00219,17-05-2024,Technology,Scanner,North,Jaipur,Home Office,14837.58,4194.28,8,Card,Second Class
+ORD00220,09-07-2024,Technology,Monitor,North,Delhi,Consumer,10993.68,2646.02,12,UPI,Second Class
+ORD00221,13-03-2025,Furniture,Dining Table,West,Mumbai,Home Office,9203.22,2250.28,7,Card,Standard
+ORD00222,24-09-2024,Furniture,Table,West,Mumbai,Corporate,7214.07,906.59,1,Cash,Second Class
+ORD00223,03-01-2025,Furniture,Cabinet,North,Chandigarh,Home Office,10870.95,5385.75,11,Cash,Standard
+ORD00224,14-11-2024,Office Supplies,Pen,South,Hyderabad,Home Office,2479.78,559.37,12,Cash,First Class
+ORD00225,12-09-2025,Furniture,Cabinet,West,Mumbai,Corporate,14364.67,4434.76,8,Card,First Class
+ORD00226,22-06-2025,Office Supplies,Calculator,West,Mumbai,Corporate,10237.09,2678.78,2,UPI,First Class
+ORD00227,09-08-2025,Furniture,Table,East,Kolkata,Home Office,12448.73,1728.44,4,Cash,Standard
+ORD00228,03-04-2024,Furniture,Wardrobe,South,Bengaluru,Home Office,10236.4,2182.74,8,Card,Standard
+ORD00229,11-11-2024,Furniture,Desk,South,Hyderabad,Home Office,8502.28,2350.72,11,Cash,Second Class
+ORD00230,06-03-2024,Furniture,Chair,West,Ahmedabad,Home Office,1188.14,392.71,12,Cash,Standard
+ORD00231,23-10-2025,Furniture,Chair,North,Jaipur,Corporate,2781.72,1240.17,11,Card,Second Class
+ORD00232,16-05-2024,Furniture,Bed,South,Bengaluru,Home Office,10272.68,2416.99,9,Card,Standard
+ORD00233,24-01-2024,Technology,Router,South,Chennai,Corporate,1997.47,216.75,1,Card,First Class
+ORD00234,20-12-2024,Office Supplies,Tape,South,Chennai,Consumer,5751.22,2347.27,8,Card,Standard
+ORD00235,03-09-2024,Office Supplies,Pen,East,Ranchi,Consumer,6346.68,1228.58,1,Cash,Standard
+ORD00236,15-02-2024,Office Supplies,Notebook,South,Chennai,Corporate,10113.15,1528.25,4,Card,Standard
+ORD00237,12-08-2025,Office Supplies,Stapler,East,Kolkata,Corporate,7608.05,2923.73,12,UPI,First Class
+ORD00238,14-08-2024,Office Supplies,Envelope,West,Pune,Corporate,13156.25,1390.9,9,Card,Second Class
+ORD00239,18-12-2024,Technology,Router,West,Ahmedabad,Home Office,10213.38,2835.84,1,UPI,Second Class
+ORD00240,29-04-2025,Office Supplies,Envelope,South,Hyderabad,Consumer,2323.34,811.81,9,Cash,Second Class
+ORD00241,26-06-2025,Office Supplies,Paper,South,Bengaluru,Consumer,8479.55,957.22,9,Card,Standard
+ORD00242,04-04-2024,Furniture,Bookcase,North,Chandigarh,Home Office,1278.15,409.12,6,UPI,Standard
+ORD00243,11-07-2024,Technology,Printer,South,Chennai,Home Office,9114.04,4412.84,2,UPI,First Class
+ORD00244,04-08-2024,Office Supplies,Stapler,South,Bengaluru,Consumer,13055.16,4788.82,1,UPI,Standard
+ORD00245,19-07-2025,Office Supplies,Calculator,West,Ahmedabad,Corporate,9105.58,3807.91,4,Card,Second Class
+ORD00246,22-04-2025,Furniture,Wardrobe,North,Jaipur,Consumer,3997.27,1178.69,8,UPI,Second Class
+ORD00247,29-05-2024,Furniture,Bookcase,North,Jaipur,Consumer,6267.56,1723.52,4,Card,First Class
+ORD00248,06-08-2025,Office Supplies,Clipboard,South,Hyderabad,Consumer,2370.93,872.63,7,Card,First Class
+ORD00249,16-04-2025,Office Supplies,Envelope,North,Jaipur,Consumer,14500.97,3528.41,8,UPI,Second Class
+ORD00250,01-03-2024,Technology,Keyboard,South,Bengaluru,Home Office,13761.8,3896.59,11,Cash,Standard
+ORD00251,25-12-2025,Office Supplies,Notebook,East,Patna,Consumer,2148.62,532.25,2,Cash,Standard
+ORD00252,09-05-2025,Office Supplies,Calculator,North,Delhi,Home Office,9305.75,2171.01,10,Card,Standard
+ORD00253,20-10-2024,Technology,Router,South,Bengaluru,Consumer,349.22,73.73,9,UPI,First Class
+ORD00254,15-07-2024,Office Supplies,Marker,West,Mumbai,Home Office,13778.93,3999.28,4,UPI,Second Class
+ORD00255,06-09-2024,Furniture,Sofa,South,Bengaluru,Home Office,5658.47,1910.24,10,Cash,Second Class
+ORD00256,27-02-2024,Office Supplies,Pen,East,Kolkata,Home Office,6138.65,2143.2,8,Cash,First Class
+ORD00257,24-06-2025,Technology,Monitor,South,Hyderabad,Consumer,9709.12,3568.02,2,Cash,Standard
+ORD00258,10-07-2025,Office Supplies,Clipboard,South,Hyderabad,Home Office,793.77,373.28,5,UPI,Standard
+ORD00259,11-02-2025,Technology,Scanner,East,Kolkata,Consumer,8846.84,1761.39,12,Card,Standard
+ORD00260,23-05-2024,Office Supplies,Stapler,South,Chennai,Home Office,13458.23,4943.32,12,UPI,Standard
+ORD00261,11-09-2025,Office Supplies,Envelope,East,Kolkata,Home Office,6612.61,1087.97,6,UPI,Second Class
+ORD00262,18-03-2025,Furniture,Chair,North,Jaipur,Consumer,7409.99,2650.37,7,UPI,First Class
+ORD00263,25-03-2024,Office Supplies,Marker,East,Ranchi,Corporate,4501.15,1806.85,2,Cash,Second Class
+ORD00264,31-03-2025,Office Supplies,Paper,South,Hyderabad,Corporate,5474.43,2536.81,5,Card,Standard
+ORD00265,15-04-2024,Technology,Monitor,West,Pune,Consumer,6787.77,1887.71,7,Cash,Second Class
+ORD00266,26-07-2025,Office Supplies,Pen,North,Jaipur,Consumer,283.88,94.95,2,UPI,First Class
+ORD00267,05-03-2024,Technology,Phone,West,Mumbai,Consumer,4106.89,1612.52,3,Card,Second Class
+ORD00268,02-10-2025,Furniture,Sofa,South,Bengaluru,Corporate,5480.76,670.36,12,UPI,First Class
+ORD00269,27-09-2025,Technology,Tablet,East,Kolkata,Corporate,4639.4,558.91,6,Card,Second Class
+ORD00270,05-05-2025,Furniture,Bed,West,Pune,Corporate,4877.91,590.66,4,Cash,Second Class
+ORD00271,06-02-2025,Furniture,Sofa,South,Chennai,Corporate,11751.42,4343.86,5,Cash,First Class
+ORD00272,17-04-2025,Technology,Webcam,West,Ahmedabad,Home Office,11537.51,5644.54,12,Cash,Second Class
+ORD00273,15-09-2024,Furniture,Table,South,Chennai,Home Office,7539.62,1859.76,4,Cash,First Class
+ORD00274,01-07-2025,Furniture,Bed,East,Patna,Home Office,14861.44,4581.87,7,UPI,Second Class
+ORD00275,28-03-2024,Office Supplies,Notebook,North,Chandigarh,Consumer,13442.97,3834.44,11,Cash,First Class
+ORD00276,24-11-2025,Office Supplies,Envelope,West,Ahmedabad,Home Office,9228.9,2535.29,11,Card,Second Class
+ORD00277,25-07-2025,Furniture,Table,East,Kolkata,Home Office,3955.2,1169.67,9,UPI,First Class
+ORD00278,27-05-2025,Technology,Tablet,North,Jaipur,Consumer,6999.64,1597.16,12,Card,Standard
+ORD00279,25-05-2024,Furniture,Table,North,Jaipur,Corporate,13816.16,6433.61,12,Card,Second Class
+ORD00280,08-04-2025,Furniture,Bookcase,South,Hyderabad,Corporate,7194.82,2336.4,12,Cash,Second Class
+ORD00281,06-09-2024,Technology,Monitor,East,Patna,Home Office,9754.75,2235.25,3,Cash,First Class
+ORD00282,09-07-2024,Technology,Scanner,South,Hyderabad,Home Office,3554.65,1201.4,3,UPI,Second Class
+ORD00283,07-08-2024,Furniture,Chair,West,Pune,Consumer,8923.83,3073.95,12,Card,First Class
+ORD00284,26-04-2024,Technology,Webcam,East,Ranchi,Corporate,2885.7,1066.57,8,UPI,Second Class
+ORD00285,13-04-2025,Office Supplies,Envelope,South,Chennai,Home Office,5948.91,2702.63,6,Cash,First Class
+ORD00286,29-04-2024,Office Supplies,File Folder,East,Ranchi,Consumer,2095.82,949.1,5,Card,First Class
+ORD00287,09-07-2024,Technology,Router,South,Hyderabad,Corporate,8986.74,2427.12,7,UPI,First Class
+ORD00288,26-09-2025,Office Supplies,Paper,West,Pune,Consumer,4403.64,1872.25,8,Card,Standard
+ORD00289,22-02-2025,Furniture,Desk,West,Pune,Home Office,14461.05,4306.86,8,Card,Second Class
+ORD00290,26-10-2024,Office Supplies,Calculator,South,Bengaluru,Consumer,1331.79,649.46,4,Card,Standard
+ORD00291,16-07-2025,Office Supplies,File Folder,West,Pune,Home Office,8528.19,1628.72,8,Cash,First Class
+ORD00292,27-03-2025,Technology,Printer,North,Chandigarh,Home Office,12356.9,5972.78,12,Cash,Second Class
+ORD00293,25-03-2025,Technology,Mouse,North,Delhi,Consumer,6801.01,2452.23,2,Cash,Standard
+ORD00294,22-05-2024,Office Supplies,Clipboard,North,Chandigarh,Consumer,9192.9,3022.01,10,Cash,Standard
+ORD00295,26-10-2024,Office Supplies,Envelope,North,Chandigarh,Corporate,8127.65,3011.61,12,UPI,Second Class
+ORD00296,09-05-2024,Office Supplies,Pen,West,Pune,Home Office,13789.65,1420.41,11,Cash,Standard
+ORD00297,02-10-2024,Technology,Scanner,West,Ahmedabad,Home Office,5951.24,2637.18,11,Card,Second Class
+ORD00298,10-04-2025,Furniture,Table,East,Patna,Corporate,7782.64,3025.19,6,Card,First Class
+ORD00299,01-07-2025,Technology,Monitor,South,Chennai,Corporate,9995.74,3565.59,2,Cash,Second Class
+ORD00300,13-05-2024,Technology,Tablet,North,Jaipur,Home Office,12442.32,4540.18,10,Card,Second Class
+ORD00301,07-05-2024,Office Supplies,Notebook,East,Kolkata,Consumer,9430.07,1558.97,1,Card,Second Class
+ORD00302,11-06-2024,Technology,Phone,West,Ahmedabad,Corporate,13650.17,2008.5,5,Cash,First Class
+ORD00303,09-02-2025,Furniture,Sofa,East,Patna,Home Office,10001.18,2404.64,1,Card,First Class
+ORD00304,03-05-2025,Office Supplies,Stapler,South,Chennai,Consumer,1458.87,673.89,4,Cash,First Class
+ORD00305,08-03-2025,Technology,Router,South,Bengaluru,Home Office,220.13,79.81,2,Cash,Second Class
+ORD00306,11-01-2025,Technology,Mouse,South,Bengaluru,Corporate,10988.37,5043.98,6,Cash,Second Class
+ORD00307,26-03-2025,Technology,Keyboard,East,Ranchi,Corporate,8493.04,2173.13,3,UPI,Standard
+ORD00308,12-04-2024,Office Supplies,Paper,South,Chennai,Consumer,10329.84,1611.61,2,Cash,First Class
+ORD00309,22-10-2025,Office Supplies,Marker,North,Jaipur,Consumer,4786.1,2125.35,5,Cash,First Class
+ORD00310,29-07-2024,Office Supplies,Clipboard,North,Chandigarh,Home Office,499.68,80.53,5,UPI,First Class
+ORD00311,21-05-2025,Technology,Phone,North,Chandigarh,Corporate,913.08,128.59,4,Cash,Standard
+ORD00312,20-11-2024,Furniture,Dining Table,East,Ranchi,Consumer,13342.0,6606.6,6,Card,First Class
+ORD00313,24-08-2025,Furniture,Cabinet,West,Pune,Consumer,14321.35,2747.6,1,Cash,Second Class
+ORD00314,01-03-2025,Technology,Laptop,East,Patna,Corporate,7648.5,1901.2,9,UPI,Second Class
+ORD00315,08-06-2024,Technology,Router,West,Pune,Home Office,1345.6,630.27,4,Card,Second Class
+ORD00316,29-02-2024,Office Supplies,Pen,North,Chandigarh,Consumer,6618.54,785.15,4,Cash,Second Class
+ORD00317,02-05-2024,Technology,Tablet,East,Patna,Consumer,10024.59,2373.61,3,UPI,Standard
+ORD00318,22-09-2024,Office Supplies,Notebook,West,Pune,Consumer,14299.94,4158.39,12,Card,Standard
+ORD00319,06-03-2024,Office Supplies,File Folder,East,Kolkata,Corporate,5091.66,1671.44,9,UPI,First Class
+ORD00320,19-06-2024,Office Supplies,Pen,South,Hyderabad,Corporate,7710.65,3684.34,10,Cash,Second Class
+ORD00321,07-09-2024,Technology,Webcam,East,Kolkata,Consumer,11137.62,5557.37,1,Card,Second Class
+ORD00322,02-11-2025,Furniture,Desk,West,Mumbai,Corporate,8337.69,1120.76,12,Cash,Second Class
+ORD00323,29-05-2025,Technology,Phone,North,Jaipur,Home Office,12407.36,3367.18,2,Cash,Standard
+ORD00324,14-11-2024,Technology,Router,East,Patna,Corporate,1127.0,353.84,5,Cash,First Class
+ORD00325,29-09-2025,Furniture,Chair,North,Delhi,Consumer,4444.77,827.6,12,Card,Second Class
+ORD00326,03-06-2024,Office Supplies,Calculator,West,Ahmedabad,Consumer,13516.61,2646.65,4,Card,Standard
+ORD00327,02-01-2024,Technology,Router,North,Chandigarh,Home Office,12609.65,1880.36,6,Card,First Class
+ORD00328,02-03-2024,Office Supplies,File Folder,East,Kolkata,Consumer,7994.24,3235.53,8,UPI,Second Class
+ORD00329,27-03-2024,Technology,Laptop,West,Ahmedabad,Home Office,6254.55,886.7,8,Cash,First Class
+ORD00330,30-08-2024,Technology,Phone,East,Ranchi,Corporate,8560.53,2790.79,3,Card,Second Class
+ORD00331,19-05-2024,Furniture,Cabinet,North,Jaipur,Home Office,4152.14,1952.02,4,Cash,Standard
+ORD00332,31-07-2024,Technology,Keyboard,South,Hyderabad,Corporate,4779.1,2158.74,6,Card,Second Class
+ORD00333,14-12-2025,Furniture,Table,East,Kolkata,Home Office,12133.19,4590.16,12,Cash,Standard
+ORD00334,20-02-2024,Furniture,Desk,East,Ranchi,Home Office,3798.46,1358.72,9,Card,Second Class
+ORD00335,18-04-2025,Technology,Laptop,South,Hyderabad,Consumer,8383.71,2347.03,2,Cash,Standard
+ORD00336,07-10-2025,Technology,Laptop,West,Mumbai,Home Office,3052.18,1037.03,11,Cash,First Class
+ORD00337,30-03-2025,Office Supplies,File Folder,East,Kolkata,Consumer,14957.71,6295.7,11,Cash,Second Class
+ORD00338,08-02-2025,Technology,Laptop,South,Bengaluru,Corporate,2603.04,703.98,12,Cash,Second Class
+ORD00339,01-04-2025,Office Supplies,Marker,West,Pune,Consumer,3299.27,1402.65,5,Cash,First Class
+ORD00340,05-05-2025,Office Supplies,Clipboard,West,Ahmedabad,Consumer,4497.07,1507.43,9,Cash,Second Class
+ORD00341,07-10-2025,Furniture,Desk,South,Bengaluru,Home Office,9675.52,1752.44,4,Cash,Second Class
+ORD00342,29-05-2025,Office Supplies,Envelope,South,Chennai,Corporate,11743.38,4255.64,10,Card,Second Class
+ORD00343,29-02-2024,Technology,Laptop,North,Chandigarh,Corporate,3363.4,476.57,5,UPI,Second Class
+ORD00344,27-02-2024,Office Supplies,Stapler,West,Mumbai,Consumer,3793.07,1530.65,9,UPI,Second Class
+ORD00345,02-01-2025,Furniture,Desk,West,Mumbai,Home Office,8928.54,1584.96,12,Cash,First Class
+ORD00346,09-07-2025,Office Supplies,Envelope,West,Ahmedabad,Corporate,14230.69,2352.64,8,Cash,Second Class
+ORD00347,01-01-2024,Technology,Monitor,East,Kolkata,Corporate,9064.78,4460.13,8,UPI,Standard
+ORD00348,25-05-2024,Technology,Scanner,West,Pune,Consumer,987.38,435.35,12,UPI,Second Class
+ORD00349,10-06-2024,Technology,Scanner,South,Chennai,Home Office,1605.38,608.91,3,Card,First Class
+ORD00350,31-12-2024,Furniture,Cabinet,West,Ahmedabad,Consumer,14534.27,3234.98,10,UPI,First Class
+ORD00351,02-01-2024,Technology,Phone,North,Chandigarh,Home Office,10358.63,4651.65,12,UPI,Second Class
+ORD00352,14-08-2024,Office Supplies,Notebook,West,Ahmedabad,Home Office,4841.43,854.4,10,UPI,Standard
+ORD00353,20-06-2024,Furniture,Desk,North,Chandigarh,Home Office,1259.32,454.96,6,Cash,First Class
+ORD00354,24-12-2024,Office Supplies,Envelope,South,Bengaluru,Corporate,4051.67,1621.41,2,Cash,First Class
+ORD00355,19-05-2025,Technology,Laptop,South,Hyderabad,Corporate,11015.51,1237.69,7,Card,First Class
+ORD00356,07-04-2025,Furniture,Table,South,Chennai,Consumer,9799.45,2206.21,3,Cash,Second Class
+ORD00357,13-06-2024,Technology,Scanner,North,Delhi,Home Office,1205.59,520.76,7,Cash,First Class
+ORD00358,13-09-2025,Technology,Scanner,South,Chennai,Corporate,561.8,69.11,3,Cash,Standard
+ORD00359,07-07-2025,Technology,Scanner,West,Mumbai,Corporate,6198.27,1725.32,12,UPI,Second Class
+ORD00360,06-06-2024,Furniture,Bookcase,East,Kolkata,Consumer,5954.24,1667.99,8,Card,Standard
+ORD00361,27-01-2024,Furniture,Table,North,Chandigarh,Consumer,9413.86,2898.23,2,Cash,First Class
+ORD00362,07-11-2025,Furniture,Table,South,Bengaluru,Corporate,4694.47,1600.88,8,Cash,First Class
+ORD00363,15-02-2024,Office Supplies,Marker,West,Pune,Corporate,13293.84,4682.61,8,Card,Second Class
+ORD00364,09-04-2024,Furniture,Bookcase,North,Chandigarh,Consumer,1018.43,202.78,11,UPI,Second Class
+ORD00365,04-03-2025,Office Supplies,Marker,West,Ahmedabad,Home Office,1008.66,348.15,9,UPI,Second Class
+ORD00366,05-02-2024,Office Supplies,Stapler,South,Hyderabad,Home Office,1276.43,177.28,12,UPI,First Class
+ORD00367,04-08-2024,Office Supplies,Clipboard,West,Mumbai,Consumer,14243.9,4563.52,3,Cash,Standard
+ORD00368,21-09-2024,Furniture,Table,South,Bengaluru,Corporate,14959.31,3726.51,10,UPI,Standard
+ORD00369,13-01-2024,Technology,Phone,South,Chennai,Home Office,4959.29,1931.74,8,UPI,First Class
+ORD00370,12-04-2024,Office Supplies,Marker,East,Patna,Consumer,2329.67,636.84,10,UPI,Standard
+ORD00371,15-09-2025,Furniture,Wardrobe,North,Jaipur,Corporate,4035.64,960.83,10,Cash,Standard
+ORD00372,09-02-2025,Furniture,Bed,West,Ahmedabad,Corporate,9168.96,2040.42,1,UPI,Standard
+ORD00373,14-11-2024,Technology,Tablet,North,Jaipur,Corporate,401.47,69.47,5,Card,First Class
+ORD00374,02-10-2024,Office Supplies,Pen,West,Mumbai,Home Office,4577.16,926.92,6,Card,First Class
+ORD00375,11-05-2025,Office Supplies,Pen,West,Pune,Home Office,3249.72,553.79,12,Card,Standard
+ORD00376,05-08-2025,Office Supplies,Paper,East,Patna,Consumer,10672.58,3614.23,9,Cash,Standard
+ORD00377,22-07-2024,Technology,Laptop,West,Mumbai,Corporate,6901.09,916.38,12,Card,Second Class
+ORD00378,01-04-2025,Office Supplies,Marker,East,Ranchi,Consumer,555.39,194.95,10,Card,First Class
+ORD00379,02-04-2024,Office Supplies,Envelope,North,Delhi,Corporate,12581.04,4988.84,12,Cash,Second Class
+ORD00380,29-10-2025,Technology,Keyboard,West,Mumbai,Corporate,9745.96,2231.06,5,UPI,Standard
+ORD00381,17-08-2024,Office Supplies,Notebook,South,Bengaluru,Corporate,9745.84,2529.47,1,UPI,Second Class
+ORD00382,22-04-2025,Office Supplies,File Folder,South,Hyderabad,Corporate,12788.63,4046.33,4,UPI,First Class
+ORD00383,28-07-2025,Office Supplies,Marker,East,Kolkata,Home Office,7721.55,1815.01,6,UPI,First Class
+ORD00384,28-11-2024,Furniture,Sofa,East,Patna,Corporate,1051.17,110.01,11,Card,First Class
+ORD00385,06-09-2025,Office Supplies,File Folder,West,Mumbai,Corporate,7807.67,3153.36,1,UPI,Second Class
+ORD00386,18-02-2025,Office Supplies,Paper,East,Ranchi,Corporate,7510.86,2867.33,7,UPI,Standard
+ORD00387,15-10-2025,Office Supplies,Clipboard,West,Pune,Corporate,10925.59,4491.02,9,UPI,Second Class
+ORD00388,27-04-2025,Office Supplies,File Folder,West,Ahmedabad,Consumer,13159.77,5626.4,2,UPI,Second Class
+ORD00389,29-12-2024,Office Supplies,Tape,West,Ahmedabad,Consumer,13503.91,3216.98,4,UPI,Second Class
+ORD00390,26-04-2025,Furniture,Cabinet,North,Jaipur,Consumer,8825.0,2775.42,2,UPI,First Class
+ORD00391,25-01-2025,Office Supplies,Clipboard,East,Patna,Home Office,13352.45,4003.19,11,Card,Second Class
+ORD00392,26-05-2024,Technology,Keyboard,West,Mumbai,Corporate,5205.78,547.25,8,UPI,Standard
+ORD00393,05-01-2024,Technology,Tablet,North,Chandigarh,Corporate,14800.94,5544.94,1,Card,Standard
+ORD00394,21-09-2025,Technology,Webcam,West,Pune,Corporate,11799.64,2219.5,3,UPI,Second Class
+ORD00395,17-01-2025,Furniture,Bed,South,Hyderabad,Consumer,169.57,48.58,12,Card,First Class
+ORD00396,15-11-2024,Technology,Laptop,East,Ranchi,Consumer,11030.69,4517.0,6,Cash,Second Class
+ORD00397,11-04-2025,Office Supplies,Clipboard,North,Delhi,Home Office,1072.78,516.77,5,UPI,First Class
+ORD00398,02-01-2025,Office Supplies,Envelope,South,Chennai,Consumer,14932.54,5419.12,8,Cash,Second Class
+ORD00399,26-08-2025,Technology,Mouse,West,Ahmedabad,Home Office,14774.7,6139.24,1,Cash,Standard
+ORD00400,31-08-2025,Furniture,Chair,South,Chennai,Consumer,3911.26,1119.04,1,UPI,Standard
+ORD00401,14-07-2025,Office Supplies,Notebook,East,Ranchi,Corporate,1825.27,588.24,2,Card,First Class
+ORD00402,03-10-2024,Technology,Mouse,East,Patna,Home Office,6370.98,2928.15,9,UPI,First Class
+ORD00403,18-04-2024,Technology,Phone,East,Ranchi,Corporate,10809.62,4895.74,2,Cash,First Class
+ORD00404,15-07-2025,Technology,Printer,West,Pune,Corporate,10581.21,4040.54,1,Cash,First Class
+ORD00405,10-08-2025,Furniture,Cabinet,West,Mumbai,Home Office,289.97,134.66,2,Card,Standard
+ORD00406,24-08-2024,Technology,Router,East,Ranchi,Corporate,10881.29,1502.58,11,Card,Second Class
+ORD00407,24-11-2025,Furniture,Chair,East,Kolkata,Corporate,13124.69,2088.15,6,Card,First Class
+ORD00408,02-12-2024,Technology,Monitor,East,Kolkata,Corporate,12794.78,3002.4,3,Card,First Class
+ORD00409,05-10-2024,Furniture,Table,North,Jaipur,Corporate,2824.75,959.54,8,UPI,Second Class
+ORD00410,16-04-2024,Furniture,Desk,East,Kolkata,Corporate,10472.93,4990.79,3,UPI,Second Class
+ORD00411,01-12-2025,Office Supplies,Calculator,West,Ahmedabad,Home Office,5758.29,2053.18,1,Cash,Second Class
+ORD00412,13-01-2024,Furniture,Table,South,Hyderabad,Home Office,784.99,310.35,6,UPI,First Class
+ORD00413,18-12-2025,Office Supplies,Clipboard,West,Ahmedabad,Home Office,13109.84,3832.79,12,Cash,Second Class
+ORD00414,25-07-2025,Office Supplies,Stapler,South,Hyderabad,Home Office,9989.29,2431.77,3,Cash,Standard
+ORD00415,24-11-2024,Office Supplies,Paper,South,Hyderabad,Consumer,13054.29,6136.22,8,Card,Second Class
+ORD00416,21-03-2024,Technology,Router,West,Ahmedabad,Corporate,9685.43,3280.35,4,Card,First Class
+ORD00417,31-10-2025,Furniture,Table,South,Hyderabad,Consumer,4809.32,518.12,12,Cash,Second Class
+ORD00418,07-11-2024,Furniture,Chair,East,Kolkata,Home Office,11897.57,1365.03,11,UPI,Standard
+ORD00419,05-12-2024,Office Supplies,Calculator,North,Jaipur,Home Office,12397.13,2149.22,8,UPI,First Class
+ORD00420,15-12-2024,Furniture,Cabinet,South,Bengaluru,Corporate,1551.81,366.9,1,UPI,Second Class
+ORD00421,23-05-2024,Office Supplies,Tape,North,Chandigarh,Home Office,1684.2,237.89,8,UPI,First Class
+ORD00422,08-08-2024,Furniture,Table,North,Chandigarh,Corporate,3019.23,1363.79,7,Cash,First Class
+ORD00423,06-05-2024,Furniture,Table,South,Bengaluru,Corporate,13906.74,2294.8,10,Card,First Class
+ORD00424,19-03-2025,Office Supplies,Tape,West,Pune,Home Office,164.63,33.83,9,Card,First Class
+ORD00425,06-09-2025,Technology,Webcam,West,Ahmedabad,Home Office,12247.14,5616.27,11,Card,First Class
+ORD00426,08-04-2025,Furniture,Bed,West,Pune,Consumer,6028.26,2187.39,5,Cash,Second Class
+ORD00427,20-07-2025,Office Supplies,Tape,North,Chandigarh,Home Office,8262.31,3093.7,12,Cash,Standard
+ORD00428,27-10-2025,Technology,Webcam,North,Chandigarh,Consumer,5244.87,1211.83,12,UPI,First Class
+ORD00429,28-12-2025,Office Supplies,Envelope,East,Patna,Corporate,8477.98,2262.58,11,UPI,First Class
+ORD00430,24-02-2024,Office Supplies,File Folder,South,Bengaluru,Home Office,7888.68,3864.59,3,Cash,Standard
+ORD00431,29-10-2024,Furniture,Desk,North,Chandigarh,Consumer,3833.36,629.62,12,UPI,Standard
+ORD00432,24-10-2025,Furniture,Stool,East,Ranchi,Home Office,13033.73,2661.53,4,Card,Standard
+ORD00433,16-11-2024,Office Supplies,File Folder,East,Patna,Home Office,5874.56,689.2,11,Cash,Standard
+ORD00434,18-08-2024,Office Supplies,File Folder,West,Ahmedabad,Home Office,13045.86,2032.83,8,UPI,First Class
+ORD00435,30-11-2025,Office Supplies,Envelope,West,Ahmedabad,Consumer,14467.92,5531.5,3,Cash,Standard
+ORD00436,13-05-2024,Office Supplies,Tape,East,Patna,Consumer,705.45,273.97,5,UPI,Second Class
+ORD00437,03-09-2025,Technology,Scanner,South,Chennai,Consumer,14068.67,6809.57,6,UPI,First Class
+ORD00438,21-11-2024,Office Supplies,File Folder,South,Chennai,Home Office,8297.39,3906.81,12,Cash,Standard
+ORD00439,14-08-2024,Office Supplies,Pen,West,Pune,Consumer,8191.89,2774.05,6,UPI,Second Class
+ORD00440,28-07-2025,Furniture,Cabinet,North,Delhi,Home Office,14259.59,3603.22,8,Cash,Standard
+ORD00441,06-09-2024,Office Supplies,Envelope,South,Bengaluru,Consumer,13577.0,3455.61,10,UPI,Second Class
+ORD00442,18-01-2025,Furniture,Table,South,Hyderabad,Home Office,8149.54,3152.8,9,UPI,Second Class
+ORD00443,20-06-2024,Furniture,Chair,North,Chandigarh,Home Office,2968.43,874.03,2,UPI,Standard
+ORD00444,10-03-2025,Office Supplies,Pen,West,Ahmedabad,Consumer,9479.77,3931.54,11,Cash,First Class
+ORD00445,05-12-2024,Office Supplies,Marker,East,Ranchi,Consumer,10322.05,5062.95,12,Cash,Standard
+ORD00446,21-02-2025,Technology,Keyboard,North,Chandigarh,Corporate,1149.59,196.98,5,Card,First Class
+ORD00447,18-10-2025,Furniture,Bed,North,Delhi,Home Office,5903.58,2672.42,1,UPI,Standard
+ORD00448,18-04-2024,Office Supplies,Clipboard,East,Ranchi,Corporate,12738.94,4546.78,9,UPI,Second Class
+ORD00449,30-04-2025,Office Supplies,Pen,North,Jaipur,Consumer,5783.06,989.78,1,UPI,Standard
+ORD00450,25-10-2025,Technology,Phone,North,Chandigarh,Corporate,2246.73,514.69,12,Cash,First Class
+ORD00451,14-07-2025,Office Supplies,Paper,East,Kolkata,Consumer,174.94,45.72,9,Card,Standard
+ORD00452,13-06-2024,Office Supplies,Envelope,West,Pune,Consumer,13593.86,2167.09,3,Cash,First Class
+ORD00453,16-07-2025,Furniture,Bookcase,East,Kolkata,Corporate,10097.57,2757.47,1,UPI,First Class
+ORD00454,04-12-2024,Technology,Printer,East,Patna,Corporate,1563.22,327.91,8,Cash,First Class
+ORD00455,12-05-2025,Office Supplies,Stapler,East,Patna,Corporate,9330.79,1305.87,6,Card,First Class
+ORD00456,21-06-2024,Office Supplies,File Folder,West,Ahmedabad,Consumer,8546.24,1512.0,7,Card,Standard
+ORD00457,18-04-2025,Technology,Phone,North,Jaipur,Corporate,2101.16,434.54,8,Card,Second Class
+ORD00458,23-05-2024,Furniture,Wardrobe,East,Kolkata,Home Office,9718.72,4540.69,5,Cash,Second Class
+ORD00459,15-08-2025,Office Supplies,Pen,East,Kolkata,Corporate,12758.85,3155.89,10,UPI,Standard
+ORD00460,01-06-2024,Technology,Router,North,Chandigarh,Corporate,13420.39,3813.12,11,Card,Standard
+ORD00461,29-05-2025,Office Supplies,File Folder,West,Pune,Consumer,7566.74,3509.29,6,UPI,Standard
+ORD00462,06-11-2025,Office Supplies,Paper,West,Pune,Consumer,2472.41,676.1,10,UPI,First Class
+ORD00463,13-01-2025,Furniture,Cabinet,East,Kolkata,Consumer,11445.94,4661.93,5,Cash,First Class
+ORD00464,10-02-2024,Technology,Router,North,Jaipur,Home Office,7098.15,2258.22,1,Card,Standard
+ORD00465,20-01-2025,Office Supplies,Tape,North,Chandigarh,Home Office,4023.41,1135.65,3,Card,Second Class
+ORD00466,27-12-2024,Office Supplies,Pen,North,Jaipur,Corporate,14592.84,5995.33,7,Card,Second Class
+ORD00467,14-10-2024,Office Supplies,Notebook,West,Pune,Consumer,2567.53,1204.59,11,Cash,Standard
+ORD00468,26-04-2024,Technology,Scanner,East,Ranchi,Corporate,3532.16,620.0,12,UPI,Second Class
+ORD00469,10-05-2024,Furniture,Bookcase,West,Ahmedabad,Home Office,12517.14,6146.19,1,UPI,Standard
+ORD00470,13-06-2025,Technology,Router,East,Ranchi,Corporate,2288.29,991.89,3,UPI,First Class
+ORD00471,08-05-2025,Office Supplies,Notebook,North,Delhi,Consumer,3327.24,856.4,8,Cash,Second Class
+ORD00472,03-12-2025,Office Supplies,Paper,West,Ahmedabad,Corporate,9928.77,3913.84,12,Card,First Class
+ORD00473,19-06-2025,Office Supplies,Pen,West,Pune,Home Office,5843.38,2667.92,4,UPI,Second Class
+ORD00474,28-06-2025,Technology,Webcam,East,Kolkata,Home Office,7190.45,1827.1,1,Cash,Standard
+ORD00475,14-02-2024,Furniture,Desk,East,Ranchi,Home Office,9773.55,2845.88,6,UPI,Second Class
+ORD00476,12-08-2025,Technology,Tablet,South,Hyderabad,Consumer,8876.82,1805.92,12,Card,Standard
+ORD00477,20-09-2024,Furniture,Stool,West,Mumbai,Consumer,4320.67,645.05,7,Cash,First Class
+ORD00478,19-11-2024,Office Supplies,Notebook,East,Ranchi,Corporate,207.19,49.35,12,Card,Standard
+ORD00479,18-09-2025,Technology,Phone,North,Jaipur,Corporate,12839.16,4244.31,6,UPI,Second Class
+ORD00480,10-11-2024,Technology,Phone,South,Bengaluru,Home Office,5616.17,1561.49,5,Card,First Class
+ORD00481,12-04-2024,Furniture,Desk,East,Ranchi,Consumer,3523.59,658.05,3,UPI,Second Class
+ORD00482,28-05-2024,Furniture,Wardrobe,East,Kolkata,Corporate,5897.64,1448.75,2,UPI,Second Class
+ORD00483,28-01-2025,Technology,Monitor,North,Delhi,Corporate,5625.44,1442.3,12,UPI,First Class
+ORD00484,03-11-2025,Office Supplies,File Folder,East,Kolkata,Home Office,9640.34,3127.43,4,Card,Standard
+ORD00485,01-11-2025,Technology,Webcam,West,Ahmedabad,Consumer,2625.3,1274.78,4,Cash,Standard
+ORD00486,16-01-2024,Furniture,Bed,North,Chandigarh,Home Office,5987.63,1590.12,9,UPI,Standard
+ORD00487,21-12-2024,Technology,Router,North,Chandigarh,Corporate,12463.5,1670.06,6,Cash,First Class
+ORD00488,19-04-2024,Technology,Tablet,South,Chennai,Home Office,169.31,72.8,9,Cash,First Class
+ORD00489,13-09-2024,Furniture,Cabinet,East,Ranchi,Home Office,14354.97,2146.85,10,Card,Second Class
+ORD00490,23-08-2025,Office Supplies,Calculator,West,Pune,Consumer,14422.46,4564.14,8,Card,Standard
+ORD00491,23-08-2024,Furniture,Table,South,Chennai,Corporate,11850.97,4880.79,12,Card,Second Class
+ORD00492,12-02-2025,Office Supplies,Tape,East,Ranchi,Home Office,12499.44,5008.49,2,UPI,Second Class
+ORD00493,02-10-2024,Technology,Router,West,Pune,Consumer,4776.7,1970.74,10,UPI,First Class
+ORD00494,22-08-2024,Technology,Tablet,West,Mumbai,Consumer,11057.89,1668.67,4,Cash,First Class
+ORD00495,19-05-2025,Furniture,Desk,East,Kolkata,Home Office,13810.8,3172.0,11,Cash,First Class
+ORD00496,08-10-2024,Technology,Tablet,North,Chandigarh,Corporate,4799.71,675.57,10,Cash,First Class
+ORD00497,04-05-2025,Furniture,Bed,West,Ahmedabad,Home Office,2010.86,582.56,7,Cash,First Class
+ORD00498,19-11-2024,Furniture,Bed,West,Pune,Home Office,14649.96,3233.28,8,Cash,Standard
+ORD00499,10-07-2024,Office Supplies,Stapler,South,Chennai,Home Office,1601.14,568.98,5,Card,Standard
+ORD00500,18-12-2025,Furniture,Stool,North,Jaipur,Corporate,2840.31,938.5,7,Card,Second Class
+ORD00501,12-04-2024,Furniture,Stool,West,Ahmedabad,Home Office,2053.97,553.84,4,Card,Standard
+ORD00502,29-04-2025,Office Supplies,Marker,South,Bengaluru,Consumer,2273.07,264.45,3,Cash,Second Class
+ORD00503,18-02-2024,Furniture,Desk,North,Jaipur,Corporate,4570.51,1257.55,10,Cash,First Class
+ORD00504,08-12-2024,Technology,Laptop,West,Pune,Corporate,7200.44,1786.11,8,Card,Second Class
+ORD00505,12-09-2025,Office Supplies,Tape,North,Jaipur,Consumer,395.55,178.59,11,UPI,First Class
+ORD00506,02-04-2025,Office Supplies,Tape,West,Pune,Consumer,5391.12,1243.85,8,Card,First Class
+ORD00507,08-10-2025,Furniture,Stool,West,Mumbai,Home Office,9644.65,1240.04,7,UPI,Second Class
+ORD00508,28-12-2025,Technology,Monitor,West,Pune,Corporate,3500.45,1306.54,5,UPI,First Class
+ORD00509,27-02-2025,Furniture,Sofa,South,Hyderabad,Consumer,11243.64,3278.93,8,Cash,Standard
+ORD00510,10-02-2025,Technology,Mouse,North,Chandigarh,Consumer,10540.38,4932.62,3,Cash,Standard
+ORD00511,16-04-2024,Furniture,Wardrobe,East,Kolkata,Corporate,11586.91,3364.92,2,UPI,Standard
+ORD00512,09-05-2024,Technology,Phone,North,Delhi,Consumer,3786.21,1462.73,11,UPI,Standard
+ORD00513,05-10-2024,Technology,Laptop,North,Jaipur,Home Office,12977.19,4063.45,9,Card,Standard
+ORD00514,31-07-2025,Office Supplies,Tape,West,Ahmedabad,Corporate,9004.0,2229.22,11,UPI,First Class
+ORD00515,28-03-2025,Office Supplies,Tape,North,Jaipur,Corporate,7276.61,2977.21,2,Card,Second Class
+ORD00516,18-12-2024,Furniture,Desk,North,Delhi,Corporate,101.38,17.62,3,Card,First Class
+ORD00517,03-09-2025,Technology,Tablet,South,Hyderabad,Consumer,236.08,77.39,5,Cash,First Class
+ORD00518,23-10-2025,Furniture,Bookcase,South,Chennai,Corporate,6612.88,2645.43,12,Card,Standard
+ORD00519,11-12-2025,Furniture,Table,South,Chennai,Home Office,3669.47,712.55,10,Card,Second Class
+ORD00520,23-10-2024,Office Supplies,Tape,North,Jaipur,Consumer,2901.21,1371.15,3,UPI,Second Class
+ORD00521,04-06-2024,Office Supplies,Calculator,North,Chandigarh,Consumer,9379.03,3985.0,1,UPI,Standard
+ORD00522,26-08-2024,Technology,Monitor,North,Jaipur,Consumer,1963.08,637.28,1,Cash,Standard
+ORD00523,19-04-2025,Furniture,Bookcase,North,Jaipur,Home Office,4742.49,854.67,6,Cash,Second Class
+ORD00524,04-07-2024,Technology,Keyboard,East,Patna,Consumer,11657.23,5495.76,8,Card,Second Class
+ORD00525,04-02-2024,Technology,Monitor,West,Pune,Consumer,11591.26,3741.84,12,Card,First Class
+ORD00526,11-06-2024,Technology,Router,West,Pune,Home Office,5897.93,681.3,6,UPI,Standard
+ORD00527,23-02-2024,Office Supplies,Tape,East,Patna,Home Office,7270.32,2766.17,6,Cash,Standard
+ORD00528,09-02-2025,Technology,Phone,North,Delhi,Consumer,2593.67,1010.39,2,Cash,Standard
+ORD00529,03-04-2024,Office Supplies,Calculator,West,Pune,Home Office,11584.88,4639.87,8,UPI,Second Class
+ORD00530,08-05-2024,Office Supplies,Notebook,East,Patna,Corporate,9704.17,2129.76,2,Cash,Second Class
+ORD00531,17-05-2024,Office Supplies,Envelope,South,Chennai,Corporate,2975.18,667.33,6,Cash,Second Class
+ORD00532,10-07-2025,Office Supplies,Calculator,North,Chandigarh,Corporate,10485.86,4446.94,3,Card,First Class
+ORD00533,08-07-2025,Furniture,Sofa,West,Mumbai,Corporate,8013.95,2566.44,5,Card,Standard
+ORD00534,27-09-2025,Office Supplies,Tape,South,Chennai,Consumer,2864.46,1410.78,6,Card,First Class
+ORD00535,06-06-2024,Technology,Router,South,Bengaluru,Home Office,7908.64,2380.35,9,Card,Second Class
+ORD00536,01-07-2024,Furniture,Cabinet,East,Kolkata,Consumer,7895.69,3737.25,3,Cash,Standard
+ORD00537,16-05-2025,Furniture,Bookcase,East,Kolkata,Home Office,8608.08,1424.47,11,UPI,First Class
+ORD00538,01-08-2024,Office Supplies,File Folder,East,Patna,Home Office,3388.77,721.34,1,Card,Standard
+ORD00539,26-12-2025,Furniture,Chair,North,Chandigarh,Consumer,11177.81,1607.68,6,UPI,Second Class
+ORD00540,09-04-2024,Office Supplies,Notebook,East,Patna,Consumer,1261.24,521.7,9,UPI,Standard
+ORD00541,02-07-2024,Office Supplies,Marker,West,Mumbai,Home Office,7940.26,3180.03,11,UPI,First Class
+ORD00542,19-06-2024,Furniture,Table,North,Chandigarh,Consumer,6934.94,1622.1,2,UPI,Second Class
+ORD00543,18-11-2024,Office Supplies,Envelope,West,Ahmedabad,Home Office,14976.66,4834.39,6,Card,Second Class
+ORD00544,17-07-2025,Furniture,Bed,North,Chandigarh,Home Office,3686.77,1038.75,7,Card,Second Class
+ORD00545,17-01-2024,Furniture,Stool,South,Bengaluru,Home Office,10922.07,1166.67,10,Cash,Second Class
+ORD00546,09-10-2024,Technology,Printer,West,Mumbai,Home Office,12850.23,6313.57,12,UPI,First Class
+ORD00547,28-09-2024,Office Supplies,Clipboard,West,Mumbai,Corporate,662.27,236.92,3,UPI,Standard
+ORD00548,20-03-2024,Technology,Printer,North,Delhi,Home Office,8600.26,2342.49,4,Card,Second Class
+ORD00549,25-01-2025,Technology,Tablet,East,Ranchi,Consumer,9669.59,4690.25,10,Cash,Second Class
+ORD00550,08-09-2025,Furniture,Bed,South,Bengaluru,Consumer,13059.82,5345.55,11,UPI,First Class
+ORD00551,30-11-2024,Furniture,Chair,North,Chandigarh,Home Office,713.62,202.69,3,UPI,Standard
+ORD00552,15-08-2024,Technology,Laptop,South,Hyderabad,Corporate,11317.32,3054.52,2,Card,Second Class
+ORD00553,12-02-2025,Technology,Keyboard,North,Delhi,Corporate,7190.23,1451.52,9,Cash,Second Class
+ORD00554,29-10-2025,Office Supplies,Marker,West,Mumbai,Home Office,7265.75,3057.11,7,Cash,First Class
+ORD00555,02-12-2025,Office Supplies,Tape,West,Mumbai,Home Office,1167.5,221.0,6,Cash,Standard
+ORD00556,02-11-2025,Office Supplies,Marker,South,Hyderabad,Consumer,5289.79,1966.24,10,Card,Standard
+ORD00557,23-07-2024,Furniture,Dining Table,South,Chennai,Home Office,2272.7,1095.55,4,Card,Standard
+ORD00558,21-10-2024,Office Supplies,Pen,East,Ranchi,Consumer,912.62,109.9,3,Card,First Class
+ORD00559,04-08-2024,Technology,Printer,South,Hyderabad,Consumer,438.95,182.78,9,UPI,First Class
+ORD00560,15-11-2025,Furniture,Wardrobe,South,Chennai,Consumer,10975.86,4867.37,12,Card,First Class
+ORD00561,24-09-2025,Office Supplies,Tape,East,Patna,Corporate,2637.76,1019.22,12,Cash,Second Class
+ORD00562,03-01-2025,Office Supplies,Notebook,East,Patna,Consumer,9939.56,2333.88,11,Cash,Second Class
+ORD00563,11-05-2025,Office Supplies,Marker,West,Pune,Home Office,7677.25,1659.24,6,UPI,Standard
+ORD00564,26-06-2025,Technology,Mouse,South,Chennai,Corporate,13902.61,6831.81,4,Card,Second Class
+ORD00565,29-08-2024,Furniture,Desk,East,Patna,Home Office,10296.24,3684.5,5,Card,Standard
+ORD00566,04-06-2024,Office Supplies,File Folder,South,Bengaluru,Corporate,14167.64,1705.12,4,Card,First Class
+ORD00567,03-12-2025,Technology,Monitor,South,Chennai,Consumer,14413.02,3675.62,11,Card,Standard
+ORD00568,14-05-2024,Office Supplies,Paper,South,Hyderabad,Consumer,13655.06,5028.97,9,UPI,Standard
+ORD00569,18-05-2024,Office Supplies,Tape,West,Mumbai,Corporate,4704.08,1025.23,9,Cash,First Class
+ORD00570,07-07-2024,Office Supplies,Paper,North,Delhi,Corporate,8404.37,1013.23,2,Cash,First Class
+ORD00571,07-10-2024,Technology,Scanner,South,Hyderabad,Consumer,4619.89,932.09,11,Cash,Standard
+ORD00572,24-08-2024,Technology,Keyboard,East,Ranchi,Home Office,9292.5,2395.22,10,Cash,Standard
+ORD00573,11-09-2025,Office Supplies,Notebook,North,Delhi,Corporate,10353.31,3202.89,9,UPI,First Class
+ORD00574,03-02-2024,Furniture,Desk,South,Hyderabad,Corporate,7160.32,3111.05,4,Cash,Second Class
+ORD00575,23-09-2025,Furniture,Bookcase,West,Mumbai,Corporate,1085.43,140.19,8,UPI,Second Class
+ORD00576,16-11-2024,Furniture,Bookcase,South,Hyderabad,Corporate,11665.6,2996.05,7,UPI,First Class
+ORD00577,08-09-2024,Office Supplies,Clipboard,East,Ranchi,Home Office,1728.81,548.45,1,UPI,Second Class
+ORD00578,25-10-2024,Office Supplies,Notebook,South,Chennai,Corporate,11500.88,1322.18,4,Card,Second Class
+ORD00579,13-06-2025,Furniture,Stool,West,Pune,Consumer,4486.85,594.0,12,Card,First Class
+ORD00580,13-07-2025,Furniture,Table,East,Kolkata,Consumer,11703.09,1461.28,12,Card,Second Class
+ORD00581,10-04-2025,Furniture,Stool,East,Kolkata,Consumer,6859.84,969.66,4,Card,Second Class
+ORD00582,28-03-2024,Office Supplies,Paper,East,Kolkata,Home Office,1801.06,576.77,6,UPI,Second Class
+ORD00583,09-12-2024,Office Supplies,Tape,West,Pune,Home Office,8300.15,4004.3,3,UPI,Standard
+ORD00584,01-04-2025,Technology,Keyboard,West,Ahmedabad,Corporate,864.53,325.73,12,UPI,Standard
+ORD00585,24-05-2025,Technology,Keyboard,West,Mumbai,Corporate,9376.15,3738.79,8,UPI,Standard
+ORD00586,28-03-2025,Office Supplies,Calculator,West,Mumbai,Consumer,8874.05,2748.43,7,UPI,First Class
+ORD00587,20-02-2024,Technology,Mouse,North,Chandigarh,Consumer,9466.67,1627.81,4,Cash,Standard
+ORD00588,01-11-2024,Office Supplies,Envelope,East,Kolkata,Corporate,12822.06,2990.12,10,Cash,Standard
+ORD00589,17-12-2025,Technology,Phone,West,Mumbai,Home Office,10114.15,2584.81,12,UPI,First Class
+ORD00590,23-01-2025,Technology,Tablet,North,Delhi,Consumer,1487.58,565.7,6,Card,First Class
+ORD00591,23-06-2025,Technology,Printer,South,Bengaluru,Corporate,1918.15,299.69,6,UPI,Standard
+ORD00592,30-03-2024,Office Supplies,Stapler,East,Kolkata,Corporate,8613.37,932.48,9,UPI,First Class
+ORD00593,30-09-2025,Office Supplies,File Folder,South,Chennai,Corporate,12732.19,5043.68,10,Cash,First Class
+ORD00594,26-12-2025,Office Supplies,Calculator,South,Hyderabad,Corporate,12138.91,1778.77,4,Cash,Standard
+ORD00595,22-09-2025,Technology,Laptop,South,Chennai,Corporate,11971.32,2454.27,4,Card,Standard
+ORD00596,10-03-2024,Furniture,Cabinet,West,Mumbai,Corporate,9645.21,2160.46,5,Card,First Class
+ORD00597,05-08-2025,Office Supplies,Envelope,East,Kolkata,Home Office,10318.95,3750.48,12,Cash,Standard
+ORD00598,23-10-2025,Technology,Scanner,North,Chandigarh,Consumer,7238.71,2245.45,1,Card,Standard
+ORD00599,27-02-2024,Office Supplies,Calculator,North,Jaipur,Home Office,11781.44,3939.93,12,Card,First Class
+ORD00600,08-03-2024,Office Supplies,Envelope,East,Kolkata,Consumer,8703.22,3196.8,6,Card,Standard
+ORD00601,11-11-2024,Furniture,Bed,West,Ahmedabad,Home Office,9124.77,3878.47,2,Card,First Class
+ORD00602,05-11-2024,Technology,Printer,South,Bengaluru,Consumer,7506.11,3039.55,8,UPI,Second Class
+ORD00603,02-06-2025,Technology,Monitor,North,Delhi,Consumer,11689.08,1574.03,8,Card,First Class
+ORD00604,26-05-2024,Technology,Mouse,North,Jaipur,Consumer,11013.37,3199.92,6,UPI,First Class
+ORD00605,05-01-2024,Technology,Mouse,East,Patna,Corporate,5875.06,905.21,2,Cash,First Class
+ORD00606,15-11-2024,Office Supplies,Pen,North,Jaipur,Consumer,13348.87,6123.91,11,UPI,Second Class
+ORD00607,27-03-2025,Office Supplies,Stapler,North,Delhi,Home Office,2968.93,1155.92,6,Cash,Second Class
+ORD00608,14-04-2024,Technology,Keyboard,North,Delhi,Consumer,327.33,82.1,9,UPI,Second Class
+ORD00609,07-09-2024,Office Supplies,Envelope,North,Delhi,Consumer,14154.84,2525.21,10,Cash,Second Class
+ORD00610,21-02-2024,Office Supplies,Envelope,South,Bengaluru,Consumer,2038.1,635.29,11,Card,Standard
+ORD00611,07-12-2025,Technology,Phone,South,Bengaluru,Home Office,10599.7,1520.95,11,Card,First Class
+ORD00612,21-03-2024,Furniture,Sofa,North,Delhi,Corporate,10722.19,2483.82,9,UPI,Standard
+ORD00613,26-04-2025,Technology,Tablet,East,Patna,Consumer,4724.84,1144.51,8,Cash,Standard
+ORD00614,28-11-2024,Office Supplies,File Folder,North,Jaipur,Corporate,2831.96,376.92,6,Card,Standard
+ORD00615,22-12-2024,Technology,Tablet,East,Patna,Home Office,7231.92,1169.35,5,UPI,Standard
+ORD00616,13-03-2024,Office Supplies,Pen,South,Chennai,Corporate,11971.69,4425.36,11,UPI,Second Class
+ORD00617,28-01-2025,Furniture,Dining Table,South,Bengaluru,Consumer,9351.04,2625.96,8,Card,Standard
+ORD00618,29-08-2024,Office Supplies,Clipboard,South,Hyderabad,Consumer,8551.45,3105.2,12,UPI,First Class
+ORD00619,09-04-2024,Technology,Webcam,South,Bengaluru,Corporate,8923.23,2809.36,9,Cash,Second Class
+ORD00620,01-12-2024,Furniture,Table,East,Ranchi,Corporate,12229.59,2341.51,7,UPI,First Class
+ORD00621,01-01-2024,Technology,Monitor,West,Mumbai,Consumer,13320.2,1847.48,11,UPI,Standard
+ORD00622,28-11-2025,Furniture,Wardrobe,North,Jaipur,Corporate,9272.03,2977.58,4,Card,First Class
+ORD00623,19-08-2025,Office Supplies,File Folder,South,Chennai,Consumer,14740.45,5340.38,2,UPI,First Class
+ORD00624,01-01-2024,Furniture,Desk,North,Delhi,Home Office,5601.42,1570.9,1,UPI,Second Class
+ORD00625,21-11-2024,Technology,Printer,East,Kolkata,Home Office,6532.56,1724.17,11,Card,Second Class
+ORD00626,28-01-2025,Furniture,Bed,West,Ahmedabad,Corporate,2683.81,1192.61,9,Card,Standard
+ORD00627,13-05-2025,Furniture,Desk,West,Mumbai,Home Office,1169.02,577.16,12,Card,Standard
+ORD00628,30-09-2025,Technology,Keyboard,South,Hyderabad,Consumer,13414.38,2975.9,7,Card,First Class
+ORD00629,08-01-2024,Furniture,Wardrobe,South,Hyderabad,Home Office,5394.08,2296.17,10,Card,First Class
+ORD00630,08-02-2024,Technology,Router,North,Jaipur,Home Office,13905.81,3747.05,1,Card,First Class
+ORD00631,13-10-2024,Furniture,Table,South,Chennai,Corporate,1292.94,268.84,9,UPI,Standard
+ORD00632,20-03-2024,Office Supplies,Clipboard,East,Kolkata,Home Office,7139.53,1451.65,11,UPI,First Class
+ORD00633,08-06-2025,Office Supplies,File Folder,East,Patna,Corporate,8072.0,4001.18,8,UPI,First Class
+ORD00634,07-11-2024,Furniture,Bed,North,Jaipur,Home Office,4409.21,2142.3,10,UPI,Second Class
+ORD00635,01-10-2025,Technology,Tablet,West,Ahmedabad,Consumer,869.14,90.26,12,Card,Second Class
+ORD00636,20-09-2024,Technology,Keyboard,East,Patna,Consumer,3855.56,978.08,5,UPI,Standard
+ORD00637,18-12-2025,Office Supplies,Paper,West,Ahmedabad,Consumer,6755.13,1194.74,5,Card,Standard
+ORD00638,22-05-2025,Office Supplies,Notebook,North,Delhi,Corporate,14513.45,3799.37,3,Card,Standard
+ORD00639,19-10-2025,Office Supplies,Calculator,West,Mumbai,Corporate,8708.59,1421.82,1,Cash,Standard
+ORD00640,27-08-2024,Technology,Tablet,South,Hyderabad,Corporate,4590.37,925.14,9,UPI,First Class
+ORD00641,04-04-2025,Furniture,Stool,North,Delhi,Corporate,8003.59,2610.02,5,UPI,Second Class
+ORD00642,17-09-2025,Office Supplies,Notebook,East,Ranchi,Home Office,9597.62,1127.98,7,Card,Second Class
+ORD00643,04-09-2024,Furniture,Sofa,East,Patna,Home Office,9849.71,3383.75,11,UPI,First Class
+ORD00644,11-01-2024,Technology,Router,North,Chandigarh,Home Office,10385.15,4445.19,9,Cash,Standard
+ORD00645,17-10-2024,Technology,Phone,East,Ranchi,Corporate,1648.22,530.11,4,Cash,Standard
+ORD00646,05-09-2025,Technology,Webcam,East,Kolkata,Home Office,14083.73,3342.88,4,Cash,First Class
+ORD00647,08-07-2024,Technology,Monitor,West,Pune,Consumer,9880.28,1383.65,10,UPI,Standard
+ORD00648,13-03-2025,Furniture,Sofa,South,Chennai,Home Office,14049.11,3434.84,5,UPI,Second Class
+ORD00649,02-03-2024,Furniture,Desk,East,Patna,Corporate,11678.88,4051.17,6,Card,Standard
+ORD00650,21-04-2024,Furniture,Table,South,Bengaluru,Consumer,9193.5,3940.55,8,UPI,Second Class
+ORD00651,13-03-2024,Technology,Webcam,East,Patna,Home Office,10759.46,4935.2,2,UPI,Second Class
+ORD00652,11-11-2025,Furniture,Chair,South,Bengaluru,Corporate,9827.69,4910.43,1,Card,Standard
+ORD00653,04-05-2025,Office Supplies,Envelope,South,Chennai,Corporate,155.19,33.67,8,Card,First Class
+ORD00654,04-05-2024,Technology,Router,West,Mumbai,Home Office,5827.92,1307.18,8,UPI,Second Class
+ORD00655,09-01-2025,Furniture,Sofa,South,Bengaluru,Home Office,9520.86,1108.9,2,Card,Standard
+ORD00656,14-07-2024,Furniture,Sofa,West,Mumbai,Corporate,8361.68,944.83,11,UPI,Second Class
+ORD00657,23-05-2024,Technology,Scanner,South,Bengaluru,Consumer,13289.69,4316.58,4,Cash,Standard
+ORD00658,11-11-2024,Office Supplies,Clipboard,West,Pune,Corporate,5892.64,1077.79,11,UPI,Second Class
+ORD00659,01-05-2024,Technology,Laptop,North,Delhi,Consumer,5132.01,1085.91,7,UPI,First Class
+ORD00660,24-05-2024,Office Supplies,Calculator,West,Ahmedabad,Corporate,8732.25,1135.84,1,UPI,Standard
+ORD00661,09-10-2025,Furniture,Dining Table,East,Kolkata,Consumer,10549.32,4723.83,3,Card,Standard
+ORD00662,24-05-2025,Furniture,Dining Table,West,Ahmedabad,Home Office,1052.97,182.18,2,UPI,Standard
+ORD00663,15-02-2025,Technology,Mouse,South,Hyderabad,Corporate,12191.66,1306.01,11,Cash,First Class
+ORD00664,30-08-2025,Office Supplies,Tape,West,Pune,Consumer,12562.76,2295.96,1,Card,Standard
+ORD00665,25-03-2025,Technology,Printer,West,Pune,Consumer,2603.96,916.67,3,UPI,Standard
+ORD00666,08-01-2024,Technology,Monitor,South,Bengaluru,Consumer,332.89,101.6,1,Cash,First Class
+ORD00667,09-12-2025,Office Supplies,Clipboard,North,Jaipur,Consumer,10433.2,1910.36,8,Cash,Standard
+ORD00668,08-02-2024,Office Supplies,File Folder,South,Hyderabad,Home Office,3664.88,1576.56,12,Cash,First Class
+ORD00669,05-01-2024,Furniture,Dining Table,East,Ranchi,Home Office,12414.61,4711.59,7,Cash,Standard
+ORD00670,03-06-2025,Technology,Router,East,Ranchi,Consumer,5492.33,1074.02,9,Card,First Class
+ORD00671,30-04-2025,Office Supplies,Stapler,North,Delhi,Corporate,2986.41,541.6,11,Cash,Standard
+ORD00672,08-12-2024,Office Supplies,Notebook,East,Ranchi,Home Office,5526.48,2299.92,5,Card,Standard
+ORD00673,13-03-2024,Technology,Laptop,West,Mumbai,Consumer,11803.83,3611.68,2,UPI,Second Class
+ORD00674,23-08-2024,Office Supplies,Clipboard,North,Jaipur,Consumer,3061.4,701.85,6,Card,Standard
+ORD00675,22-08-2025,Technology,Mouse,South,Bengaluru,Corporate,5695.43,2345.01,8,Cash,Second Class
+ORD00676,17-07-2024,Technology,Mouse,South,Bengaluru,Home Office,5871.22,2615.27,12,Card,Second Class
+ORD00677,23-04-2024,Technology,Scanner,West,Mumbai,Corporate,10413.94,4958.49,3,Card,Second Class
+ORD00678,18-09-2025,Technology,Scanner,West,Pune,Consumer,9094.18,1674.98,11,UPI,First Class
+ORD00679,29-04-2025,Technology,Monitor,South,Chennai,Corporate,7389.28,751.74,10,Card,Standard
+ORD00680,01-06-2024,Office Supplies,Marker,West,Mumbai,Home Office,4976.71,1334.82,10,Cash,Second Class
+ORD00681,07-02-2025,Technology,Laptop,South,Chennai,Corporate,11552.24,5620.76,9,UPI,Standard
+ORD00682,20-02-2025,Furniture,Stool,West,Mumbai,Consumer,8421.46,4168.88,12,Cash,Second Class
+ORD00683,15-04-2025,Furniture,Bookcase,East,Kolkata,Home Office,7248.77,2740.51,12,UPI,First Class
+ORD00684,03-10-2025,Technology,Tablet,South,Bengaluru,Corporate,13125.57,4434.55,6,UPI,First Class
+ORD00685,03-10-2024,Technology,Monitor,South,Chennai,Home Office,5060.3,2463.93,7,UPI,First Class
+ORD00686,11-06-2025,Office Supplies,Stapler,East,Ranchi,Home Office,13224.62,2720.25,1,Card,Standard
+ORD00687,25-10-2025,Technology,Phone,North,Jaipur,Home Office,9325.09,3298.95,3,UPI,Standard
+ORD00688,17-08-2025,Office Supplies,Stapler,West,Pune,Home Office,3655.63,1661.77,8,Cash,First Class
+ORD00689,05-03-2024,Technology,Scanner,North,Jaipur,Corporate,7603.13,2515.33,1,Card,Second Class
+ORD00690,26-10-2024,Furniture,Wardrobe,East,Patna,Corporate,10676.4,2441.44,9,UPI,Second Class
+ORD00691,22-10-2024,Office Supplies,Pen,West,Pune,Consumer,1400.9,481.53,3,Cash,Standard
+ORD00692,24-01-2024,Furniture,Table,West,Pune,Corporate,2342.42,979.83,11,Card,First Class
+ORD00693,25-10-2024,Office Supplies,Paper,South,Hyderabad,Consumer,6359.94,1303.26,1,Cash,Standard
+ORD00694,12-05-2025,Technology,Router,North,Jaipur,Home Office,8722.7,2073.35,6,UPI,First Class
+ORD00695,24-06-2024,Office Supplies,Tape,South,Hyderabad,Corporate,4630.83,2070.99,5,Cash,Second Class
+ORD00696,25-09-2025,Furniture,Sofa,East,Kolkata,Consumer,5361.5,1702.97,3,UPI,First Class
+ORD00697,14-06-2024,Furniture,Desk,West,Ahmedabad,Consumer,10423.6,2433.47,3,Cash,Standard
+ORD00698,25-12-2025,Furniture,Dining Table,West,Pune,Consumer,3980.07,1696.31,9,UPI,Second Class
+ORD00699,04-05-2024,Furniture,Desk,North,Jaipur,Consumer,8144.01,3542.33,5,Card,Second Class
+ORD00700,05-12-2024,Technology,Tablet,North,Delhi,Home Office,163.99,33.55,9,UPI,Second Class
+ORD00701,06-12-2025,Furniture,Sofa,West,Ahmedabad,Consumer,10955.3,1436.06,6,UPI,Second Class
+ORD00702,01-04-2025,Technology,Keyboard,East,Patna,Corporate,469.45,118.77,4,Cash,Second Class
+ORD00703,19-07-2024,Technology,Webcam,West,Ahmedabad,Consumer,7943.86,1489.37,5,Cash,First Class
+ORD00704,27-02-2024,Furniture,Table,South,Bengaluru,Home Office,7407.93,1916.66,9,Card,Second Class
+ORD00705,11-11-2024,Technology,Phone,North,Jaipur,Corporate,5655.18,2183.69,6,UPI,Standard
+ORD00706,28-02-2025,Technology,Tablet,South,Hyderabad,Consumer,4400.65,782.13,7,UPI,First Class
+ORD00707,08-03-2024,Technology,Keyboard,West,Pune,Home Office,7171.74,1097.2,6,Card,Standard
+ORD00708,20-05-2024,Technology,Phone,North,Jaipur,Consumer,2705.91,852.77,10,Cash,Second Class
+ORD00709,07-11-2024,Furniture,Wardrobe,South,Bengaluru,Corporate,12359.71,4686.84,10,UPI,First Class
+ORD00710,13-10-2025,Furniture,Bookcase,East,Kolkata,Corporate,2394.96,909.92,11,Cash,First Class
+ORD00711,30-01-2024,Office Supplies,File Folder,South,Bengaluru,Consumer,7429.11,1670.53,4,Card,Second Class
+ORD00712,05-10-2025,Technology,Webcam,North,Chandigarh,Home Office,7259.24,2363.41,5,Card,First Class
+ORD00713,17-04-2025,Technology,Scanner,East,Patna,Home Office,2526.42,1204.08,6,Cash,Second Class
+ORD00714,19-02-2024,Technology,Laptop,North,Jaipur,Corporate,6350.76,858.36,6,Card,First Class
+ORD00715,10-07-2025,Office Supplies,Pen,West,Ahmedabad,Corporate,2830.39,1308.2,3,Card,First Class
+ORD00716,14-01-2024,Furniture,Sofa,North,Delhi,Consumer,8062.86,2897.37,3,UPI,Second Class
+ORD00717,07-06-2024,Furniture,Stool,South,Hyderabad,Home Office,13821.52,6009.44,4,Cash,Standard
+ORD00718,18-01-2024,Office Supplies,Clipboard,East,Patna,Corporate,6961.32,3267.92,3,Card,Second Class
+ORD00719,25-06-2024,Office Supplies,Envelope,West,Pune,Home Office,13356.92,3485.36,6,Card,Standard
+ORD00720,10-11-2024,Office Supplies,Pen,West,Mumbai,Consumer,12866.55,5700.61,4,Cash,Standard
+ORD00721,13-02-2024,Technology,Phone,East,Kolkata,Consumer,380.22,116.46,7,Cash,Standard
+ORD00722,04-11-2024,Office Supplies,Tape,East,Patna,Home Office,1871.94,746.52,2,Cash,Standard
+ORD00723,30-01-2024,Technology,Webcam,West,Ahmedabad,Consumer,13527.51,5763.9,6,Cash,First Class
+ORD00724,19-09-2025,Furniture,Dining Table,North,Jaipur,Consumer,2492.3,747.06,12,UPI,First Class
+ORD00725,24-06-2024,Technology,Monitor,East,Ranchi,Home Office,3333.27,1411.24,5,Cash,First Class
+ORD00726,19-04-2024,Technology,Mouse,South,Hyderabad,Consumer,10502.18,4473.4,11,Card,Second Class
+ORD00727,22-04-2025,Furniture,Bookcase,West,Pune,Consumer,1781.4,189.1,2,UPI,Standard
+ORD00728,28-04-2024,Furniture,Cabinet,North,Chandigarh,Corporate,10859.83,5072.64,8,Card,Second Class
+ORD00729,12-07-2024,Office Supplies,File Folder,South,Bengaluru,Consumer,8353.35,3205.72,7,Card,First Class
+ORD00730,19-06-2025,Furniture,Desk,East,Ranchi,Home Office,7425.56,3400.4,8,UPI,Standard
+ORD00731,21-06-2024,Technology,Keyboard,South,Hyderabad,Consumer,10456.05,1139.41,12,Card,Standard
+ORD00732,12-10-2024,Furniture,Bookcase,South,Bengaluru,Home Office,3569.76,1178.44,8,UPI,First Class
+ORD00733,07-06-2025,Furniture,Bed,North,Jaipur,Corporate,10033.49,1203.46,8,Cash,Second Class
+ORD00734,31-01-2024,Technology,Monitor,North,Jaipur,Consumer,7509.38,1867.22,3,UPI,Standard
+ORD00735,06-11-2024,Technology,Tablet,East,Kolkata,Home Office,5801.23,1324.53,3,UPI,Standard
+ORD00736,31-05-2025,Technology,Router,South,Hyderabad,Corporate,3108.78,731.07,8,UPI,Second Class
+ORD00737,27-01-2025,Office Supplies,Tape,East,Kolkata,Corporate,14861.6,2198.77,2,Card,Second Class
+ORD00738,24-12-2025,Furniture,Stool,East,Kolkata,Consumer,2735.35,646.19,5,Card,Second Class
+ORD00739,06-11-2025,Technology,Printer,South,Hyderabad,Home Office,11483.77,3128.84,8,UPI,First Class
+ORD00740,26-09-2024,Office Supplies,Calculator,South,Chennai,Corporate,12829.84,3814.64,7,UPI,Second Class
+ORD00741,10-01-2025,Office Supplies,Envelope,North,Jaipur,Corporate,1015.22,267.83,3,UPI,First Class
+ORD00742,25-12-2024,Technology,Scanner,South,Bengaluru,Consumer,6479.41,668.82,7,UPI,Standard
+ORD00743,27-04-2024,Technology,Mouse,North,Chandigarh,Corporate,1365.63,307.0,5,Cash,Standard
+ORD00744,07-03-2025,Office Supplies,Envelope,East,Patna,Corporate,9900.74,3277.25,9,Cash,First Class
+ORD00745,10-04-2024,Furniture,Dining Table,East,Patna,Corporate,5728.29,1969.84,10,Cash,First Class
+ORD00746,19-06-2024,Office Supplies,Stapler,North,Jaipur,Home Office,7591.25,1472.99,6,Card,Second Class
+ORD00747,07-08-2024,Furniture,Bookcase,South,Chennai,Corporate,12725.28,2355.96,9,Card,Standard
+ORD00748,15-08-2025,Furniture,Dining Table,South,Bengaluru,Consumer,9406.13,1098.86,12,UPI,Second Class
+ORD00749,05-11-2024,Furniture,Table,South,Hyderabad,Home Office,3225.11,586.13,11,Card,Second Class
+ORD00750,09-04-2025,Office Supplies,Tape,North,Delhi,Home Office,6273.28,2506.14,9,UPI,Standard
+ORD00751,23-04-2025,Technology,Router,West,Ahmedabad,Corporate,7538.13,1776.57,12,UPI,First Class
+ORD00752,03-06-2024,Office Supplies,Marker,East,Ranchi,Home Office,3089.66,973.26,4,UPI,Second Class
+ORD00753,20-10-2024,Furniture,Bed,North,Delhi,Home Office,9545.52,1542.68,5,Cash,Second Class
+ORD00754,08-09-2024,Office Supplies,Clipboard,West,Pune,Corporate,3653.4,1607.55,1,Card,Second Class
+ORD00755,19-05-2024,Office Supplies,Marker,South,Chennai,Consumer,13594.27,5698.77,5,Card,Second Class
+ORD00756,21-01-2024,Office Supplies,Tape,West,Ahmedabad,Consumer,12802.56,1465.7,8,Cash,Second Class
+ORD00757,10-02-2025,Office Supplies,File Folder,East,Patna,Home Office,13461.92,3114.16,2,Cash,Standard
+ORD00758,14-09-2024,Technology,Webcam,East,Ranchi,Corporate,9996.84,2677.47,9,Cash,Standard
+ORD00759,29-08-2024,Office Supplies,Pen,North,Jaipur,Corporate,12501.78,2564.18,12,Cash,Standard
+ORD00760,27-02-2024,Technology,Keyboard,West,Pune,Corporate,6648.18,2647.82,10,UPI,Second Class
+ORD00761,28-05-2024,Office Supplies,Pen,North,Chandigarh,Corporate,6414.34,1455.44,5,Card,First Class
+ORD00762,09-11-2025,Furniture,Sofa,East,Ranchi,Consumer,14505.4,3737.67,12,UPI,First Class
+ORD00763,04-05-2024,Technology,Printer,South,Hyderabad,Home Office,9620.34,2114.1,11,Cash,Second Class
+ORD00764,31-10-2024,Furniture,Chair,South,Hyderabad,Consumer,4583.23,575.06,4,Cash,Second Class
+ORD00765,27-04-2025,Office Supplies,Envelope,South,Bengaluru,Home Office,4183.14,1957.55,8,Card,Second Class
+ORD00766,06-03-2025,Office Supplies,Marker,East,Kolkata,Home Office,10507.38,3125.59,6,UPI,First Class
+ORD00767,07-07-2024,Office Supplies,Envelope,South,Chennai,Home Office,507.53,243.19,11,Card,First Class
+ORD00768,23-04-2024,Technology,Laptop,South,Bengaluru,Consumer,9461.61,3543.48,2,Cash,First Class
+ORD00769,23-09-2024,Office Supplies,Paper,South,Hyderabad,Consumer,6827.2,1028.16,3,UPI,First Class
+ORD00770,07-08-2025,Furniture,Sofa,West,Mumbai,Consumer,6276.0,2681.39,7,Cash,Standard
+ORD00771,21-06-2024,Office Supplies,Clipboard,West,Mumbai,Consumer,14614.5,6148.23,12,Card,First Class
+ORD00772,30-04-2024,Furniture,Dining Table,North,Delhi,Consumer,1427.01,503.49,10,UPI,First Class
+ORD00773,21-10-2024,Furniture,Stool,South,Bengaluru,Home Office,3444.81,1442.49,5,Card,Second Class
+ORD00774,24-11-2025,Technology,Phone,West,Ahmedabad,Consumer,3311.94,564.24,12,Card,Standard
+ORD00775,11-09-2024,Furniture,Desk,East,Patna,Corporate,14644.31,5942.75,8,UPI,First Class
+ORD00776,11-02-2025,Office Supplies,Calculator,East,Kolkata,Home Office,7086.34,1073.03,12,Cash,First Class
+ORD00777,28-08-2024,Furniture,Bed,North,Delhi,Corporate,1519.66,724.12,6,Card,First Class
+ORD00778,08-02-2025,Office Supplies,Clipboard,East,Kolkata,Home Office,3879.49,978.16,5,Card,Standard
+ORD00779,24-04-2025,Office Supplies,Notebook,West,Pune,Consumer,2631.01,796.84,6,Cash,Second Class
+ORD00780,26-05-2025,Office Supplies,Tape,South,Bengaluru,Corporate,3980.05,1491.29,3,UPI,Second Class
+ORD00781,16-11-2024,Furniture,Sofa,North,Chandigarh,Corporate,12460.88,1611.36,9,Cash,Second Class
+ORD00782,24-02-2024,Office Supplies,Calculator,West,Ahmedabad,Consumer,12810.2,3036.43,8,Cash,Standard
+ORD00783,28-04-2024,Technology,Keyboard,East,Patna,Corporate,3977.34,865.53,7,Cash,Second Class
+ORD00784,06-05-2024,Furniture,Wardrobe,South,Hyderabad,Corporate,7445.53,1203.68,3,Cash,Standard
+ORD00785,22-08-2025,Furniture,Desk,West,Ahmedabad,Consumer,7680.19,3002.06,11,UPI,Standard
+ORD00786,24-11-2025,Office Supplies,Clipboard,West,Pune,Consumer,13814.16,5546.9,8,Card,Standard
+ORD00787,06-06-2024,Furniture,Table,South,Hyderabad,Consumer,8896.04,1063.18,6,Cash,Second Class
+ORD00788,03-12-2024,Office Supplies,Calculator,South,Chennai,Consumer,14332.5,3759.68,1,UPI,First Class
+ORD00789,26-11-2024,Furniture,Cabinet,West,Mumbai,Consumer,12962.85,2325.23,5,UPI,Standard
+ORD00790,01-04-2024,Office Supplies,Clipboard,South,Bengaluru,Consumer,6042.99,2591.21,7,Cash,Standard
+ORD00791,01-11-2024,Furniture,Bed,North,Chandigarh,Corporate,11313.12,2696.76,2,Card,First Class
+ORD00792,23-07-2024,Furniture,Dining Table,West,Pune,Corporate,10016.25,1674.51,9,Card,Second Class
+ORD00793,09-07-2024,Furniture,Sofa,South,Bengaluru,Corporate,11371.71,1996.9,10,UPI,Second Class
+ORD00794,07-06-2024,Technology,Laptop,North,Jaipur,Corporate,10178.96,2452.68,12,UPI,First Class
+ORD00795,03-11-2024,Office Supplies,Tape,East,Patna,Consumer,7076.47,3314.1,8,Cash,First Class
+ORD00796,09-06-2025,Furniture,Bookcase,South,Hyderabad,Consumer,8571.18,2396.52,1,UPI,Second Class
+ORD00797,17-09-2024,Furniture,Table,South,Chennai,Home Office,10832.62,1894.3,6,Cash,First Class
+ORD00798,26-03-2024,Technology,Monitor,South,Bengaluru,Corporate,11814.04,1923.75,1,UPI,Second Class
+ORD00799,10-07-2024,Furniture,Dining Table,South,Chennai,Consumer,6804.22,1203.44,6,Cash,Standard
+ORD00800,08-02-2025,Office Supplies,Clipboard,North,Chandigarh,Consumer,1684.33,482.14,1,Cash,Standard
+ORD00801,08-09-2025,Office Supplies,Calculator,South,Chennai,Home Office,6135.86,1453.67,12,Card,Second Class
+ORD00802,05-11-2024,Office Supplies,Clipboard,North,Chandigarh,Consumer,10139.67,2270.1,7,Cash,Standard
+ORD00803,02-08-2024,Technology,Mouse,East,Kolkata,Corporate,10470.88,4447.1,1,UPI,Standard
+ORD00804,04-11-2024,Office Supplies,Stapler,South,Chennai,Corporate,12887.02,3667.22,2,Cash,Second Class
+ORD00805,11-05-2025,Furniture,Chair,East,Kolkata,Corporate,13545.99,2769.99,8,Cash,Second Class
+ORD00806,07-12-2024,Office Supplies,Stapler,West,Pune,Consumer,8584.51,1429.02,1,Cash,First Class
+ORD00807,24-10-2024,Office Supplies,Marker,South,Hyderabad,Consumer,11082.47,2899.89,9,Card,Second Class
+ORD00808,13-08-2025,Furniture,Wardrobe,South,Bengaluru,Corporate,10742.93,3101.23,7,UPI,Standard
+ORD00809,04-04-2025,Furniture,Bed,South,Bengaluru,Home Office,7472.35,929.67,6,Card,Standard
+ORD00810,24-08-2025,Technology,Printer,West,Pune,Home Office,5223.33,2126.72,4,Card,First Class
+ORD00811,20-11-2025,Office Supplies,Calculator,West,Pune,Home Office,10872.63,3738.57,7,UPI,Second Class
+ORD00812,12-05-2024,Furniture,Desk,West,Pune,Consumer,10391.39,4837.43,8,Cash,Standard
+ORD00813,02-08-2024,Office Supplies,Calculator,East,Patna,Home Office,14151.52,4280.98,4,Cash,Standard
+ORD00814,02-02-2024,Furniture,Sofa,North,Chandigarh,Consumer,2463.22,415.84,9,Card,Second Class
+ORD00815,29-12-2024,Technology,Webcam,West,Mumbai,Consumer,8473.52,2588.27,6,UPI,Second Class
+ORD00816,23-04-2024,Technology,Router,East,Ranchi,Consumer,851.29,103.43,8,UPI,First Class
+ORD00817,05-01-2025,Technology,Router,East,Ranchi,Consumer,1670.63,414.37,4,UPI,Second Class
+ORD00818,08-12-2024,Office Supplies,Calculator,South,Chennai,Consumer,13070.34,5728.49,6,Cash,Standard
+ORD00819,01-06-2025,Furniture,Bed,East,Kolkata,Consumer,12538.72,3893.71,5,Cash,Second Class
+ORD00820,07-03-2025,Furniture,Bed,North,Chandigarh,Consumer,10008.43,4397.26,9,Cash,Second Class
+ORD00821,29-03-2025,Furniture,Bed,South,Chennai,Consumer,11939.65,4242.04,1,Cash,First Class
+ORD00822,20-03-2025,Office Supplies,Pen,East,Patna,Consumer,4790.59,513.66,3,Card,Standard
+ORD00823,29-10-2024,Office Supplies,Paper,East,Ranchi,Corporate,14702.7,2651.95,9,Card,First Class
+ORD00824,13-10-2024,Office Supplies,Tape,North,Chandigarh,Home Office,11166.19,1522.04,1,UPI,Standard
+ORD00825,29-10-2025,Office Supplies,Marker,South,Chennai,Corporate,3156.49,890.86,10,UPI,Second Class
+ORD00826,09-05-2024,Office Supplies,Marker,West,Pune,Home Office,1355.79,386.44,7,UPI,Second Class
+ORD00827,29-01-2024,Technology,Monitor,North,Chandigarh,Home Office,5176.56,1272.01,1,UPI,Second Class
+ORD00828,22-09-2024,Technology,Printer,South,Chennai,Home Office,1745.58,830.93,6,UPI,Second Class
+ORD00829,13-12-2024,Technology,Laptop,East,Patna,Consumer,4539.62,931.79,8,UPI,First Class
+ORD00830,09-08-2025,Office Supplies,Tape,West,Pune,Home Office,4558.1,1063.09,12,Cash,First Class
+ORD00831,10-04-2025,Furniture,Wardrobe,West,Mumbai,Consumer,4984.92,1331.23,6,Cash,First Class
+ORD00832,07-08-2024,Furniture,Bed,East,Kolkata,Corporate,1026.69,148.46,8,Cash,Second Class
+ORD00833,21-08-2025,Office Supplies,Tape,South,Chennai,Corporate,8428.63,1588.54,5,UPI,Second Class
+ORD00834,13-04-2025,Furniture,Stool,South,Bengaluru,Consumer,2250.76,1010.93,12,UPI,First Class
+ORD00835,13-01-2025,Office Supplies,Pen,West,Pune,Consumer,7153.0,1440.62,9,UPI,Second Class
+ORD00836,15-01-2025,Technology,Monitor,North,Chandigarh,Corporate,4414.9,1284.25,2,Card,Second Class
+ORD00837,08-11-2024,Furniture,Stool,East,Kolkata,Corporate,2217.88,585.85,1,Cash,Standard
+ORD00838,03-03-2025,Office Supplies,Calculator,East,Kolkata,Corporate,8258.31,3905.97,1,UPI,Second Class
+ORD00839,15-05-2024,Office Supplies,Calculator,North,Jaipur,Consumer,7180.89,1522.25,10,UPI,First Class
+ORD00840,11-11-2025,Furniture,Stool,South,Bengaluru,Home Office,13008.55,4812.04,10,Card,Second Class
+ORD00841,11-10-2024,Technology,Phone,North,Chandigarh,Home Office,782.71,181.45,8,Cash,Standard
+ORD00842,16-07-2024,Office Supplies,Notebook,North,Chandigarh,Home Office,9712.88,2354.74,2,UPI,First Class
+ORD00843,28-06-2025,Technology,Webcam,West,Pune,Consumer,7589.32,3738.0,11,Cash,Second Class
+ORD00844,26-08-2025,Technology,Mouse,South,Bengaluru,Consumer,12123.12,3118.77,7,Card,Standard
+ORD00845,20-09-2024,Furniture,Bed,West,Pune,Consumer,458.45,132.42,7,Cash,Standard
+ORD00846,10-11-2024,Office Supplies,Paper,North,Delhi,Corporate,2821.77,543.69,3,UPI,Standard
+ORD00847,11-04-2024,Technology,Webcam,North,Delhi,Corporate,504.85,240.61,7,Cash,Second Class
+ORD00848,23-08-2025,Furniture,Sofa,South,Bengaluru,Consumer,872.98,352.82,10,Card,First Class
+ORD00849,08-03-2024,Office Supplies,Marker,East,Patna,Corporate,1003.42,315.14,7,Cash,Second Class
+ORD00850,09-09-2024,Office Supplies,Stapler,East,Patna,Home Office,8355.72,2218.7,2,UPI,Standard
+ORD00851,25-05-2024,Furniture,Dining Table,South,Hyderabad,Corporate,1350.23,331.73,4,UPI,Standard
+ORD00852,27-09-2025,Technology,Router,South,Chennai,Corporate,6830.96,3412.74,8,UPI,Standard
+ORD00853,25-12-2024,Technology,Laptop,South,Hyderabad,Home Office,9008.23,1479.2,7,Cash,First Class
+ORD00854,01-04-2024,Office Supplies,File Folder,East,Kolkata,Corporate,11113.83,3053.72,5,UPI,Standard
+ORD00855,29-11-2025,Technology,Router,North,Jaipur,Corporate,3241.67,966.25,6,UPI,Second Class
+ORD00856,15-04-2025,Office Supplies,Calculator,North,Delhi,Home Office,9967.93,3701.54,4,Card,Standard
+ORD00857,26-06-2024,Office Supplies,Paper,East,Ranchi,Corporate,7200.28,1003.88,11,UPI,First Class
+ORD00858,20-03-2024,Office Supplies,Calculator,South,Chennai,Home Office,1309.12,195.47,11,Cash,First Class
+ORD00859,14-12-2025,Furniture,Table,North,Jaipur,Consumer,12429.26,4434.93,3,Cash,Second Class
+ORD00860,27-11-2025,Furniture,Bookcase,South,Bengaluru,Home Office,3400.66,1673.42,5,Card,Standard
+ORD00861,07-02-2024,Technology,Webcam,North,Chandigarh,Corporate,3395.1,366.51,6,Card,First Class
+ORD00862,23-04-2024,Office Supplies,Clipboard,West,Mumbai,Corporate,3021.69,518.37,7,UPI,First Class
+ORD00863,01-08-2025,Furniture,Desk,West,Ahmedabad,Consumer,11108.34,2567.47,10,Cash,First Class
+ORD00864,07-10-2024,Technology,Monitor,West,Pune,Consumer,14010.09,2210.91,9,UPI,Standard
+ORD00865,18-10-2025,Office Supplies,Tape,North,Chandigarh,Home Office,8445.73,2689.37,7,UPI,Standard
+ORD00866,05-01-2025,Furniture,Bed,South,Hyderabad,Home Office,1913.59,560.07,8,Cash,First Class
+ORD00867,18-07-2024,Technology,Laptop,North,Jaipur,Corporate,8032.91,3000.32,7,Cash,First Class
+ORD00868,14-11-2024,Technology,Mouse,South,Bengaluru,Consumer,13763.23,5797.75,6,UPI,First Class
+ORD00869,08-12-2024,Technology,Laptop,South,Hyderabad,Corporate,12140.08,3192.69,11,Cash,Standard
+ORD00870,15-03-2024,Furniture,Bookcase,North,Delhi,Home Office,12342.34,3605.57,4,UPI,Second Class
+ORD00871,16-11-2024,Technology,Tablet,East,Kolkata,Home Office,14620.43,1949.11,7,Cash,Standard
+ORD00872,24-11-2025,Technology,Tablet,East,Patna,Consumer,9200.01,3010.84,2,UPI,Standard
+ORD00873,06-11-2025,Furniture,Bed,South,Bengaluru,Home Office,9297.8,3119.94,10,Cash,Second Class
+ORD00874,27-01-2024,Furniture,Stool,South,Chennai,Corporate,9326.54,3396.29,11,UPI,Second Class
+ORD00875,17-07-2024,Office Supplies,Stapler,East,Kolkata,Home Office,283.1,60.78,10,Cash,First Class
+ORD00876,05-09-2024,Office Supplies,File Folder,North,Jaipur,Consumer,7272.85,1830.28,3,Cash,Standard
+ORD00877,20-08-2025,Technology,Printer,South,Chennai,Home Office,14400.15,2854.84,5,Cash,Standard
+ORD00878,04-11-2025,Furniture,Sofa,North,Jaipur,Home Office,5595.57,2779.7,10,Cash,Standard
+ORD00879,25-07-2024,Technology,Router,East,Patna,Consumer,5222.86,571.36,11,Card,Standard
+ORD00880,09-12-2024,Office Supplies,Calculator,South,Chennai,Home Office,10416.97,1658.35,10,Card,Second Class
+ORD00881,12-08-2024,Furniture,Desk,East,Patna,Consumer,13153.97,1786.08,8,UPI,Standard
+ORD00882,19-01-2025,Office Supplies,Stapler,South,Chennai,Consumer,3275.76,1007.96,6,Card,Standard
+ORD00883,24-10-2024,Technology,Scanner,East,Kolkata,Corporate,5432.51,1510.91,3,Cash,First Class
+ORD00884,25-09-2024,Office Supplies,Envelope,East,Kolkata,Home Office,3066.93,1184.94,4,Cash,Second Class
+ORD00885,22-01-2024,Office Supplies,Stapler,West,Mumbai,Home Office,420.23,68.43,2,Cash,Second Class
+ORD00886,07-11-2025,Office Supplies,Pen,North,Delhi,Consumer,4645.58,1876.54,6,UPI,First Class
+ORD00887,15-07-2024,Furniture,Table,East,Kolkata,Home Office,13252.57,5932.94,4,Card,First Class
+ORD00888,24-08-2025,Furniture,Cabinet,South,Chennai,Consumer,3743.79,1802.72,10,UPI,Second Class
+ORD00889,04-06-2025,Technology,Scanner,West,Mumbai,Home Office,9478.94,3677.55,3,Card,Standard
+ORD00890,22-10-2025,Office Supplies,Pen,South,Chennai,Home Office,9261.81,4010.61,7,Card,Second Class
+ORD00891,21-05-2025,Office Supplies,Calculator,West,Pune,Corporate,10716.05,3105.62,8,Card,First Class
+ORD00892,09-02-2025,Furniture,Dining Table,East,Kolkata,Consumer,3370.94,1411.75,4,Card,Second Class
+ORD00893,29-10-2024,Furniture,Dining Table,West,Pune,Corporate,3892.49,1814.28,2,UPI,Second Class
+ORD00894,23-04-2025,Technology,Webcam,East,Patna,Corporate,7732.71,2825.92,8,Card,Second Class
+ORD00895,22-10-2025,Furniture,Cabinet,North,Jaipur,Consumer,468.3,151.41,5,Card,Standard
+ORD00896,03-01-2025,Furniture,Wardrobe,East,Patna,Consumer,13906.43,6405.81,2,UPI,Standard
+ORD00897,08-10-2024,Furniture,Bookcase,North,Jaipur,Consumer,4610.46,801.18,11,UPI,First Class
+ORD00898,17-02-2025,Technology,Router,North,Delhi,Corporate,11574.13,4482.22,6,UPI,First Class
+ORD00899,30-04-2025,Technology,Tablet,West,Pune,Consumer,3490.92,735.42,4,UPI,First Class
+ORD00900,15-03-2025,Office Supplies,Calculator,South,Hyderabad,Home Office,11899.53,4459.59,4,Card,Standard
+ORD00901,10-01-2024,Furniture,Stool,East,Patna,Corporate,2170.36,326.64,5,UPI,Second Class
+ORD00902,04-07-2025,Furniture,Bookcase,South,Hyderabad,Corporate,10317.87,3494.17,12,Card,First Class
+ORD00903,04-08-2025,Technology,Webcam,East,Kolkata,Home Office,2390.0,284.28,6,UPI,First Class
+ORD00904,11-07-2024,Office Supplies,Marker,South,Bengaluru,Corporate,14235.52,6754.99,7,Cash,Second Class
+ORD00905,02-02-2024,Office Supplies,Calculator,North,Delhi,Home Office,2654.21,610.59,3,UPI,Second Class
+ORD00906,26-08-2024,Technology,Keyboard,West,Mumbai,Corporate,13679.05,4728.06,4,UPI,First Class
+ORD00907,04-02-2025,Technology,Tablet,East,Patna,Consumer,7826.12,3375.17,7,Cash,Standard
+ORD00908,13-05-2024,Office Supplies,Marker,South,Chennai,Consumer,1124.57,132.66,4,Card,Second Class
+ORD00909,29-05-2025,Office Supplies,Calculator,West,Ahmedabad,Home Office,8668.86,3258.4,4,UPI,Second Class
+ORD00910,09-09-2024,Furniture,Bookcase,East,Kolkata,Home Office,6741.4,1147.16,10,Card,First Class
+ORD00911,12-04-2025,Furniture,Stool,South,Chennai,Corporate,682.36,316.31,11,UPI,First Class
+ORD00912,18-03-2025,Furniture,Bed,West,Pune,Corporate,3812.11,533.75,12,Card,First Class
+ORD00913,07-10-2024,Technology,Webcam,East,Patna,Home Office,10509.81,5071.34,3,UPI,Second Class
+ORD00914,12-01-2025,Office Supplies,Pen,West,Pune,Consumer,6228.04,1216.06,2,Cash,First Class
+ORD00915,28-01-2024,Furniture,Bed,South,Bengaluru,Consumer,3866.22,1150.49,8,UPI,First Class
+ORD00916,08-02-2024,Office Supplies,Calculator,South,Hyderabad,Consumer,11214.77,1768.47,7,Card,Standard
+ORD00917,25-03-2024,Office Supplies,Paper,North,Chandigarh,Home Office,11255.27,3445.2,2,UPI,Standard
+ORD00918,19-01-2024,Office Supplies,Calculator,West,Pune,Home Office,12324.36,2013.49,3,Cash,Standard
+ORD00919,06-10-2024,Furniture,Table,South,Bengaluru,Consumer,1256.02,244.38,11,Card,Second Class
+ORD00920,12-10-2025,Technology,Mouse,East,Ranchi,Home Office,8031.25,2595.51,1,UPI,First Class
+ORD00921,19-02-2024,Office Supplies,Pen,South,Chennai,Corporate,4694.03,2248.6,1,Cash,Standard
+ORD00922,11-12-2024,Furniture,Bookcase,West,Mumbai,Consumer,338.97,165.7,1,UPI,First Class
+ORD00923,08-06-2025,Technology,Mouse,East,Ranchi,Consumer,2601.46,1126.9,7,Card,Second Class
+ORD00924,06-08-2024,Office Supplies,Stapler,West,Ahmedabad,Consumer,5986.45,1968.63,4,Card,Second Class
+ORD00925,13-08-2024,Technology,Laptop,South,Chennai,Consumer,4811.98,1656.89,8,UPI,Second Class
+ORD00926,05-09-2025,Office Supplies,Clipboard,North,Delhi,Corporate,1103.24,455.17,5,Cash,First Class
+ORD00927,14-12-2025,Office Supplies,Clipboard,West,Pune,Corporate,14389.62,3742.07,11,UPI,First Class
+ORD00928,08-05-2025,Technology,Scanner,West,Ahmedabad,Consumer,11449.57,2575.58,11,Card,Standard
+ORD00929,24-08-2025,Office Supplies,Clipboard,South,Hyderabad,Home Office,7714.29,1568.12,9,Cash,Standard
+ORD00930,26-09-2025,Technology,Webcam,East,Patna,Consumer,3622.31,1190.29,4,Cash,Standard
+ORD00931,31-08-2024,Furniture,Stool,North,Delhi,Home Office,2359.89,987.01,1,UPI,Second Class
+ORD00932,17-06-2025,Office Supplies,Envelope,West,Pune,Corporate,4831.33,894.82,1,UPI,Second Class
+ORD00933,11-09-2024,Technology,Mouse,North,Jaipur,Home Office,3709.51,1054.52,11,UPI,First Class
+ORD00934,07-03-2024,Technology,Webcam,South,Chennai,Corporate,4892.39,1580.51,1,Cash,Standard
+ORD00935,29-08-2024,Technology,Keyboard,West,Mumbai,Home Office,1467.21,385.8,4,Cash,Second Class
+ORD00936,12-09-2025,Office Supplies,Calculator,North,Delhi,Consumer,10852.94,4363.21,3,Card,Second Class
+ORD00937,11-02-2025,Office Supplies,Calculator,West,Pune,Corporate,12950.14,3982.58,6,Cash,Second Class
+ORD00938,25-01-2025,Furniture,Bed,South,Bengaluru,Corporate,12312.1,2247.9,1,Cash,Second Class
+ORD00939,09-11-2024,Office Supplies,Tape,West,Ahmedabad,Corporate,10927.06,4338.95,8,Card,Second Class
+ORD00940,07-06-2024,Office Supplies,Clipboard,South,Bengaluru,Consumer,5065.19,1084.23,4,Cash,Standard
+ORD00941,17-01-2025,Office Supplies,Envelope,South,Hyderabad,Corporate,13892.8,1721.12,12,Card,Second Class
+ORD00942,29-01-2025,Office Supplies,Clipboard,East,Patna,Home Office,13286.49,1368.65,2,Cash,Standard
+ORD00943,14-12-2025,Furniture,Sofa,North,Chandigarh,Consumer,10666.01,2623.92,6,UPI,Second Class
+ORD00944,24-12-2025,Furniture,Bookcase,West,Pune,Home Office,614.16,107.32,11,Cash,First Class
+ORD00945,10-09-2024,Office Supplies,Paper,North,Chandigarh,Home Office,6886.51,1567.19,5,UPI,First Class
+ORD00946,24-12-2025,Technology,Laptop,East,Kolkata,Home Office,9701.52,1292.7,7,Cash,First Class
+ORD00947,05-11-2025,Technology,Phone,West,Pune,Corporate,3867.78,1466.32,9,UPI,Second Class
+ORD00948,26-05-2024,Office Supplies,Marker,East,Kolkata,Corporate,9579.09,1813.55,6,UPI,Standard
+ORD00949,09-04-2024,Office Supplies,Marker,North,Delhi,Consumer,14806.68,2568.13,1,UPI,Second Class
+ORD00950,21-12-2025,Office Supplies,Marker,North,Chandigarh,Consumer,6521.15,2800.44,3,Cash,Second Class
+ORD00951,01-03-2024,Technology,Router,East,Patna,Home Office,8549.67,3547.86,4,Cash,Standard
+ORD00952,19-06-2024,Furniture,Bed,South,Chennai,Consumer,13703.27,6253.1,11,Card,Standard
+ORD00953,11-05-2025,Furniture,Table,North,Delhi,Home Office,5198.06,1381.34,8,Cash,Standard
+ORD00954,04-08-2024,Technology,Printer,East,Ranchi,Home Office,8778.44,921.32,2,Cash,Second Class
+ORD00955,10-12-2024,Office Supplies,Tape,North,Jaipur,Corporate,7151.15,2611.51,7,UPI,Second Class
+ORD00956,04-12-2024,Furniture,Bookcase,North,Chandigarh,Consumer,6037.22,1543.57,6,Cash,Second Class
+ORD00957,17-12-2025,Office Supplies,Marker,West,Mumbai,Consumer,9068.45,1382.01,5,Card,Second Class
+ORD00958,18-01-2024,Office Supplies,Calculator,South,Chennai,Home Office,2900.23,306.05,6,Card,Standard
+ORD00959,24-03-2024,Office Supplies,Envelope,South,Bengaluru,Corporate,9140.77,3107.26,10,Card,Second Class
+ORD00960,08-08-2025,Office Supplies,Pen,South,Hyderabad,Home Office,9146.89,1968.62,9,UPI,Standard
+ORD00961,21-06-2024,Technology,Tablet,East,Patna,Corporate,12502.08,1268.69,8,Cash,Second Class
+ORD00962,17-12-2025,Office Supplies,Tape,West,Mumbai,Consumer,3253.45,646.46,11,Cash,Second Class
+ORD00963,20-09-2024,Office Supplies,Notebook,West,Pune,Home Office,13549.46,2621.5,4,Card,First Class
+ORD00964,12-08-2025,Technology,Keyboard,South,Bengaluru,Home Office,11953.55,4385.51,4,Cash,First Class
+ORD00965,26-08-2024,Furniture,Bed,South,Chennai,Consumer,9667.32,2660.83,7,Card,Standard
+ORD00966,28-04-2024,Furniture,Table,East,Kolkata,Home Office,5169.54,1360.21,4,Card,Standard
+ORD00967,09-03-2025,Furniture,Bed,East,Patna,Corporate,1022.09,292.07,7,Card,First Class
+ORD00968,19-11-2024,Technology,Router,West,Mumbai,Consumer,5990.15,1705.29,8,Card,Standard
+ORD00969,05-02-2024,Furniture,Stool,West,Ahmedabad,Home Office,4322.55,869.59,12,Card,Second Class
+ORD00970,21-05-2025,Office Supplies,Pen,North,Chandigarh,Corporate,8652.18,2142.01,4,UPI,Second Class
+ORD00971,18-12-2025,Technology,Scanner,West,Ahmedabad,Home Office,3238.13,670.09,4,Cash,Standard
+ORD00972,15-07-2025,Furniture,Bed,North,Chandigarh,Corporate,13694.41,5975.18,1,Card,Second Class
+ORD00973,16-10-2024,Office Supplies,Calculator,North,Jaipur,Home Office,5926.84,1712.04,5,Cash,First Class
+ORD00974,27-12-2025,Office Supplies,Marker,East,Kolkata,Corporate,4918.94,902.57,1,Card,First Class
+ORD00975,02-08-2024,Technology,Webcam,West,Pune,Consumer,10469.74,4015.85,3,UPI,Standard
+ORD00976,20-01-2025,Office Supplies,Notebook,North,Chandigarh,Corporate,12856.51,5903.98,3,UPI,Standard
+ORD00977,27-10-2025,Technology,Monitor,North,Jaipur,Corporate,2776.53,1329.99,9,UPI,Second Class
+ORD00978,05-12-2025,Technology,Phone,West,Mumbai,Home Office,1870.16,638.36,5,Cash,First Class
+ORD00979,09-10-2025,Office Supplies,Marker,East,Patna,Home Office,12986.95,3115.25,5,Card,Second Class
+ORD00980,18-08-2024,Technology,Monitor,East,Kolkata,Consumer,1918.57,467.05,9,UPI,First Class
+ORD00981,28-01-2025,Office Supplies,Calculator,North,Chandigarh,Corporate,11205.85,2042.41,3,UPI,First Class
+ORD00982,08-07-2024,Furniture,Sofa,West,Mumbai,Corporate,4945.91,1060.86,9,UPI,Standard
+ORD00983,29-10-2025,Furniture,Wardrobe,South,Bengaluru,Consumer,7831.63,2084.09,12,Cash,First Class
+ORD00984,10-02-2024,Technology,Keyboard,West,Mumbai,Consumer,8365.35,1504.05,2,UPI,Standard
+ORD00985,07-05-2024,Office Supplies,Paper,East,Ranchi,Home Office,3925.73,780.33,2,Card,Second Class
+ORD00986,27-10-2024,Office Supplies,Paper,South,Chennai,Home Office,101.27,38.46,9,UPI,Second Class
+ORD00987,12-09-2025,Technology,Webcam,South,Chennai,Home Office,4762.75,646.24,6,UPI,Standard
+ORD00988,17-05-2024,Office Supplies,Pen,East,Kolkata,Home Office,647.34,286.99,4,UPI,Standard
+ORD00989,18-09-2024,Office Supplies,Envelope,North,Delhi,Corporate,10963.66,3631.1,9,Card,First Class
+ORD00990,26-05-2024,Technology,Phone,South,Bengaluru,Home Office,14176.63,3251.97,12,Cash,Standard
+ORD00991,11-09-2025,Office Supplies,File Folder,West,Ahmedabad,Consumer,5644.92,1338.26,9,Card,Standard
+ORD00992,07-05-2024,Furniture,Bed,South,Bengaluru,Home Office,14463.86,5800.02,5,Cash,First Class
+ORD00993,06-10-2024,Office Supplies,Marker,East,Patna,Consumer,9638.64,3420.49,6,Cash,Second Class
+ORD00994,28-06-2024,Technology,Monitor,South,Bengaluru,Home Office,5741.62,2629.66,2,UPI,Second Class
+ORD00995,18-07-2025,Office Supplies,Calculator,East,Ranchi,Corporate,5298.61,1436.65,5,UPI,Standard
+ORD00996,28-06-2025,Technology,Keyboard,North,Jaipur,Home Office,2792.02,495.77,11,UPI,Second Class
+ORD00997,04-11-2025,Furniture,Dining Table,West,Pune,Consumer,241.51,71.14,3,Cash,Second Class
+ORD00998,25-11-2025,Office Supplies,File Folder,East,Ranchi,Home Office,9623.98,3387.06,4,Card,First Class
+ORD00999,14-03-2025,Furniture,Desk,South,Hyderabad,Home Office,11997.19,3588.46,5,UPI,Standard
+ORD01000,22-03-2024,Furniture,Table,North,Jaipur,Consumer,11581.62,1875.08,11,UPI,Standard
+ORD01001,11-01-2024,Technology,Keyboard,East,Kolkata,Corporate,11176.8,3110.91,8,UPI,First Class
+ORD01002,15-12-2025,Office Supplies,Paper,South,Hyderabad,Consumer,7773.67,783.73,9,Card,Standard
+ORD01003,07-09-2024,Office Supplies,Stapler,East,Ranchi,Home Office,6432.19,1841.34,6,UPI,First Class
+ORD01004,18-08-2024,Office Supplies,Clipboard,East,Ranchi,Consumer,6784.92,2935.07,9,Cash,Second Class
+ORD01005,25-04-2024,Technology,Router,North,Delhi,Corporate,6398.56,2229.02,6,UPI,Standard
+ORD01006,08-10-2025,Office Supplies,Pen,North,Jaipur,Home Office,7298.56,2876.36,1,Card,Standard
+ORD01007,30-12-2024,Furniture,Wardrobe,East,Patna,Consumer,13398.16,2152.54,1,UPI,Second Class
+ORD01008,15-02-2025,Furniture,Sofa,North,Delhi,Corporate,176.8,25.45,3,Cash,Standard
+ORD01009,06-05-2024,Furniture,Stool,West,Mumbai,Corporate,7983.54,1122.45,7,Cash,Standard
+ORD01010,05-07-2024,Office Supplies,File Folder,West,Pune,Home Office,5990.85,2278.24,7,Card,Standard
+ORD01011,27-12-2025,Furniture,Stool,West,Mumbai,Consumer,5370.69,1753.08,6,Cash,Standard
+ORD01012,13-06-2024,Furniture,Chair,West,Pune,Home Office,6373.73,2342.44,1,Cash,Second Class
+ORD01013,10-05-2024,Office Supplies,File Folder,East,Patna,Corporate,7387.11,2229.23,11,Card,First Class
+ORD01014,08-06-2024,Office Supplies,Marker,West,Mumbai,Corporate,14369.41,2628.38,3,UPI,Standard
+ORD01015,09-01-2024,Office Supplies,Stapler,East,Ranchi,Corporate,12464.55,4090.04,10,Card,Second Class
+ORD01016,10-07-2024,Furniture,Stool,East,Patna,Consumer,3791.43,1664.44,9,Card,Standard
+ORD01017,18-12-2025,Furniture,Bookcase,South,Bengaluru,Home Office,7161.0,1338.49,2,UPI,First Class
+ORD01018,15-07-2024,Technology,Mouse,West,Mumbai,Consumer,1894.87,643.28,5,Card,Standard
+ORD01019,10-10-2025,Office Supplies,Stapler,East,Kolkata,Consumer,5767.25,1672.57,12,Cash,Second Class
+ORD01020,02-10-2024,Furniture,Stool,East,Ranchi,Corporate,6463.39,3098.15,2,Card,Second Class
+ORD01021,23-02-2024,Office Supplies,Marker,West,Pune,Home Office,13437.08,5741.66,1,UPI,Second Class
+ORD01022,15-09-2024,Technology,Printer,South,Hyderabad,Corporate,13636.38,6268.58,3,Card,Second Class
+ORD01023,05-12-2024,Furniture,Table,East,Ranchi,Corporate,303.56,84.78,3,UPI,Second Class
+ORD01024,30-03-2024,Office Supplies,Clipboard,North,Delhi,Consumer,9788.7,4071.97,7,Cash,First Class
+ORD01025,14-07-2024,Office Supplies,Clipboard,East,Kolkata,Consumer,8839.77,1194.51,11,UPI,Second Class
+ORD01026,30-06-2025,Technology,Monitor,North,Jaipur,Home Office,10907.72,1135.95,4,Cash,Standard
+ORD01027,21-12-2024,Technology,Mouse,South,Chennai,Corporate,10702.89,1534.42,9,Card,First Class
+ORD01028,23-01-2024,Office Supplies,Pen,South,Bengaluru,Consumer,7294.03,2118.88,9,UPI,Second Class
+ORD01029,13-07-2024,Office Supplies,Paper,North,Delhi,Home Office,14341.46,6821.98,12,Card,Second Class
+ORD01030,03-02-2025,Office Supplies,Tape,East,Kolkata,Corporate,6622.4,1962.14,9,UPI,Second Class
+ORD01031,09-06-2025,Technology,Keyboard,East,Kolkata,Corporate,8621.28,2268.73,1,UPI,First Class
+ORD01032,19-07-2025,Office Supplies,Tape,North,Jaipur,Consumer,12801.88,4883.34,5,Cash,Standard
+ORD01033,16-05-2024,Technology,Router,West,Pune,Corporate,682.45,300.79,5,Cash,First Class
+ORD01034,28-11-2024,Technology,Mouse,East,Kolkata,Consumer,9764.82,2411.2,6,UPI,First Class
+ORD01035,11-01-2024,Furniture,Desk,South,Chennai,Corporate,4493.94,475.89,11,Cash,First Class
+ORD01036,18-04-2024,Furniture,Desk,North,Delhi,Home Office,8107.09,879.58,10,UPI,First Class
+ORD01037,06-10-2025,Furniture,Sofa,West,Pune,Corporate,3387.52,1329.54,10,Cash,Second Class
+ORD01038,15-04-2025,Technology,Phone,North,Delhi,Consumer,13542.31,6263.64,3,Cash,Standard
+ORD01039,07-02-2025,Office Supplies,Calculator,West,Ahmedabad,Home Office,4302.46,1617.45,3,UPI,Standard
+ORD01040,12-04-2024,Technology,Keyboard,East,Patna,Home Office,3754.28,511.89,7,UPI,Standard
+ORD01041,21-10-2025,Office Supplies,Notebook,East,Patna,Consumer,5821.46,2654.5,1,Cash,Standard
+ORD01042,18-04-2024,Technology,Printer,West,Ahmedabad,Home Office,9034.59,1653.69,1,UPI,Second Class
+ORD01043,16-06-2024,Office Supplies,Pen,West,Mumbai,Corporate,7258.34,1995.02,8,Card,Second Class
+ORD01044,22-01-2024,Technology,Mouse,East,Ranchi,Consumer,10411.41,2592.5,2,Cash,First Class
+ORD01045,13-03-2025,Furniture,Table,South,Bengaluru,Corporate,118.04,48.43,4,Cash,Second Class
+ORD01046,18-05-2025,Office Supplies,File Folder,West,Ahmedabad,Consumer,5832.68,853.38,2,Cash,Standard
+ORD01047,14-02-2024,Technology,Printer,North,Delhi,Home Office,9273.88,4197.91,2,Cash,Standard
+ORD01048,04-12-2025,Furniture,Wardrobe,North,Chandigarh,Corporate,2802.35,924.5,11,UPI,Second Class
+ORD01049,19-03-2024,Furniture,Table,North,Jaipur,Consumer,9959.8,1263.37,12,Cash,First Class
+ORD01050,09-03-2024,Technology,Scanner,West,Pune,Consumer,6755.76,1224.55,8,UPI,Second Class
+ORD01051,27-12-2024,Office Supplies,File Folder,West,Mumbai,Corporate,4913.5,2206.09,7,Card,Second Class
+ORD01052,27-01-2025,Furniture,Bed,North,Delhi,Corporate,12051.9,2873.39,4,UPI,Second Class
+ORD01053,17-08-2025,Office Supplies,Tape,South,Chennai,Home Office,8089.57,3300.17,2,Card,First Class
+ORD01054,06-01-2025,Office Supplies,Stapler,East,Kolkata,Home Office,5489.47,2298.38,1,Card,Standard
+ORD01055,28-10-2024,Technology,Laptop,North,Jaipur,Corporate,12746.4,1953.91,3,Cash,First Class
+ORD01056,21-12-2025,Furniture,Bookcase,West,Mumbai,Consumer,932.4,414.81,12,Card,First Class
+ORD01057,03-05-2025,Technology,Phone,North,Delhi,Home Office,10550.89,2478.42,2,Cash,Standard
+ORD01058,02-06-2024,Technology,Scanner,West,Mumbai,Consumer,3751.18,1856.87,7,Card,First Class
+ORD01059,12-12-2025,Technology,Router,North,Jaipur,Consumer,6231.69,2274.97,11,Card,Standard
+ORD01060,09-02-2025,Technology,Laptop,East,Ranchi,Corporate,11291.88,3372.68,1,UPI,Second Class
+ORD01061,04-04-2024,Office Supplies,File Folder,North,Chandigarh,Home Office,3486.99,444.31,5,Card,Standard
+ORD01062,26-07-2025,Office Supplies,Stapler,South,Chennai,Home Office,934.35,320.56,12,Cash,First Class
+ORD01063,25-02-2024,Furniture,Stool,North,Chandigarh,Corporate,9664.17,1634.2,3,UPI,Second Class
+ORD01064,29-01-2024,Technology,Printer,East,Kolkata,Consumer,1259.35,325.82,6,Card,Standard
+ORD01065,11-07-2024,Office Supplies,Pen,East,Kolkata,Home Office,8996.95,1775.92,5,Cash,First Class
+ORD01066,10-05-2025,Technology,Mouse,North,Delhi,Consumer,14652.28,4015.92,10,Cash,Second Class
+ORD01067,18-07-2024,Technology,Printer,East,Patna,Corporate,11300.02,1316.5,9,Card,First Class
+ORD01068,29-05-2025,Furniture,Desk,East,Patna,Consumer,6168.57,1254.81,2,Cash,First Class
+ORD01069,02-10-2025,Furniture,Stool,East,Patna,Consumer,2502.22,568.13,2,UPI,Standard
+ORD01070,19-06-2025,Technology,Keyboard,West,Ahmedabad,Corporate,7792.88,1624.91,11,Card,Standard
+ORD01071,30-11-2025,Furniture,Sofa,North,Chandigarh,Corporate,12853.69,4211.38,12,Cash,Standard
+ORD01072,16-01-2024,Office Supplies,Clipboard,East,Kolkata,Consumer,8546.82,873.81,2,Card,First Class
+ORD01073,10-03-2024,Technology,Tablet,East,Patna,Corporate,4774.41,603.38,3,UPI,Second Class
+ORD01074,19-09-2024,Furniture,Table,East,Kolkata,Corporate,10688.76,3374.48,8,UPI,Standard
+ORD01075,26-09-2025,Technology,Webcam,South,Bengaluru,Home Office,5515.73,2125.49,7,Cash,Second Class
+ORD01076,26-09-2024,Furniture,Wardrobe,North,Jaipur,Home Office,1344.01,449.87,8,Cash,First Class
+ORD01077,24-10-2024,Office Supplies,Notebook,West,Ahmedabad,Corporate,12336.4,6129.01,2,Cash,First Class
+ORD01078,22-04-2025,Furniture,Table,West,Pune,Corporate,13124.97,3049.45,6,UPI,First Class
+ORD01079,19-03-2025,Furniture,Table,East,Kolkata,Consumer,11003.49,1463.64,7,Card,Second Class
+ORD01080,27-04-2024,Technology,Scanner,North,Chandigarh,Corporate,7345.8,1609.34,8,Card,Standard
+ORD01081,07-09-2025,Office Supplies,Paper,South,Bengaluru,Corporate,9639.22,3585.07,1,Cash,Second Class
+ORD01082,09-03-2025,Furniture,Stool,West,Mumbai,Corporate,3251.24,1595.78,11,Card,First Class
+ORD01083,07-04-2025,Technology,Monitor,West,Mumbai,Corporate,4181.19,1953.94,12,UPI,Standard
+ORD01084,31-10-2024,Office Supplies,File Folder,West,Mumbai,Consumer,1477.37,205.86,6,Cash,Second Class
+ORD01085,23-03-2025,Furniture,Stool,South,Chennai,Corporate,10363.57,4515.66,12,UPI,First Class
+ORD01086,27-11-2024,Furniture,Chair,West,Mumbai,Home Office,10868.58,2919.35,3,UPI,First Class
+ORD01087,20-11-2024,Office Supplies,Envelope,East,Kolkata,Consumer,13457.87,1702.05,8,UPI,Second Class
+ORD01088,05-04-2025,Furniture,Wardrobe,East,Patna,Home Office,14155.52,2223.74,11,UPI,Standard
+ORD01089,21-01-2025,Technology,Mouse,West,Pune,Consumer,10477.05,1993.22,10,Card,Standard
+ORD01090,29-05-2025,Technology,Webcam,East,Patna,Consumer,12225.31,6033.48,5,UPI,Second Class
+ORD01091,19-06-2025,Office Supplies,Calculator,South,Hyderabad,Corporate,5340.76,901.12,7,Cash,Standard
+ORD01092,25-01-2025,Furniture,Bed,North,Delhi,Corporate,8336.03,3625.65,7,UPI,First Class
+ORD01093,30-03-2024,Office Supplies,Marker,North,Chandigarh,Consumer,9343.61,1214.16,2,Cash,First Class
+ORD01094,12-04-2024,Technology,Webcam,South,Bengaluru,Home Office,7496.43,1494.11,9,Card,First Class
+ORD01095,25-01-2025,Office Supplies,Notebook,North,Jaipur,Consumer,3256.88,616.36,9,Cash,Second Class
+ORD01096,09-02-2025,Technology,Scanner,South,Hyderabad,Consumer,13629.1,3299.01,12,Card,Standard
+ORD01097,20-11-2025,Office Supplies,File Folder,North,Chandigarh,Consumer,4041.04,665.18,7,Cash,Second Class
+ORD01098,06-09-2025,Technology,Laptop,East,Kolkata,Corporate,11878.6,1944.43,9,Card,Standard
+ORD01099,06-02-2025,Office Supplies,Marker,West,Ahmedabad,Consumer,14605.01,6176.98,11,UPI,Second Class
+ORD01100,24-08-2024,Technology,Phone,West,Pune,Consumer,13572.15,3977.85,7,UPI,Standard
+ORD01101,26-11-2024,Office Supplies,Pen,South,Chennai,Consumer,13758.31,2271.01,3,Cash,Standard
+ORD01102,25-12-2025,Technology,Phone,East,Ranchi,Home Office,11573.48,5078.22,10,Cash,First Class
+ORD01103,02-09-2024,Furniture,Chair,West,Pune,Home Office,9553.5,1805.27,3,Cash,Second Class
+ORD01104,06-11-2025,Technology,Router,West,Ahmedabad,Consumer,11722.43,2175.46,5,Card,Standard
+ORD01105,25-05-2024,Technology,Laptop,East,Kolkata,Corporate,6941.0,1816.06,2,Card,Standard
+ORD01106,17-05-2025,Technology,Monitor,South,Hyderabad,Consumer,13699.52,5710.11,2,Card,Standard
+ORD01107,06-04-2025,Furniture,Table,West,Ahmedabad,Consumer,6356.62,916.08,11,Cash,Second Class
+ORD01108,20-09-2025,Technology,Keyboard,East,Kolkata,Home Office,14641.15,1500.78,8,UPI,Standard
+ORD01109,14-06-2025,Technology,Router,North,Delhi,Home Office,2973.39,1451.54,1,Cash,Standard
+ORD01110,09-12-2025,Furniture,Table,West,Mumbai,Consumer,4980.34,2052.38,12,Card,Second Class
+ORD01111,22-05-2025,Furniture,Bookcase,East,Patna,Corporate,10650.45,2547.91,8,UPI,Second Class
+ORD01112,06-02-2025,Technology,Printer,West,Mumbai,Consumer,10337.16,1499.65,5,UPI,First Class
+ORD01113,02-09-2025,Furniture,Desk,West,Ahmedabad,Home Office,7368.69,1082.14,7,Card,Second Class
+ORD01114,06-03-2024,Office Supplies,Pen,South,Hyderabad,Corporate,3075.84,1103.72,11,Cash,Standard
+ORD01115,26-12-2024,Office Supplies,File Folder,South,Hyderabad,Corporate,9097.84,1356.48,9,Cash,Standard
+ORD01116,15-01-2025,Technology,Scanner,South,Bengaluru,Corporate,5430.39,2557.41,11,Cash,Second Class
+ORD01117,04-08-2025,Technology,Laptop,North,Chandigarh,Corporate,262.43,96.69,8,Cash,First Class
+ORD01118,11-10-2024,Technology,Phone,North,Chandigarh,Home Office,3261.41,1347.01,9,UPI,First Class
+ORD01119,21-07-2024,Technology,Webcam,South,Chennai,Consumer,11367.4,4238.75,6,Cash,Second Class
+ORD01120,30-11-2024,Furniture,Chair,North,Jaipur,Home Office,1876.96,598.54,10,Card,Standard
+ORD01121,17-04-2025,Office Supplies,Notebook,North,Delhi,Corporate,9690.63,1526.84,1,Cash,Second Class
+ORD01122,01-03-2025,Technology,Router,East,Patna,Home Office,9707.16,4583.9,2,Card,Second Class
+ORD01123,18-02-2024,Furniture,Cabinet,South,Bengaluru,Corporate,8391.11,3144.4,10,Card,First Class
+ORD01124,18-02-2024,Furniture,Stool,East,Patna,Consumer,14071.79,6457.58,4,Cash,Standard
+ORD01125,04-07-2025,Furniture,Bed,West,Mumbai,Consumer,1411.45,296.91,6,UPI,Standard
+ORD01126,05-12-2025,Furniture,Chair,East,Kolkata,Home Office,14212.46,6679.62,6,Card,Second Class
+ORD01127,21-08-2025,Office Supplies,Paper,West,Ahmedabad,Corporate,6964.34,3130.36,3,UPI,Second Class
+ORD01128,25-11-2024,Office Supplies,Pen,West,Ahmedabad,Home Office,7221.11,2194.92,5,Card,Standard
+ORD01129,06-11-2025,Technology,Printer,North,Chandigarh,Home Office,1333.63,368.87,4,UPI,Standard
+ORD01130,24-04-2025,Office Supplies,Pen,East,Patna,Corporate,997.98,493.75,4,Cash,Second Class
+ORD01131,15-11-2024,Technology,Scanner,West,Ahmedabad,Home Office,11447.88,3370.59,6,Card,First Class
+ORD01132,27-09-2025,Technology,Router,East,Kolkata,Home Office,3359.89,1191.22,8,Cash,Second Class
+ORD01133,25-10-2025,Technology,Monitor,North,Jaipur,Consumer,2546.53,960.4,10,Cash,Second Class
+ORD01134,02-05-2025,Technology,Monitor,West,Mumbai,Home Office,13422.06,5706.9,1,UPI,Second Class
+ORD01135,10-02-2025,Furniture,Sofa,East,Ranchi,Home Office,1352.59,442.85,3,Card,First Class
+ORD01136,08-03-2025,Furniture,Chair,South,Hyderabad,Consumer,5609.73,2694.61,7,Card,Standard
+ORD01137,28-11-2025,Furniture,Desk,North,Chandigarh,Consumer,9150.98,2677.14,2,UPI,Standard
+ORD01138,08-03-2024,Technology,Mouse,East,Kolkata,Home Office,13436.37,3626.58,4,Cash,Second Class
+ORD01139,01-10-2024,Technology,Webcam,South,Hyderabad,Corporate,5953.99,2453.31,12,Cash,Standard
+ORD01140,08-07-2024,Technology,Scanner,North,Chandigarh,Home Office,8985.07,1854.94,2,UPI,First Class
+ORD01141,06-12-2024,Furniture,Sofa,West,Mumbai,Corporate,4795.18,2264.37,3,Cash,Standard
+ORD01142,23-06-2024,Office Supplies,Calculator,South,Hyderabad,Home Office,410.32,45.24,2,Cash,First Class
+ORD01143,18-01-2024,Furniture,Stool,East,Patna,Home Office,13110.96,4077.15,1,UPI,Second Class
+ORD01144,09-12-2024,Technology,Router,West,Mumbai,Corporate,11651.32,5359.64,12,Card,First Class
+ORD01145,27-12-2024,Furniture,Wardrobe,North,Chandigarh,Corporate,7348.75,2603.55,1,UPI,Second Class
+ORD01146,22-01-2024,Office Supplies,Clipboard,South,Bengaluru,Consumer,4122.07,1204.78,11,Card,Standard
+ORD01147,17-03-2025,Office Supplies,Paper,North,Jaipur,Corporate,560.48,150.75,12,Cash,First Class
+ORD01148,26-11-2025,Technology,Mouse,South,Chennai,Home Office,1708.18,666.93,11,Card,First Class
+ORD01149,12-11-2024,Technology,Printer,North,Jaipur,Consumer,5926.29,1973.94,5,Cash,First Class
+ORD01150,22-10-2024,Office Supplies,Envelope,East,Patna,Consumer,11950.46,3266.48,6,Cash,Second Class
+ORD01151,25-07-2025,Office Supplies,Paper,South,Chennai,Home Office,2338.39,265.01,10,Cash,Second Class
+ORD01152,30-08-2025,Furniture,Sofa,East,Patna,Consumer,332.33,160.72,5,Cash,Second Class
+ORD01153,21-05-2024,Furniture,Chair,South,Hyderabad,Corporate,9937.77,4966.33,5,Card,First Class
+ORD01154,20-07-2024,Office Supplies,Tape,West,Mumbai,Corporate,10726.64,4751.28,12,UPI,Standard
+ORD01155,14-10-2025,Furniture,Bookcase,East,Patna,Corporate,14000.73,5607.41,11,Card,Second Class
+ORD01156,26-11-2024,Technology,Printer,North,Chandigarh,Home Office,4729.96,1298.08,11,Cash,First Class
+ORD01157,31-10-2024,Technology,Printer,West,Pune,Home Office,8358.83,3172.8,2,UPI,Second Class
+ORD01158,16-11-2024,Office Supplies,Paper,South,Hyderabad,Home Office,1531.03,443.04,12,UPI,First Class
+ORD01159,29-01-2024,Furniture,Stool,North,Jaipur,Home Office,7051.63,813.91,8,Cash,Second Class
+ORD01160,10-07-2025,Technology,Keyboard,North,Delhi,Home Office,8746.8,3067.99,10,Card,Standard
+ORD01161,16-04-2025,Furniture,Desk,South,Chennai,Consumer,188.7,33.4,9,Cash,Standard
+ORD01162,08-12-2025,Furniture,Table,North,Chandigarh,Corporate,1551.25,595.32,8,Cash,Standard
+ORD01163,22-05-2025,Office Supplies,Clipboard,East,Ranchi,Consumer,3155.46,1395.78,12,Cash,First Class
+ORD01164,11-05-2025,Office Supplies,Paper,North,Chandigarh,Home Office,4732.27,493.75,1,UPI,Standard
+ORD01165,10-09-2024,Technology,Monitor,East,Kolkata,Consumer,9096.48,4107.85,2,Cash,Second Class
+ORD01166,10-05-2025,Technology,Router,South,Hyderabad,Consumer,929.23,419.34,7,Cash,First Class
+ORD01167,23-01-2024,Furniture,Dining Table,South,Chennai,Consumer,9295.66,3040.22,11,Cash,First Class
+ORD01168,06-05-2025,Office Supplies,Stapler,West,Ahmedabad,Corporate,11150.8,3137.03,8,Card,First Class
+ORD01169,19-04-2024,Technology,Webcam,South,Hyderabad,Corporate,10048.72,3451.98,12,Card,Second Class
+ORD01170,06-11-2024,Technology,Laptop,North,Jaipur,Consumer,1889.88,650.55,10,UPI,First Class
+ORD01171,24-04-2025,Office Supplies,Clipboard,South,Bengaluru,Home Office,13630.81,4881.32,3,Card,Second Class
+ORD01172,24-12-2025,Technology,Keyboard,North,Chandigarh,Home Office,12852.01,3839.12,6,Card,First Class
+ORD01173,23-05-2024,Technology,Keyboard,West,Pune,Corporate,9873.41,2712.63,8,UPI,Second Class
+ORD01174,12-08-2025,Furniture,Table,South,Hyderabad,Home Office,14442.07,3721.19,3,UPI,First Class
+ORD01175,21-08-2025,Office Supplies,File Folder,West,Ahmedabad,Home Office,4928.74,581.21,6,Card,Standard
+ORD01176,02-05-2025,Technology,Laptop,West,Mumbai,Corporate,1538.45,703.86,11,Cash,First Class
+ORD01177,06-03-2024,Technology,Monitor,West,Ahmedabad,Consumer,13397.85,2648.41,7,UPI,Second Class
+ORD01178,27-06-2024,Technology,Laptop,East,Patna,Corporate,11473.94,2953.24,1,Cash,First Class
+ORD01179,17-05-2025,Furniture,Bed,West,Ahmedabad,Corporate,8649.32,3633.63,5,UPI,Second Class
+ORD01180,29-03-2024,Technology,Mouse,West,Pune,Home Office,12226.18,2158.3,4,Cash,First Class
+ORD01181,21-02-2025,Office Supplies,Pen,West,Mumbai,Home Office,12169.13,1736.34,6,UPI,Standard
+ORD01182,27-05-2025,Furniture,Desk,South,Bengaluru,Corporate,12502.8,3398.91,8,Card,First Class
+ORD01183,05-08-2025,Office Supplies,Paper,East,Patna,Consumer,6469.93,2261.58,2,Cash,First Class
+ORD01184,24-01-2024,Furniture,Table,East,Patna,Consumer,3535.55,917.14,6,Card,Second Class
+ORD01185,04-09-2024,Furniture,Cabinet,East,Kolkata,Home Office,14524.91,6828.0,10,UPI,First Class
+ORD01186,26-09-2024,Furniture,Bed,East,Ranchi,Home Office,10493.02,4781.15,8,Cash,Standard
+ORD01187,28-07-2024,Furniture,Bed,North,Delhi,Home Office,5084.66,986.96,3,UPI,Second Class
+ORD01188,20-12-2025,Office Supplies,Notebook,West,Pune,Consumer,1186.39,143.32,10,Card,Standard
+ORD01189,12-02-2024,Furniture,Dining Table,East,Ranchi,Consumer,7233.7,3242.25,12,Cash,Second Class
+ORD01190,22-01-2024,Office Supplies,Stapler,North,Jaipur,Consumer,7216.13,1352.18,4,Cash,Standard
+ORD01191,23-02-2024,Office Supplies,Clipboard,South,Chennai,Corporate,10285.57,5068.34,8,Card,First Class
+ORD01192,11-01-2025,Technology,Phone,South,Chennai,Corporate,2152.78,699.26,10,Cash,Second Class
+ORD01193,03-07-2025,Furniture,Chair,West,Mumbai,Home Office,1470.66,729.42,7,Cash,Standard
+ORD01194,14-02-2024,Office Supplies,Stapler,East,Kolkata,Corporate,944.15,306.45,5,Card,First Class
+ORD01195,03-11-2025,Office Supplies,Stapler,North,Delhi,Consumer,9131.25,2817.17,2,Cash,Second Class
+ORD01196,30-03-2025,Office Supplies,Stapler,South,Chennai,Home Office,11054.76,3948.94,4,Card,Second Class
+ORD01197,30-05-2025,Office Supplies,File Folder,West,Ahmedabad,Consumer,13405.38,4992.92,9,Cash,Second Class
+ORD01198,24-08-2024,Furniture,Dining Table,South,Hyderabad,Corporate,1268.85,171.52,9,UPI,First Class
+ORD01199,16-12-2025,Technology,Monitor,North,Chandigarh,Corporate,12264.06,5435.62,4,UPI,Second Class
+ORD01200,27-03-2024,Technology,Laptop,South,Bengaluru,Consumer,4127.45,1092.55,5,Card,First Class
+ORD01201,23-01-2025,Furniture,Stool,East,Patna,Consumer,5831.48,2812.14,4,UPI,Second Class
+ORD01202,15-09-2025,Office Supplies,Notebook,North,Delhi,Corporate,8169.08,2948.04,1,Card,First Class
+ORD01203,28-02-2024,Technology,Laptop,North,Chandigarh,Consumer,12455.67,4065.15,7,UPI,Second Class
+ORD01204,23-09-2024,Office Supplies,File Folder,South,Hyderabad,Consumer,8631.78,2353.7,9,Card,Second Class
+ORD01205,28-03-2024,Office Supplies,Stapler,West,Mumbai,Consumer,4282.43,971.94,5,UPI,Second Class
+ORD01206,13-09-2024,Furniture,Dining Table,South,Bengaluru,Home Office,9271.65,3294.42,11,UPI,Standard
+ORD01207,26-03-2025,Technology,Printer,North,Jaipur,Consumer,12729.13,4104.85,1,Card,Standard
+ORD01208,16-09-2025,Furniture,Stool,West,Pune,Home Office,972.91,121.09,5,Card,Standard
+ORD01209,07-10-2025,Furniture,Desk,North,Jaipur,Consumer,3967.16,1198.2,4,Cash,First Class
+ORD01210,26-03-2025,Office Supplies,Notebook,West,Mumbai,Home Office,9853.55,4200.55,9,Card,Standard
+ORD01211,25-11-2025,Office Supplies,Stapler,East,Ranchi,Corporate,14880.37,1635.16,1,UPI,First Class
+ORD01212,07-06-2025,Technology,Webcam,West,Pune,Consumer,1726.54,513.17,2,Cash,Standard
+ORD01213,26-05-2024,Furniture,Dining Table,North,Chandigarh,Consumer,6297.95,1531.95,5,Card,First Class
+ORD01214,28-09-2025,Furniture,Cabinet,South,Chennai,Consumer,5683.26,699.09,5,Cash,Second Class
+ORD01215,07-06-2025,Technology,Printer,West,Ahmedabad,Home Office,480.48,123.19,6,UPI,First Class
+ORD01216,02-06-2024,Office Supplies,Envelope,West,Pune,Corporate,12477.83,6076.21,12,UPI,Standard
+ORD01217,22-02-2024,Technology,Mouse,South,Chennai,Home Office,11022.38,1774.18,9,Card,First Class
+ORD01218,06-09-2024,Office Supplies,Tape,South,Hyderabad,Corporate,4110.82,680.74,5,Cash,Second Class
+ORD01219,23-02-2025,Technology,Tablet,North,Chandigarh,Corporate,14588.71,3249.94,8,Cash,Second Class
+ORD01220,04-03-2025,Office Supplies,Tape,East,Patna,Consumer,9834.62,2536.47,8,UPI,Standard
+ORD01221,20-10-2024,Office Supplies,Stapler,South,Chennai,Corporate,8812.85,3919.46,5,Card,Standard
+ORD01222,21-07-2024,Technology,Phone,South,Chennai,Consumer,14750.39,3976.64,11,Card,Standard
+ORD01223,13-04-2024,Technology,Monitor,South,Hyderabad,Consumer,11506.09,2478.96,8,Cash,Second Class
+ORD01224,08-03-2025,Technology,Keyboard,East,Kolkata,Corporate,7771.97,2240.47,7,Cash,Second Class
+ORD01225,28-08-2025,Office Supplies,Tape,West,Ahmedabad,Home Office,4471.54,1633.35,6,UPI,Standard
+ORD01226,07-10-2025,Office Supplies,Notebook,East,Ranchi,Corporate,13818.78,1658.7,7,UPI,Second Class
+ORD01227,26-03-2024,Furniture,Stool,West,Ahmedabad,Consumer,2833.42,548.6,9,Cash,First Class
+ORD01228,25-08-2025,Office Supplies,Envelope,South,Hyderabad,Corporate,4874.51,2092.68,12,Cash,Standard
+ORD01229,04-06-2025,Furniture,Stool,North,Delhi,Corporate,8505.56,1199.96,10,Card,Second Class
+ORD01230,03-08-2024,Furniture,Cabinet,West,Mumbai,Corporate,724.82,88.41,12,UPI,Second Class
+ORD01231,07-10-2024,Office Supplies,Clipboard,North,Delhi,Corporate,5275.45,2288.29,5,Card,Standard
+ORD01232,12-10-2024,Technology,Printer,North,Chandigarh,Consumer,11326.69,1474.66,11,Cash,Standard
+ORD01233,04-07-2025,Office Supplies,Tape,West,Mumbai,Consumer,9016.03,4364.68,9,Cash,Second Class
+ORD01234,31-03-2025,Technology,Scanner,West,Pune,Home Office,14132.91,3837.56,12,Cash,Second Class
+ORD01235,20-05-2024,Furniture,Table,East,Patna,Corporate,13344.31,4039.29,2,UPI,First Class
+ORD01236,09-06-2024,Technology,Scanner,East,Ranchi,Home Office,11920.47,2492.04,6,Card,Second Class
+ORD01237,19-03-2025,Furniture,Wardrobe,East,Ranchi,Consumer,10350.27,1481.03,1,UPI,First Class
+ORD01238,20-01-2025,Furniture,Bookcase,East,Ranchi,Consumer,9446.55,3794.06,10,UPI,Standard
+ORD01239,14-05-2024,Furniture,Stool,West,Pune,Consumer,12226.65,2525.73,5,UPI,Standard
+ORD01240,28-12-2025,Office Supplies,Stapler,East,Patna,Consumer,1102.19,305.2,4,Cash,Second Class
+ORD01241,27-06-2025,Office Supplies,File Folder,South,Chennai,Home Office,8800.09,2155.27,8,Cash,Second Class
+ORD01242,10-07-2025,Technology,Printer,South,Hyderabad,Corporate,11971.52,4107.62,6,Card,Standard
+ORD01243,11-03-2025,Technology,Monitor,North,Jaipur,Consumer,14543.5,5378.79,11,Cash,Second Class
+ORD01244,15-05-2025,Furniture,Table,North,Chandigarh,Home Office,6031.53,2706.81,8,Card,First Class
+ORD01245,03-03-2024,Technology,Laptop,North,Jaipur,Home Office,7661.56,1103.85,7,Card,Second Class
+ORD01246,25-02-2024,Office Supplies,Envelope,South,Hyderabad,Corporate,12154.56,4010.04,5,Card,First Class
+ORD01247,02-07-2025,Technology,Scanner,East,Patna,Consumer,6769.78,2785.6,3,UPI,Standard
+ORD01248,22-01-2024,Office Supplies,Clipboard,North,Delhi,Corporate,9113.92,4484.34,12,Cash,First Class
+ORD01249,22-07-2024,Furniture,Cabinet,East,Ranchi,Consumer,833.31,346.5,9,UPI,Second Class
+ORD01250,20-07-2025,Office Supplies,Stapler,North,Delhi,Home Office,13668.74,5021.88,4,Cash,Standard
+ORD01251,16-10-2024,Technology,Laptop,East,Ranchi,Corporate,6029.27,1845.2,3,Cash,Standard
+ORD01252,02-11-2025,Office Supplies,Stapler,East,Patna,Corporate,11273.74,1970.67,7,Cash,First Class
+ORD01253,01-03-2025,Furniture,Table,East,Kolkata,Consumer,7617.19,1665.15,12,Cash,First Class
+ORD01254,12-09-2025,Office Supplies,Clipboard,West,Mumbai,Corporate,11064.51,2024.27,4,Card,Second Class
+ORD01255,13-08-2025,Office Supplies,Notebook,North,Jaipur,Corporate,6937.69,3192.23,11,Card,Second Class
+ORD01256,30-06-2025,Furniture,Table,West,Pune,Home Office,8458.84,2593.99,12,Cash,Second Class
+ORD01257,17-08-2024,Technology,Tablet,South,Hyderabad,Home Office,11464.24,2455.28,8,Cash,Second Class
+ORD01258,27-05-2024,Technology,Tablet,North,Jaipur,Home Office,8490.98,2062.23,6,Cash,Standard
+ORD01259,23-09-2025,Office Supplies,Paper,West,Pune,Corporate,8941.8,4170.85,7,UPI,First Class
+ORD01260,03-06-2024,Office Supplies,Stapler,East,Patna,Consumer,3855.16,1447.3,6,Card,First Class
+ORD01261,15-05-2025,Office Supplies,Clipboard,South,Bengaluru,Home Office,4095.36,1704.94,9,Card,Second Class
+ORD01262,24-03-2024,Office Supplies,Stapler,North,Jaipur,Consumer,10662.14,3137.1,12,Card,First Class
+ORD01263,21-07-2024,Technology,Phone,West,Mumbai,Corporate,2515.19,504.9,3,Cash,Standard
+ORD01264,14-07-2025,Furniture,Stool,West,Ahmedabad,Corporate,12066.99,3681.91,12,Card,Standard
+ORD01265,19-06-2025,Furniture,Table,South,Hyderabad,Corporate,10827.15,1601.44,5,UPI,Second Class
+ORD01266,15-01-2025,Office Supplies,Paper,West,Pune,Home Office,7896.44,3302.41,10,UPI,Second Class
+ORD01267,17-06-2024,Furniture,Stool,West,Pune,Home Office,13913.49,2948.93,3,UPI,Second Class
+ORD01268,15-11-2024,Technology,Scanner,South,Bengaluru,Home Office,2340.2,1107.34,1,Cash,Standard
+ORD01269,09-06-2024,Office Supplies,Pen,South,Hyderabad,Consumer,1511.25,377.83,10,Card,First Class
+ORD01270,12-03-2025,Office Supplies,Stapler,North,Chandigarh,Home Office,310.53,131.34,5,UPI,Second Class
+ORD01271,20-03-2024,Furniture,Dining Table,South,Hyderabad,Home Office,8460.57,2058.97,4,Cash,Standard
+ORD01272,24-08-2025,Office Supplies,Stapler,North,Delhi,Home Office,4017.77,1844.44,9,Card,Second Class
+ORD01273,02-08-2024,Office Supplies,Clipboard,North,Chandigarh,Consumer,13082.92,3043.1,8,Cash,Standard
+ORD01274,20-03-2024,Technology,Monitor,West,Mumbai,Consumer,2555.79,383.76,6,Cash,First Class
+ORD01275,27-07-2025,Furniture,Bed,South,Hyderabad,Corporate,4608.12,903.18,4,Card,Second Class
+ORD01276,11-09-2025,Office Supplies,Calculator,North,Jaipur,Consumer,12595.88,4700.92,2,Cash,First Class
+ORD01277,02-12-2025,Furniture,Desk,South,Chennai,Consumer,6680.54,1482.81,5,UPI,Second Class
+ORD01278,20-12-2024,Office Supplies,Envelope,West,Mumbai,Home Office,13005.46,2052.93,11,Card,Standard
+ORD01279,19-07-2024,Office Supplies,Tape,West,Pune,Corporate,5675.67,719.24,1,Card,First Class
+ORD01280,29-05-2025,Technology,Laptop,North,Jaipur,Consumer,1502.22,529.46,5,UPI,Second Class
+ORD01281,07-10-2024,Technology,Printer,South,Hyderabad,Home Office,754.37,167.32,5,Cash,First Class
+ORD01282,12-07-2025,Technology,Tablet,South,Hyderabad,Consumer,2689.19,537.91,11,Cash,Second Class
+ORD01283,25-03-2024,Technology,Webcam,West,Ahmedabad,Corporate,11069.32,1678.49,3,Cash,Standard
+ORD01284,01-11-2025,Furniture,Chair,North,Delhi,Home Office,12882.57,5011.43,4,UPI,Standard
+ORD01285,11-11-2025,Furniture,Cabinet,West,Ahmedabad,Corporate,10859.82,3838.92,1,Card,First Class
+ORD01286,30-09-2024,Office Supplies,Notebook,East,Kolkata,Consumer,12393.21,3710.4,12,Cash,Second Class
+ORD01287,04-01-2024,Technology,Printer,West,Ahmedabad,Corporate,7631.44,3287.72,12,Card,First Class
+ORD01288,19-04-2025,Furniture,Table,North,Jaipur,Consumer,8565.78,1897.18,10,Cash,Standard
+ORD01289,11-01-2024,Technology,Monitor,West,Pune,Consumer,8908.11,1012.8,3,UPI,Second Class
+ORD01290,15-05-2024,Furniture,Table,West,Pune,Corporate,12575.89,3056.86,4,Cash,Second Class
+ORD01291,11-07-2024,Office Supplies,File Folder,West,Pune,Corporate,2192.35,819.46,4,Cash,Standard
+ORD01292,23-12-2024,Furniture,Sofa,South,Hyderabad,Home Office,1476.94,528.65,6,UPI,Second Class
+ORD01293,20-12-2025,Office Supplies,Paper,East,Ranchi,Corporate,5846.64,1665.24,4,Card,First Class
+ORD01294,02-10-2024,Office Supplies,File Folder,West,Pune,Consumer,10524.84,3141.6,12,UPI,Standard
+ORD01295,08-10-2025,Furniture,Bookcase,South,Hyderabad,Consumer,568.58,258.07,11,Card,Standard
+ORD01296,26-11-2024,Furniture,Dining Table,North,Jaipur,Home Office,8500.16,2011.8,1,Cash,First Class
+ORD01297,10-07-2024,Furniture,Chair,West,Pune,Corporate,7184.89,2624.86,2,Card,Standard
+ORD01298,12-08-2025,Furniture,Wardrobe,West,Mumbai,Home Office,6641.23,1682.59,10,Card,First Class
+ORD01299,25-11-2025,Furniture,Stool,West,Pune,Corporate,10878.25,2824.25,8,Card,Standard
+ORD01300,14-02-2025,Technology,Router,East,Patna,Home Office,6445.82,2528.41,10,Cash,Standard
+ORD01301,04-08-2025,Office Supplies,Paper,North,Chandigarh,Consumer,14482.01,1779.28,4,Cash,First Class
+ORD01302,14-04-2025,Furniture,Chair,East,Patna,Corporate,11913.67,5282.71,6,Cash,Second Class
+ORD01303,27-07-2024,Technology,Keyboard,West,Mumbai,Corporate,4589.11,2147.01,4,Cash,First Class
+ORD01304,17-07-2025,Technology,Keyboard,North,Delhi,Home Office,7212.43,2611.73,8,Card,First Class
+ORD01305,31-01-2025,Technology,Tablet,South,Hyderabad,Consumer,10622.74,2069.07,2,Card,Standard
+ORD01306,30-06-2025,Furniture,Cabinet,North,Chandigarh,Consumer,10982.54,3626.03,7,Card,Second Class
+ORD01307,12-01-2025,Office Supplies,Clipboard,East,Kolkata,Corporate,13295.26,5700.16,4,Card,First Class
+ORD01308,15-02-2024,Technology,Webcam,South,Bengaluru,Consumer,9719.1,4322.75,4,Card,Second Class
+ORD01309,31-01-2025,Technology,Scanner,South,Chennai,Home Office,2780.15,1222.43,5,Card,Standard
+ORD01310,21-04-2025,Furniture,Bed,West,Mumbai,Consumer,6033.42,1768.16,2,Card,First Class
+ORD01311,28-01-2025,Office Supplies,Pen,South,Bengaluru,Home Office,2497.17,1119.99,9,Card,Standard
+ORD01312,28-04-2024,Furniture,Bed,South,Bengaluru,Home Office,4614.02,1829.65,11,Card,First Class
+ORD01313,10-03-2025,Furniture,Stool,North,Chandigarh,Home Office,14579.38,6638.45,3,Card,First Class
+ORD01314,21-07-2024,Technology,Keyboard,East,Patna,Home Office,14228.2,3087.15,5,UPI,First Class
+ORD01315,16-04-2025,Furniture,Bed,East,Patna,Corporate,4297.54,1939.82,8,Cash,First Class
+ORD01316,09-07-2025,Office Supplies,Envelope,North,Jaipur,Corporate,5128.18,1956.62,1,Cash,Second Class
+ORD01317,24-04-2024,Furniture,Bed,East,Patna,Corporate,4937.02,1212.57,10,UPI,Standard
+ORD01318,28-05-2024,Office Supplies,Marker,West,Mumbai,Home Office,1352.3,624.99,12,Card,Second Class
+ORD01319,20-06-2025,Furniture,Cabinet,South,Chennai,Home Office,9296.89,1231.74,12,Card,Standard
+ORD01320,13-04-2024,Technology,Scanner,North,Delhi,Corporate,2286.58,249.84,11,UPI,First Class
+ORD01321,20-09-2024,Technology,Scanner,North,Jaipur,Home Office,6071.02,2588.85,12,UPI,First Class
+ORD01322,10-06-2025,Technology,Phone,East,Kolkata,Home Office,8606.34,878.13,10,Cash,First Class
+ORD01323,06-12-2025,Technology,Scanner,South,Bengaluru,Consumer,11434.71,3718.82,12,Card,First Class
+ORD01324,31-07-2024,Office Supplies,Notebook,South,Bengaluru,Consumer,10205.3,3989.54,7,Card,First Class
+ORD01325,09-04-2024,Technology,Printer,North,Jaipur,Consumer,9026.28,989.65,6,Cash,Standard
+ORD01326,16-04-2025,Office Supplies,Envelope,West,Mumbai,Home Office,9209.66,1922.37,10,Card,First Class
+ORD01327,23-11-2024,Office Supplies,Envelope,South,Hyderabad,Corporate,13955.1,6907.4,6,Card,Standard
+ORD01328,16-02-2025,Furniture,Stool,West,Ahmedabad,Consumer,10496.11,2422.56,5,UPI,First Class
+ORD01329,07-11-2024,Technology,Tablet,North,Delhi,Corporate,3192.51,338.57,6,Card,Second Class
+ORD01330,01-08-2025,Office Supplies,Calculator,East,Kolkata,Corporate,9410.45,4077.61,6,Card,Standard
+ORD01331,13-09-2025,Furniture,Wardrobe,South,Bengaluru,Consumer,5691.74,1621.93,7,Cash,Second Class
+ORD01332,14-02-2025,Technology,Mouse,East,Ranchi,Home Office,4411.3,679.53,12,Card,Second Class
+ORD01333,04-12-2025,Technology,Phone,North,Jaipur,Home Office,11580.45,2870.67,11,UPI,Second Class
+ORD01334,20-10-2024,Office Supplies,Tape,South,Bengaluru,Corporate,12899.94,3896.64,8,Cash,Standard
+ORD01335,25-06-2024,Furniture,Sofa,East,Ranchi,Home Office,12465.01,2428.51,11,Cash,Second Class
+ORD01336,21-05-2024,Office Supplies,Marker,South,Hyderabad,Home Office,2914.24,1423.27,4,UPI,First Class
+ORD01337,02-10-2025,Technology,Webcam,South,Bengaluru,Corporate,4942.8,1977.24,10,UPI,Standard
+ORD01338,13-04-2025,Furniture,Chair,South,Chennai,Corporate,7718.9,3263.45,3,UPI,Standard
+ORD01339,30-07-2024,Technology,Tablet,West,Pune,Home Office,2076.49,984.41,1,Card,Second Class
+ORD01340,18-10-2025,Technology,Webcam,South,Bengaluru,Consumer,11971.63,1327.39,9,UPI,Second Class
+ORD01341,29-11-2025,Technology,Mouse,South,Chennai,Home Office,14440.86,7180.67,1,Card,First Class
+ORD01342,03-05-2024,Furniture,Bed,East,Patna,Home Office,14367.86,2107.15,9,UPI,First Class
+ORD01343,10-02-2024,Office Supplies,Notebook,South,Hyderabad,Corporate,12433.53,5919.42,7,Card,First Class
+ORD01344,24-04-2024,Office Supplies,Calculator,South,Bengaluru,Home Office,1643.98,264.96,10,Cash,Second Class
+ORD01345,03-12-2024,Furniture,Cabinet,West,Mumbai,Home Office,11953.74,4972.35,2,UPI,Standard
+ORD01346,06-04-2025,Furniture,Stool,West,Pune,Home Office,5202.4,1167.01,6,Card,First Class
+ORD01347,14-01-2025,Furniture,Dining Table,East,Kolkata,Home Office,2305.56,886.78,4,Card,First Class
+ORD01348,20-11-2025,Furniture,Sofa,West,Ahmedabad,Corporate,9545.03,2957.87,8,Cash,First Class
+ORD01349,21-08-2024,Office Supplies,Paper,West,Ahmedabad,Consumer,4455.76,1543.07,11,Cash,First Class
+ORD01350,19-02-2025,Furniture,Desk,East,Patna,Corporate,5526.01,1638.81,9,UPI,Standard
+ORD01351,25-10-2025,Furniture,Desk,North,Chandigarh,Consumer,5678.0,873.48,8,UPI,Second Class
+ORD01352,12-11-2024,Technology,Tablet,South,Bengaluru,Consumer,10064.3,4771.47,4,Cash,Standard
+ORD01353,15-10-2025,Furniture,Dining Table,East,Ranchi,Consumer,3034.44,911.8,10,UPI,First Class
+ORD01354,03-06-2025,Technology,Mouse,North,Chandigarh,Consumer,589.32,147.0,6,Card,First Class
+ORD01355,19-09-2024,Office Supplies,Tape,East,Kolkata,Home Office,6754.83,1964.44,4,Cash,First Class
+ORD01356,29-09-2024,Office Supplies,Stapler,West,Ahmedabad,Home Office,10788.97,4628.77,10,Card,Standard
+ORD01357,06-09-2024,Office Supplies,Stapler,East,Kolkata,Home Office,7886.11,3751.06,4,UPI,Second Class
+ORD01358,29-04-2024,Furniture,Table,East,Patna,Corporate,11871.24,5588.72,8,Cash,Second Class
+ORD01359,16-03-2025,Technology,Monitor,West,Ahmedabad,Consumer,7359.74,2003.82,10,UPI,Second Class
+ORD01360,19-05-2025,Office Supplies,Stapler,South,Bengaluru,Home Office,3851.04,1298.31,5,Cash,Second Class
+ORD01361,15-12-2024,Office Supplies,Calculator,North,Chandigarh,Corporate,4564.6,698.82,4,UPI,First Class
+ORD01362,07-01-2024,Office Supplies,File Folder,South,Bengaluru,Corporate,14660.71,1784.52,8,UPI,Second Class
+ORD01363,29-03-2025,Furniture,Desk,West,Mumbai,Corporate,11430.52,2638.27,2,UPI,First Class
+ORD01364,08-11-2024,Office Supplies,Paper,West,Mumbai,Corporate,11466.5,4755.31,9,UPI,Second Class
+ORD01365,09-02-2025,Technology,Printer,West,Ahmedabad,Consumer,10111.12,3746.11,4,Cash,First Class
+ORD01366,02-10-2024,Office Supplies,Paper,North,Chandigarh,Consumer,14719.2,3512.06,7,Card,Second Class
+ORD01367,18-11-2024,Furniture,Cabinet,West,Pune,Corporate,5072.46,1818.1,12,Card,Second Class
+ORD01368,28-12-2024,Office Supplies,Marker,South,Bengaluru,Home Office,11457.12,3876.72,7,Cash,Second Class
+ORD01369,25-01-2024,Furniture,Chair,West,Mumbai,Corporate,9964.61,3962.21,6,Card,Second Class
+ORD01370,19-04-2024,Furniture,Wardrobe,West,Mumbai,Consumer,9301.58,3013.33,5,Cash,Standard
+ORD01371,13-05-2025,Furniture,Stool,South,Bengaluru,Consumer,11740.3,4038.37,12,Card,First Class
+ORD01372,13-01-2025,Office Supplies,Marker,East,Kolkata,Corporate,936.11,339.74,9,Card,Standard
+ORD01373,03-06-2024,Furniture,Desk,East,Patna,Home Office,14659.96,3034.91,3,Card,First Class
+ORD01374,23-09-2024,Technology,Router,East,Patna,Home Office,3753.88,1016.95,11,UPI,Second Class
+ORD01375,17-11-2024,Office Supplies,Notebook,West,Mumbai,Corporate,13073.81,2880.15,12,Card,First Class
+ORD01376,24-11-2025,Technology,Keyboard,North,Jaipur,Home Office,3492.47,1240.24,4,Card,Second Class
+ORD01377,19-02-2024,Office Supplies,Notebook,West,Mumbai,Home Office,9669.38,3181.88,8,Cash,First Class
+ORD01378,05-07-2025,Furniture,Chair,South,Bengaluru,Corporate,14400.85,2171.18,6,Card,First Class
+ORD01379,28-06-2025,Furniture,Table,East,Ranchi,Consumer,1472.94,407.54,2,UPI,Standard
+ORD01380,21-04-2025,Office Supplies,Calculator,West,Mumbai,Corporate,11530.02,3777.48,5,UPI,Standard
+ORD01381,10-12-2025,Office Supplies,Envelope,East,Kolkata,Home Office,9752.81,3550.77,9,Card,Standard
+ORD01382,18-08-2024,Furniture,Dining Table,North,Delhi,Corporate,9392.98,3231.38,1,Card,Standard
+ORD01383,29-12-2024,Furniture,Bookcase,North,Chandigarh,Home Office,6920.52,1618.29,10,UPI,Standard
+ORD01384,10-02-2024,Technology,Keyboard,West,Pune,Consumer,2805.64,1373.39,10,UPI,Second Class
+ORD01385,10-03-2025,Technology,Scanner,North,Delhi,Corporate,9906.69,4154.07,3,Cash,Standard
+ORD01386,30-03-2025,Furniture,Chair,West,Pune,Home Office,1934.34,233.66,1,UPI,Standard
+ORD01387,27-08-2025,Furniture,Chair,South,Hyderabad,Consumer,6047.76,2526.43,7,Cash,Standard
+ORD01388,11-09-2025,Office Supplies,Clipboard,East,Kolkata,Corporate,11373.43,5139.16,8,UPI,Second Class
+ORD01389,04-06-2025,Furniture,Bookcase,West,Mumbai,Consumer,12016.89,4278.69,5,Card,Standard
+ORD01390,13-11-2024,Technology,Phone,South,Hyderabad,Consumer,14427.37,6636.21,6,Card,First Class
+ORD01391,17-01-2024,Furniture,Bookcase,East,Ranchi,Corporate,9689.37,3334.36,8,UPI,First Class
+ORD01392,08-06-2024,Furniture,Chair,West,Mumbai,Consumer,2742.64,1361.15,9,UPI,Second Class
+ORD01393,10-06-2024,Technology,Laptop,West,Ahmedabad,Corporate,9948.19,3494.98,7,Cash,Standard
+ORD01394,31-01-2024,Office Supplies,Paper,West,Pune,Corporate,13198.25,6021.61,3,Cash,Second Class
+ORD01395,30-01-2024,Furniture,Cabinet,North,Chandigarh,Corporate,4883.98,911.8,6,Cash,First Class
+ORD01396,22-06-2024,Technology,Phone,East,Ranchi,Consumer,5717.85,1490.05,9,Cash,Standard
+ORD01397,20-04-2025,Furniture,Bookcase,East,Patna,Corporate,14824.05,6745.47,8,UPI,Second Class
+ORD01398,11-05-2024,Technology,Webcam,East,Patna,Corporate,7196.03,1008.74,5,UPI,First Class
+ORD01399,19-07-2024,Furniture,Dining Table,East,Patna,Consumer,7442.75,1247.14,10,Cash,First Class
+ORD01400,16-10-2024,Technology,Keyboard,West,Ahmedabad,Home Office,1324.62,612.09,7,Cash,Standard
+ORD01401,15-11-2025,Technology,Printer,West,Ahmedabad,Home Office,9924.6,3657.71,8,UPI,First Class
+ORD01402,05-02-2024,Office Supplies,File Folder,West,Pune,Home Office,6388.11,1504.52,10,Card,First Class
+ORD01403,14-06-2024,Technology,Mouse,West,Mumbai,Corporate,2230.02,1084.58,4,Card,Standard
+ORD01404,19-02-2025,Office Supplies,Calculator,South,Hyderabad,Corporate,2897.45,440.96,10,Cash,Second Class
+ORD01405,11-12-2024,Office Supplies,File Folder,South,Bengaluru,Corporate,11199.91,2663.52,9,Cash,Second Class
+ORD01406,26-09-2024,Furniture,Stool,South,Chennai,Consumer,1537.9,242.24,9,Card,Second Class
+ORD01407,03-05-2024,Office Supplies,Notebook,West,Mumbai,Home Office,3484.16,1104.57,2,UPI,Second Class
+ORD01408,31-05-2025,Technology,Scanner,North,Jaipur,Consumer,6598.85,701.29,2,Card,First Class
+ORD01409,07-09-2025,Technology,Keyboard,West,Mumbai,Consumer,3060.29,618.67,9,UPI,First Class
+ORD01410,19-06-2024,Office Supplies,Notebook,North,Chandigarh,Corporate,3533.31,428.01,9,Cash,Standard
+ORD01411,10-03-2025,Office Supplies,Paper,West,Ahmedabad,Consumer,2365.56,291.26,10,Card,Standard
+ORD01412,25-11-2024,Furniture,Sofa,South,Chennai,Consumer,14582.93,2078.1,8,UPI,Second Class
+ORD01413,19-09-2025,Technology,Monitor,North,Chandigarh,Home Office,8380.78,3145.79,12,Cash,Standard
+ORD01414,04-02-2025,Furniture,Desk,West,Pune,Consumer,12354.37,2398.76,4,UPI,Second Class
+ORD01415,23-05-2024,Furniture,Dining Table,West,Mumbai,Corporate,12531.5,5912.2,5,Cash,First Class
+ORD01416,12-01-2024,Office Supplies,Clipboard,West,Mumbai,Home Office,6706.38,1549.88,6,Cash,First Class
+ORD01417,01-11-2024,Furniture,Wardrobe,East,Ranchi,Consumer,9016.85,3671.01,8,UPI,First Class
+ORD01418,15-12-2024,Office Supplies,Calculator,West,Mumbai,Corporate,13215.38,2620.61,12,Cash,Second Class
+ORD01419,13-05-2025,Furniture,Table,South,Hyderabad,Corporate,8816.18,1318.05,12,Cash,First Class
+ORD01420,18-03-2025,Technology,Monitor,North,Delhi,Corporate,13053.48,3054.98,12,Cash,First Class
+ORD01421,14-09-2024,Technology,Printer,North,Jaipur,Corporate,9639.95,3552.01,11,Cash,Standard
+ORD01422,29-09-2024,Technology,Tablet,West,Ahmedabad,Consumer,7475.14,1970.19,11,UPI,Second Class
+ORD01423,13-02-2024,Office Supplies,Clipboard,South,Chennai,Home Office,7832.61,1017.48,7,Cash,First Class
+ORD01424,19-11-2025,Office Supplies,Pen,East,Kolkata,Home Office,14504.27,5867.76,10,UPI,Second Class
+ORD01425,19-06-2025,Furniture,Chair,North,Chandigarh,Consumer,11843.23,1884.34,10,Card,First Class
+ORD01426,11-04-2024,Office Supplies,Marker,East,Kolkata,Corporate,8547.26,4191.08,6,Card,Standard
+ORD01427,10-10-2024,Office Supplies,Calculator,North,Jaipur,Corporate,12293.69,4454.99,4,Cash,Second Class
+ORD01428,25-11-2024,Furniture,Sofa,West,Mumbai,Home Office,8421.32,1301.99,11,Card,Second Class
+ORD01429,20-11-2024,Technology,Tablet,East,Patna,Corporate,5341.89,1520.87,4,Cash,First Class
+ORD01430,26-07-2024,Technology,Phone,North,Chandigarh,Corporate,7508.17,3194.9,7,UPI,Second Class
+ORD01431,17-01-2024,Furniture,Cabinet,South,Hyderabad,Consumer,11346.09,1319.29,6,Cash,First Class
+ORD01432,18-03-2024,Furniture,Wardrobe,North,Chandigarh,Consumer,8119.99,2767.39,12,Cash,Standard
+ORD01433,10-02-2025,Office Supplies,Clipboard,South,Hyderabad,Consumer,2271.91,826.83,6,Card,Standard
+ORD01434,08-09-2024,Office Supplies,File Folder,East,Patna,Home Office,14991.64,4842.08,1,Cash,First Class
+ORD01435,19-08-2024,Furniture,Chair,South,Bengaluru,Corporate,12515.39,1335.33,4,UPI,Standard
+ORD01436,25-03-2025,Technology,Laptop,North,Delhi,Corporate,14472.4,2271.99,8,UPI,First Class
+ORD01437,12-08-2025,Office Supplies,Stapler,South,Bengaluru,Corporate,12733.78,3408.09,11,UPI,Second Class
+ORD01438,23-11-2024,Office Supplies,Envelope,North,Jaipur,Home Office,5616.4,786.18,4,Card,Standard
+ORD01439,08-04-2024,Office Supplies,Paper,North,Chandigarh,Home Office,3778.74,1075.77,3,UPI,Second Class
+ORD01440,22-10-2025,Office Supplies,Envelope,East,Ranchi,Home Office,3494.58,1260.37,12,Cash,Second Class
+ORD01441,07-03-2024,Furniture,Dining Table,East,Patna,Consumer,9320.21,2806.75,7,Cash,First Class
+ORD01442,29-11-2025,Furniture,Wardrobe,East,Patna,Corporate,7201.73,1566.21,2,Cash,First Class
+ORD01443,22-12-2025,Furniture,Dining Table,North,Chandigarh,Consumer,510.9,133.3,7,Card,Standard
+ORD01444,06-08-2025,Office Supplies,Calculator,North,Chandigarh,Home Office,10488.37,3966.03,4,Card,Standard
+ORD01445,24-08-2025,Office Supplies,Clipboard,North,Delhi,Consumer,14566.24,6974.49,6,Cash,First Class
+ORD01446,02-07-2024,Technology,Router,South,Chennai,Consumer,2501.99,1056.22,10,Cash,First Class
+ORD01447,02-12-2025,Furniture,Table,North,Delhi,Corporate,1503.01,508.89,12,Card,Second Class
+ORD01448,25-12-2025,Office Supplies,Calculator,West,Pune,Corporate,2826.55,1061.43,3,Card,Second Class
+ORD01449,10-10-2025,Technology,Keyboard,North,Jaipur,Consumer,3089.05,1110.57,11,Card,Second Class
+ORD01450,01-03-2024,Technology,Router,North,Delhi,Home Office,13201.59,6279.2,9,Card,Standard
+ORD01451,30-07-2025,Technology,Laptop,East,Kolkata,Corporate,4970.21,1876.23,10,Cash,Standard
+ORD01452,30-11-2025,Technology,Webcam,South,Bengaluru,Consumer,8074.69,885.71,2,UPI,Second Class
+ORD01453,01-06-2024,Office Supplies,Paper,South,Chennai,Corporate,12705.0,2429.28,9,Cash,First Class
+ORD01454,03-07-2024,Technology,Router,East,Patna,Home Office,14031.98,6411.07,11,UPI,Standard
+ORD01455,10-04-2025,Technology,Tablet,West,Ahmedabad,Home Office,2413.26,614.71,6,UPI,Second Class
+ORD01456,11-07-2024,Furniture,Table,East,Patna,Corporate,3768.71,1671.22,8,Cash,Second Class
+ORD01457,30-07-2025,Technology,Tablet,East,Ranchi,Home Office,1455.21,346.45,9,UPI,First Class
+ORD01458,26-10-2024,Office Supplies,Marker,West,Pune,Home Office,4872.71,1563.35,4,Card,Second Class
+ORD01459,10-05-2025,Furniture,Bed,East,Patna,Home Office,455.13,208.57,9,Card,Second Class
+ORD01460,10-11-2024,Furniture,Sofa,East,Ranchi,Home Office,12485.73,5303.54,2,UPI,First Class
+ORD01461,29-01-2025,Office Supplies,Paper,North,Chandigarh,Consumer,814.54,398.16,5,Card,First Class
+ORD01462,11-04-2024,Technology,Phone,West,Ahmedabad,Corporate,5625.28,1239.4,4,Cash,Standard
+ORD01463,19-09-2025,Office Supplies,Envelope,East,Ranchi,Consumer,3133.76,1307.73,11,Cash,Second Class
+ORD01464,30-06-2024,Technology,Monitor,North,Delhi,Corporate,13575.5,3206.02,6,Cash,Second Class
+ORD01465,08-03-2025,Furniture,Chair,West,Mumbai,Home Office,9021.4,2267.03,5,UPI,First Class
+ORD01466,11-01-2024,Office Supplies,File Folder,West,Ahmedabad,Corporate,11075.84,4330.14,12,Card,Second Class
+ORD01467,12-02-2024,Furniture,Bookcase,South,Hyderabad,Home Office,9041.93,2254.92,7,Card,Standard
+ORD01468,09-03-2024,Office Supplies,Stapler,East,Ranchi,Consumer,1804.27,787.44,8,UPI,Second Class
+ORD01469,24-09-2024,Technology,Printer,South,Hyderabad,Consumer,8090.28,3123.8,10,Cash,Second Class
+ORD01470,05-05-2025,Technology,Monitor,South,Bengaluru,Consumer,1994.01,202.94,8,Cash,Standard
+ORD01471,22-03-2025,Technology,Phone,West,Mumbai,Home Office,11461.87,2033.75,4,Card,Second Class
+ORD01472,12-07-2024,Office Supplies,Paper,South,Chennai,Consumer,11559.99,2714.86,9,UPI,Second Class
+ORD01473,24-12-2024,Technology,Webcam,East,Kolkata,Corporate,5186.08,621.47,3,Cash,First Class
+ORD01474,07-07-2024,Technology,Phone,South,Bengaluru,Home Office,14207.64,4230.5,4,Cash,Second Class
+ORD01475,21-10-2024,Office Supplies,Calculator,East,Patna,Home Office,1133.8,455.44,9,Cash,Standard
+ORD01476,18-01-2024,Office Supplies,Envelope,East,Kolkata,Home Office,10302.97,3462.11,9,UPI,Standard
+ORD01477,07-01-2024,Office Supplies,Envelope,North,Delhi,Corporate,2237.95,1026.06,4,Cash,First Class
+ORD01478,16-03-2024,Technology,Phone,East,Kolkata,Consumer,11456.43,5566.93,9,UPI,Second Class
+ORD01479,31-08-2024,Office Supplies,Marker,North,Chandigarh,Home Office,9279.13,2970.54,12,Card,First Class
+ORD01480,03-01-2025,Furniture,Cabinet,South,Hyderabad,Consumer,13799.46,6054.44,9,Cash,Second Class
+ORD01481,18-03-2025,Office Supplies,Paper,South,Hyderabad,Corporate,13240.87,4670.97,1,Cash,Standard
+ORD01482,19-02-2025,Furniture,Bed,West,Pune,Corporate,1962.86,489.54,4,Card,Second Class
+ORD01483,12-02-2025,Office Supplies,Calculator,South,Hyderabad,Consumer,7006.41,2556.5,11,UPI,First Class
+ORD01484,06-11-2025,Technology,Mouse,West,Ahmedabad,Home Office,2945.38,1243.42,12,Card,Second Class
+ORD01485,21-04-2024,Office Supplies,Marker,North,Chandigarh,Home Office,4672.79,1602.15,8,UPI,Second Class
+ORD01486,06-11-2025,Furniture,Dining Table,South,Bengaluru,Corporate,3071.21,1120.77,3,UPI,Second Class
+ORD01487,06-10-2024,Technology,Tablet,East,Ranchi,Home Office,3176.15,867.23,3,UPI,First Class
+ORD01488,13-05-2024,Technology,Phone,West,Mumbai,Corporate,6228.22,1946.74,12,Card,First Class
+ORD01489,09-01-2024,Office Supplies,Tape,East,Ranchi,Consumer,1546.26,732.71,1,Card,Standard
+ORD01490,06-01-2025,Furniture,Cabinet,West,Ahmedabad,Home Office,2343.98,972.27,2,Card,First Class
+ORD01491,12-06-2024,Furniture,Stool,North,Chandigarh,Consumer,2710.75,1026.57,9,Cash,Second Class
+ORD01492,14-10-2024,Technology,Router,South,Bengaluru,Home Office,8468.79,2104.72,12,Cash,Standard
+ORD01493,29-04-2025,Office Supplies,Paper,South,Bengaluru,Corporate,11359.54,5063.63,7,Card,Standard
+ORD01494,18-05-2025,Technology,Webcam,North,Jaipur,Home Office,8814.88,3766.3,1,UPI,Second Class
+ORD01495,07-02-2025,Furniture,Table,North,Delhi,Consumer,2740.81,686.26,11,Cash,First Class
+ORD01496,09-09-2025,Technology,Scanner,North,Chandigarh,Corporate,11912.45,2208.2,6,Cash,First Class
+ORD01497,16-06-2025,Office Supplies,Marker,West,Pune,Consumer,12783.67,5409.93,5,Card,Second Class
+ORD01498,11-12-2024,Technology,Laptop,West,Ahmedabad,Consumer,4668.88,1496.04,7,Card,First Class
+ORD01499,11-01-2024,Office Supplies,Calculator,East,Patna,Home Office,8313.98,3722.5,10,UPI,Standard
+ORD01500,03-10-2024,Furniture,Bed,West,Pune,Home Office,5762.25,2798.19,11,Card,Second Class
+ORD01501,24-09-2024,Furniture,Wardrobe,South,Hyderabad,Home Office,10638.48,4756.08,6,Cash,Second Class
+ORD01502,22-11-2024,Furniture,Sofa,East,Patna,Home Office,13789.76,6427.16,11,Cash,Standard
+ORD01503,30-08-2024,Technology,Monitor,West,Mumbai,Consumer,2738.9,1298.28,10,Cash,Standard
+ORD01504,08-10-2025,Office Supplies,Notebook,North,Chandigarh,Corporate,1148.7,306.59,8,UPI,Standard
+ORD01505,09-07-2024,Office Supplies,Pen,East,Ranchi,Consumer,2166.85,287.76,2,UPI,Standard
+ORD01506,02-10-2025,Technology,Phone,West,Mumbai,Home Office,844.98,395.65,6,Cash,Second Class
+ORD01507,29-03-2025,Technology,Tablet,West,Pune,Consumer,4392.15,1008.16,1,UPI,Standard
+ORD01508,17-12-2025,Technology,Keyboard,West,Pune,Consumer,2244.0,635.5,4,UPI,Standard
+ORD01509,30-10-2024,Technology,Keyboard,North,Delhi,Home Office,2520.11,619.65,10,Card,First Class
+ORD01510,27-06-2025,Office Supplies,File Folder,West,Pune,Consumer,3839.15,1390.14,4,UPI,First Class
+ORD01511,02-03-2024,Furniture,Sofa,West,Mumbai,Home Office,1018.13,307.91,12,Card,Standard
+ORD01512,15-12-2025,Office Supplies,Calculator,East,Ranchi,Home Office,10150.07,3782.33,6,UPI,First Class
+ORD01513,06-05-2025,Technology,Webcam,North,Chandigarh,Corporate,12611.91,4031.84,12,Card,Second Class
+ORD01514,23-02-2025,Furniture,Cabinet,West,Mumbai,Corporate,8849.71,4273.7,6,Card,Second Class
+ORD01515,05-03-2025,Furniture,Stool,South,Hyderabad,Consumer,2375.0,486.53,7,Cash,Second Class
+ORD01516,25-06-2024,Furniture,Desk,South,Hyderabad,Consumer,307.86,56.48,11,UPI,Standard
+ORD01517,23-01-2024,Technology,Monitor,East,Patna,Corporate,7137.09,2795.2,4,Card,Standard
+ORD01518,19-03-2025,Furniture,Wardrobe,North,Delhi,Corporate,2930.2,753.85,8,Cash,Second Class
+ORD01519,14-09-2025,Office Supplies,Notebook,North,Delhi,Corporate,1096.9,406.61,8,Cash,Standard
+ORD01520,11-06-2024,Office Supplies,Calculator,West,Pune,Corporate,7408.55,868.71,11,UPI,Second Class
+ORD01521,15-12-2024,Office Supplies,Clipboard,South,Chennai,Home Office,1915.53,858.6,5,Card,First Class
+ORD01522,02-08-2024,Technology,Scanner,South,Bengaluru,Corporate,363.88,128.08,4,UPI,Standard
+ORD01523,18-07-2024,Furniture,Stool,North,Chandigarh,Consumer,5177.28,944.71,12,Card,First Class
+ORD01524,16-11-2024,Office Supplies,Stapler,West,Mumbai,Home Office,7379.96,2303.28,1,Cash,Second Class
+ORD01525,29-09-2024,Technology,Webcam,North,Delhi,Consumer,7985.61,2514.86,12,Card,Second Class
+ORD01526,16-08-2024,Technology,Printer,West,Pune,Home Office,12731.81,6065.33,4,Cash,Second Class
+ORD01527,11-05-2025,Furniture,Dining Table,South,Chennai,Corporate,2277.19,890.15,6,UPI,First Class
+ORD01528,20-06-2025,Technology,Mouse,East,Patna,Home Office,11027.96,2269.58,4,Card,Standard
+ORD01529,30-01-2024,Furniture,Bed,East,Patna,Home Office,3988.72,1764.51,1,UPI,Second Class
+ORD01530,31-08-2025,Technology,Scanner,South,Bengaluru,Corporate,6755.61,2345.5,3,Card,Standard
+ORD01531,23-08-2025,Furniture,Stool,North,Delhi,Consumer,10623.82,3385.46,3,Card,Standard
+ORD01532,19-01-2025,Technology,Laptop,North,Chandigarh,Home Office,7208.81,3195.66,12,Cash,First Class
+ORD01533,21-10-2025,Furniture,Cabinet,South,Bengaluru,Corporate,4966.5,822.31,1,Card,First Class
+ORD01534,10-03-2024,Office Supplies,Notebook,East,Ranchi,Consumer,10787.33,4824.67,2,Cash,Standard
+ORD01535,24-03-2024,Office Supplies,Paper,West,Mumbai,Corporate,11344.43,1260.05,6,Card,Standard
+ORD01536,07-06-2024,Furniture,Bed,East,Ranchi,Home Office,6303.66,1160.56,12,Cash,Standard
+ORD01537,25-07-2025,Furniture,Desk,East,Patna,Consumer,3488.2,1665.25,11,Cash,First Class
+ORD01538,20-05-2024,Office Supplies,Stapler,South,Bengaluru,Home Office,728.42,143.2,3,Card,Second Class
+ORD01539,14-12-2025,Furniture,Bed,East,Ranchi,Corporate,11506.5,3487.72,11,UPI,Standard
+ORD01540,19-12-2025,Technology,Mouse,East,Kolkata,Consumer,3519.64,1067.91,6,UPI,Second Class
+ORD01541,29-09-2025,Office Supplies,Paper,South,Bengaluru,Corporate,2368.61,1177.34,11,Card,First Class
+ORD01542,08-12-2024,Furniture,Wardrobe,South,Bengaluru,Consumer,12538.85,2486.85,5,Card,Second Class
+ORD01543,18-11-2025,Furniture,Table,North,Jaipur,Home Office,529.38,136.93,11,Card,Standard
+ORD01544,23-07-2024,Technology,Monitor,East,Patna,Home Office,12089.07,2452.57,4,UPI,First Class
+ORD01545,03-08-2025,Furniture,Bookcase,North,Jaipur,Corporate,7010.32,1688.56,4,Cash,First Class
+ORD01546,26-05-2025,Technology,Printer,East,Kolkata,Home Office,12460.85,1942.11,4,Card,First Class
+ORD01547,28-07-2025,Furniture,Stool,South,Chennai,Home Office,11332.49,1492.18,8,Card,First Class
+ORD01548,07-10-2024,Technology,Monitor,East,Kolkata,Consumer,12804.95,3230.55,1,Card,Second Class
+ORD01549,09-03-2025,Furniture,Dining Table,West,Mumbai,Home Office,897.71,371.54,4,Card,Standard
+ORD01550,25-05-2024,Furniture,Bed,East,Patna,Corporate,11579.61,1627.99,5,Card,Standard
+ORD01551,11-04-2025,Technology,Laptop,South,Bengaluru,Home Office,313.73,146.06,4,UPI,First Class
+ORD01552,05-06-2024,Furniture,Sofa,East,Ranchi,Consumer,8492.14,4031.1,12,Cash,Second Class
+ORD01553,28-06-2024,Office Supplies,Marker,East,Kolkata,Consumer,7511.61,1260.59,7,UPI,Standard
+ORD01554,25-01-2024,Office Supplies,Pen,North,Chandigarh,Home Office,4295.37,1324.4,5,Card,Standard
+ORD01555,26-07-2025,Technology,Tablet,East,Ranchi,Home Office,757.43,208.08,7,Card,Standard
+ORD01556,11-07-2025,Office Supplies,Notebook,North,Jaipur,Consumer,1417.4,500.46,8,Card,First Class
+ORD01557,17-08-2025,Furniture,Wardrobe,West,Pune,Corporate,11054.4,3993.79,3,Card,Second Class
+ORD01558,21-02-2025,Furniture,Sofa,West,Ahmedabad,Corporate,11299.72,3414.73,9,Card,Standard
+ORD01559,06-07-2025,Office Supplies,File Folder,West,Pune,Home Office,13878.31,3355.97,8,Cash,Standard
+ORD01560,12-06-2024,Furniture,Wardrobe,West,Ahmedabad,Home Office,5190.58,1281.66,12,Cash,Standard
+ORD01561,12-02-2024,Office Supplies,Marker,East,Patna,Home Office,13222.77,1372.5,9,Cash,First Class
+ORD01562,15-05-2025,Technology,Printer,West,Ahmedabad,Consumer,3479.06,751.82,6,Card,First Class
+ORD01563,25-12-2024,Furniture,Wardrobe,South,Chennai,Home Office,9887.69,3390.29,10,Card,First Class
+ORD01564,01-01-2024,Technology,Mouse,South,Bengaluru,Home Office,12531.8,1778.34,4,Cash,Second Class
+ORD01565,08-07-2025,Technology,Monitor,North,Delhi,Home Office,11361.43,4304.36,4,Cash,Standard
+ORD01566,14-03-2024,Technology,Laptop,East,Patna,Consumer,1904.03,810.57,11,Card,Second Class
+ORD01567,17-12-2024,Technology,Phone,North,Chandigarh,Corporate,6104.71,1348.36,5,Card,Standard
+ORD01568,02-02-2024,Furniture,Bed,South,Chennai,Corporate,9260.57,4475.17,8,Card,Second Class
+ORD01569,06-12-2025,Technology,Printer,South,Hyderabad,Home Office,11318.48,2174.11,7,UPI,Second Class
+ORD01570,01-05-2025,Office Supplies,Calculator,East,Patna,Corporate,676.21,206.26,2,UPI,Standard
+ORD01571,25-04-2025,Technology,Mouse,East,Patna,Consumer,5759.78,2102.59,10,Card,Second Class
+ORD01572,30-08-2025,Office Supplies,Calculator,West,Ahmedabad,Home Office,6218.05,3083.42,3,Cash,First Class
+ORD01573,31-10-2025,Furniture,Table,West,Pune,Home Office,4193.64,1148.97,9,Cash,Second Class
+ORD01574,10-02-2024,Office Supplies,Pen,South,Bengaluru,Corporate,13543.7,5182.42,3,UPI,Second Class
+ORD01575,31-01-2025,Furniture,Table,West,Mumbai,Home Office,3066.93,936.95,1,UPI,Standard
+ORD01576,20-05-2025,Furniture,Chair,North,Delhi,Consumer,3429.0,527.29,10,UPI,Second Class
+ORD01577,30-07-2025,Office Supplies,Pen,East,Kolkata,Consumer,2174.16,443.22,10,Card,Second Class
+ORD01578,10-07-2025,Furniture,Bed,East,Ranchi,Consumer,7925.11,1763.14,11,Card,Second Class
+ORD01579,26-09-2024,Technology,Printer,South,Chennai,Home Office,10560.51,4997.49,2,Card,Second Class
+ORD01580,10-07-2024,Furniture,Wardrobe,West,Mumbai,Home Office,1903.06,828.22,10,Cash,Second Class
+ORD01581,08-07-2024,Office Supplies,Tape,North,Chandigarh,Home Office,4018.8,1901.99,11,Card,Standard
+ORD01582,04-02-2025,Office Supplies,Notebook,West,Mumbai,Consumer,2296.07,1025.69,12,Card,Standard
+ORD01583,06-11-2024,Office Supplies,Notebook,East,Ranchi,Consumer,10022.08,2663.58,1,Card,Standard
+ORD01584,25-06-2024,Furniture,Bookcase,West,Ahmedabad,Corporate,7173.92,2213.2,2,UPI,First Class
+ORD01585,10-03-2024,Office Supplies,Tape,East,Kolkata,Corporate,10039.53,1574.82,3,UPI,Standard
+ORD01586,18-08-2024,Office Supplies,Paper,West,Ahmedabad,Corporate,11325.86,1858.48,6,Card,Standard
+ORD01587,04-02-2025,Furniture,Chair,North,Jaipur,Corporate,512.21,118.49,6,UPI,Standard
+ORD01588,23-10-2025,Office Supplies,Paper,South,Chennai,Home Office,14245.88,4219.36,7,Cash,Standard
+ORD01589,03-03-2025,Office Supplies,Tape,North,Jaipur,Consumer,11619.18,3798.35,1,UPI,Standard
+ORD01590,15-12-2024,Office Supplies,Paper,East,Patna,Corporate,4233.1,1641.03,11,UPI,First Class
+ORD01591,26-08-2025,Furniture,Sofa,South,Chennai,Home Office,7368.03,1451.74,12,UPI,First Class
+ORD01592,29-06-2025,Office Supplies,Clipboard,West,Pune,Home Office,5122.42,1144.5,6,UPI,First Class
+ORD01593,16-11-2024,Technology,Printer,North,Jaipur,Corporate,13133.8,3444.03,4,Cash,First Class
+ORD01594,12-10-2024,Technology,Scanner,North,Delhi,Corporate,12403.45,3633.36,7,UPI,Second Class
+ORD01595,30-12-2025,Office Supplies,Stapler,West,Ahmedabad,Home Office,4495.73,1012.25,6,UPI,Second Class
+ORD01596,09-09-2024,Technology,Tablet,West,Mumbai,Consumer,10896.43,1629.47,11,UPI,First Class
+ORD01597,04-08-2025,Furniture,Desk,South,Hyderabad,Corporate,3759.94,1151.53,5,UPI,Second Class
+ORD01598,06-02-2025,Technology,Printer,East,Patna,Consumer,1954.0,682.68,9,Cash,Standard
+ORD01599,06-03-2025,Furniture,Stool,South,Chennai,Consumer,8795.4,3422.85,10,Card,Standard
+ORD01600,04-07-2024,Furniture,Stool,East,Patna,Consumer,6613.87,2478.5,3,Card,Standard
+ORD01601,04-12-2025,Technology,Monitor,North,Delhi,Corporate,8272.51,3248.07,2,Cash,Standard
+ORD01602,10-10-2024,Office Supplies,Clipboard,East,Kolkata,Corporate,1760.34,192.34,12,Card,Standard
+ORD01603,20-07-2025,Technology,Mouse,North,Chandigarh,Home Office,5367.92,2176.45,1,Card,Standard
+ORD01604,07-08-2025,Technology,Phone,West,Ahmedabad,Home Office,9282.82,1097.33,2,UPI,Second Class
+ORD01605,16-09-2025,Furniture,Table,East,Kolkata,Consumer,12696.2,5225.89,8,Cash,Standard
+ORD01606,30-01-2025,Furniture,Table,East,Kolkata,Corporate,10100.31,3291.92,10,Cash,Standard
+ORD01607,21-09-2025,Technology,Monitor,South,Chennai,Corporate,6717.58,2954.7,7,Cash,First Class
+ORD01608,22-01-2024,Furniture,Bookcase,South,Hyderabad,Corporate,11864.86,3445.86,6,UPI,First Class
+ORD01609,30-11-2025,Furniture,Stool,West,Pune,Corporate,2253.28,1056.92,12,Cash,Second Class
+ORD01610,24-08-2024,Technology,Mouse,North,Jaipur,Corporate,6136.02,2457.44,5,UPI,Second Class
+ORD01611,02-02-2025,Technology,Webcam,West,Ahmedabad,Home Office,10493.96,3348.64,1,Card,Second Class
+ORD01612,23-03-2025,Furniture,Chair,South,Hyderabad,Corporate,10890.26,1484.61,2,Card,Standard
+ORD01613,22-10-2025,Furniture,Cabinet,North,Jaipur,Home Office,2455.66,1012.58,10,UPI,First Class
+ORD01614,11-06-2024,Technology,Laptop,South,Hyderabad,Consumer,814.88,332.93,12,UPI,First Class
+ORD01615,27-10-2024,Office Supplies,Notebook,North,Delhi,Consumer,7926.28,3154.2,3,Card,Second Class
+ORD01616,27-09-2025,Technology,Mouse,South,Hyderabad,Consumer,2582.77,1222.4,2,UPI,First Class
+ORD01617,29-08-2024,Office Supplies,Paper,North,Chandigarh,Consumer,7106.7,2350.15,3,Cash,First Class
+ORD01618,07-05-2024,Office Supplies,Pen,East,Kolkata,Corporate,4108.76,767.28,9,UPI,Second Class
+ORD01619,29-11-2024,Office Supplies,Paper,West,Ahmedabad,Consumer,13989.04,5619.98,1,Card,First Class
+ORD01620,15-05-2024,Technology,Router,East,Patna,Consumer,2110.74,1014.55,3,UPI,Second Class
+ORD01621,11-09-2024,Office Supplies,File Folder,South,Bengaluru,Consumer,6878.67,1485.22,12,UPI,First Class
+ORD01622,24-11-2025,Technology,Monitor,South,Bengaluru,Corporate,108.54,34.27,8,UPI,First Class
+ORD01623,14-08-2025,Office Supplies,Marker,South,Chennai,Home Office,14154.95,5073.5,10,UPI,Second Class
+ORD01624,30-07-2024,Furniture,Wardrobe,South,Bengaluru,Consumer,7596.97,2279.92,1,UPI,Second Class
+ORD01625,13-05-2025,Furniture,Table,South,Hyderabad,Consumer,5701.57,1998.69,6,Cash,Standard
+ORD01626,05-11-2024,Furniture,Desk,South,Chennai,Corporate,11878.81,2379.44,11,Cash,Standard
+ORD01627,15-01-2025,Technology,Mouse,South,Hyderabad,Consumer,7352.96,2304.86,8,Card,Standard
+ORD01628,18-01-2025,Furniture,Chair,West,Mumbai,Consumer,13465.88,1762.7,5,Card,Second Class
+ORD01629,03-05-2025,Furniture,Bed,East,Ranchi,Consumer,4479.87,768.58,9,Card,Standard
+ORD01630,29-05-2024,Furniture,Cabinet,West,Pune,Home Office,13837.58,6000.28,2,UPI,First Class
+ORD01631,04-04-2025,Furniture,Chair,East,Ranchi,Corporate,3358.54,979.23,1,Card,First Class
+ORD01632,06-05-2024,Furniture,Cabinet,North,Jaipur,Corporate,5582.72,1002.16,10,Card,Second Class
+ORD01633,26-03-2025,Office Supplies,Notebook,East,Kolkata,Home Office,14000.92,4883.94,11,UPI,First Class
+ORD01634,13-08-2024,Furniture,Desk,West,Mumbai,Consumer,1488.53,515.69,7,Cash,Second Class
+ORD01635,13-03-2025,Technology,Keyboard,West,Pune,Home Office,8582.49,2857.66,3,UPI,Second Class
+ORD01636,08-03-2024,Technology,Laptop,East,Kolkata,Consumer,12896.73,5078.69,8,Card,Standard
+ORD01637,23-09-2025,Office Supplies,Calculator,East,Kolkata,Home Office,10074.32,1766.27,6,Card,Second Class
+ORD01638,29-11-2025,Furniture,Dining Table,North,Chandigarh,Home Office,10007.63,2895.37,11,UPI,First Class
+ORD01639,02-12-2024,Office Supplies,File Folder,West,Mumbai,Home Office,12242.48,3996.57,5,Card,Second Class
+ORD01640,31-05-2024,Office Supplies,Marker,East,Ranchi,Home Office,4575.1,708.0,2,Cash,Standard
+ORD01641,13-02-2025,Technology,Tablet,West,Mumbai,Corporate,10490.99,3122.77,7,UPI,Second Class
+ORD01642,08-03-2024,Furniture,Table,West,Mumbai,Corporate,9383.57,1131.69,11,Cash,Second Class
+ORD01643,01-05-2024,Furniture,Bed,West,Pune,Corporate,7150.29,3487.64,6,Cash,Second Class
+ORD01644,17-09-2025,Furniture,Bed,West,Pune,Consumer,6508.57,2642.19,4,Card,Standard
+ORD01645,09-01-2024,Office Supplies,Envelope,South,Bengaluru,Consumer,1599.83,747.24,12,UPI,Second Class
+ORD01646,25-10-2024,Furniture,Table,West,Mumbai,Corporate,131.1,56.24,3,UPI,First Class
+ORD01647,09-02-2024,Office Supplies,Envelope,East,Kolkata,Home Office,2561.8,963.48,2,Cash,Standard
+ORD01648,20-04-2024,Office Supplies,Notebook,West,Mumbai,Corporate,13466.14,2293.6,8,UPI,Second Class
+ORD01649,23-09-2024,Office Supplies,Tape,East,Ranchi,Consumer,4338.23,2056.42,10,UPI,First Class
+ORD01650,12-12-2024,Office Supplies,Pen,South,Chennai,Home Office,3434.5,1327.51,7,Cash,First Class
+ORD01651,04-03-2025,Furniture,Stool,North,Chandigarh,Consumer,4665.34,1113.17,7,Card,First Class
+ORD01652,01-03-2024,Furniture,Bookcase,West,Pune,Home Office,2315.94,1014.18,2,Cash,Standard
+ORD01653,05-12-2025,Technology,Tablet,West,Mumbai,Corporate,10869.27,4206.52,6,UPI,Standard
+ORD01654,19-07-2025,Office Supplies,Calculator,South,Hyderabad,Home Office,1927.02,466.87,11,UPI,Second Class
+ORD01655,19-12-2024,Office Supplies,Stapler,South,Chennai,Consumer,604.16,264.25,4,Cash,Standard
+ORD01656,27-11-2024,Furniture,Bed,West,Pune,Corporate,7006.21,794.36,12,Cash,Second Class
+ORD01657,13-09-2024,Office Supplies,Marker,North,Chandigarh,Corporate,13035.19,5558.4,3,Cash,Second Class
+ORD01658,26-07-2024,Furniture,Desk,East,Kolkata,Home Office,3676.35,950.08,5,Cash,Second Class
+ORD01659,03-01-2024,Technology,Laptop,North,Chandigarh,Consumer,5210.15,1323.63,6,Card,First Class
+ORD01660,01-06-2025,Technology,Mouse,West,Pune,Corporate,10237.3,1606.13,12,UPI,Second Class
+ORD01661,10-04-2025,Office Supplies,Clipboard,West,Pune,Home Office,11568.71,2400.41,1,UPI,First Class
+ORD01662,04-10-2025,Furniture,Wardrobe,South,Bengaluru,Consumer,4338.84,2138.33,10,Card,Second Class
+ORD01663,03-11-2024,Furniture,Dining Table,West,Pune,Home Office,12538.55,5151.34,5,Cash,Standard
+ORD01664,15-08-2024,Office Supplies,Clipboard,North,Jaipur,Corporate,4053.95,1166.33,1,Cash,Second Class
+ORD01665,02-03-2025,Technology,Phone,East,Kolkata,Consumer,12055.63,4708.28,9,UPI,First Class
+ORD01666,19-07-2025,Office Supplies,File Folder,East,Patna,Corporate,14834.14,6150.74,11,Cash,Standard
+ORD01667,15-03-2025,Furniture,Wardrobe,North,Delhi,Consumer,8221.44,3452.16,11,Card,First Class
+ORD01668,22-06-2024,Technology,Tablet,East,Kolkata,Home Office,2035.17,407.51,5,Card,First Class
+ORD01669,22-10-2024,Furniture,Bed,West,Pune,Corporate,3140.99,1364.56,2,UPI,First Class
+ORD01670,02-09-2024,Office Supplies,Pen,East,Kolkata,Consumer,13111.0,2081.87,1,Card,Standard
+ORD01671,21-04-2025,Technology,Tablet,North,Delhi,Home Office,7556.9,1253.87,9,Cash,Second Class
+ORD01672,01-02-2025,Office Supplies,Clipboard,North,Delhi,Consumer,5408.26,2505.04,3,UPI,Second Class
+ORD01673,07-12-2025,Office Supplies,Notebook,East,Kolkata,Home Office,2518.15,914.49,9,Cash,Second Class
+ORD01674,16-04-2024,Office Supplies,Envelope,East,Patna,Home Office,12817.24,2344.71,7,Card,Standard
+ORD01675,20-08-2024,Technology,Mouse,South,Chennai,Home Office,11241.24,5319.8,12,Card,First Class
+ORD01676,08-04-2025,Furniture,Bed,North,Chandigarh,Consumer,5596.17,783.53,1,Cash,First Class
+ORD01677,18-11-2024,Furniture,Chair,North,Chandigarh,Corporate,5147.01,1029.95,1,Cash,Standard
+ORD01678,14-12-2024,Technology,Webcam,East,Ranchi,Consumer,2122.98,641.7,9,UPI,Standard
+ORD01679,19-04-2024,Office Supplies,Envelope,West,Pune,Consumer,8102.51,2671.75,1,Card,First Class
+ORD01680,27-06-2025,Technology,Printer,South,Bengaluru,Corporate,4281.95,685.56,2,Cash,Second Class
+ORD01681,29-12-2025,Furniture,Sofa,South,Bengaluru,Consumer,489.6,188.96,3,Cash,First Class
+ORD01682,21-11-2024,Office Supplies,Clipboard,East,Patna,Consumer,1789.28,197.08,6,Cash,First Class
+ORD01683,08-07-2025,Technology,Webcam,East,Kolkata,Consumer,831.27,312.06,9,UPI,First Class
+ORD01684,11-02-2024,Office Supplies,Tape,North,Chandigarh,Corporate,9902.71,4553.52,7,Card,Standard
+ORD01685,05-01-2024,Office Supplies,Envelope,North,Chandigarh,Consumer,875.6,413.72,10,Card,Standard
+ORD01686,10-09-2024,Furniture,Cabinet,South,Chennai,Consumer,1692.67,738.81,9,Card,Standard
+ORD01687,26-12-2025,Technology,Webcam,East,Ranchi,Consumer,12202.5,3805.64,12,Cash,First Class
+ORD01688,13-08-2025,Office Supplies,Tape,West,Pune,Home Office,178.77,51.99,5,Cash,Second Class
+ORD01689,24-06-2025,Office Supplies,Stapler,East,Patna,Corporate,3244.01,756.66,4,Card,Standard
+ORD01690,24-12-2025,Furniture,Dining Table,South,Chennai,Corporate,4386.18,1756.17,2,Card,First Class
+ORD01691,08-12-2025,Office Supplies,Calculator,East,Kolkata,Consumer,6142.62,2601.61,5,UPI,Standard
+ORD01692,12-09-2024,Office Supplies,Clipboard,East,Ranchi,Home Office,3806.82,820.65,4,Cash,First Class
+ORD01693,29-10-2025,Technology,Phone,West,Mumbai,Consumer,4220.58,1920.17,1,UPI,Standard
+ORD01694,25-10-2025,Office Supplies,Notebook,South,Bengaluru,Consumer,5186.22,1665.66,3,Card,Second Class
+ORD01695,30-07-2024,Furniture,Bed,North,Jaipur,Corporate,9980.48,1565.91,3,Card,Standard
+ORD01696,04-01-2024,Office Supplies,Stapler,South,Hyderabad,Corporate,14242.23,4629.0,5,Card,Standard
+ORD01697,24-05-2024,Technology,Laptop,South,Chennai,Corporate,4407.19,1474.81,5,Card,Standard
+ORD01698,21-10-2025,Furniture,Chair,South,Chennai,Consumer,1072.9,341.43,5,Card,Standard
+ORD01699,16-05-2024,Office Supplies,File Folder,South,Hyderabad,Consumer,4117.63,1267.65,8,Cash,First Class
+ORD01700,01-10-2024,Furniture,Bed,West,Ahmedabad,Home Office,7694.5,972.66,2,Card,First Class
+ORD01701,21-01-2024,Furniture,Table,North,Chandigarh,Consumer,7795.56,2930.45,7,UPI,Standard
+ORD01702,20-09-2025,Technology,Printer,North,Delhi,Home Office,11390.28,2649.62,9,UPI,Standard
+ORD01703,21-07-2025,Office Supplies,Calculator,East,Kolkata,Corporate,14383.46,5308.21,12,UPI,Second Class
+ORD01704,14-09-2024,Technology,Tablet,West,Mumbai,Home Office,1716.15,647.79,7,Card,First Class
+ORD01705,28-11-2024,Technology,Phone,North,Delhi,Consumer,5760.83,1441.08,4,Card,Second Class
+ORD01706,07-12-2025,Furniture,Bookcase,North,Jaipur,Consumer,3490.91,408.43,1,Cash,First Class
+ORD01707,15-03-2024,Technology,Mouse,South,Bengaluru,Consumer,3153.89,1056.73,12,UPI,First Class
+ORD01708,19-09-2024,Furniture,Desk,West,Ahmedabad,Consumer,3296.55,1159.23,1,UPI,Second Class
+ORD01709,01-05-2024,Technology,Printer,South,Bengaluru,Consumer,1492.9,194.93,10,Card,First Class
+ORD01710,13-12-2025,Office Supplies,Stapler,East,Patna,Home Office,10366.05,2939.5,11,Cash,Second Class
+ORD01711,11-10-2024,Technology,Phone,North,Delhi,Consumer,1421.78,379.4,10,Card,First Class
+ORD01712,04-10-2025,Furniture,Cabinet,South,Chennai,Home Office,10469.49,5122.1,2,Cash,First Class
+ORD01713,19-07-2024,Furniture,Bookcase,West,Mumbai,Consumer,3589.87,1730.02,3,Cash,Standard
+ORD01714,30-04-2024,Furniture,Stool,East,Ranchi,Home Office,6797.06,1716.54,1,UPI,Standard
+ORD01715,30-04-2025,Furniture,Sofa,South,Bengaluru,Corporate,10349.97,1723.81,3,Cash,Standard
+ORD01716,10-06-2024,Furniture,Chair,West,Ahmedabad,Consumer,12659.32,4201.09,2,Cash,Standard
+ORD01717,16-06-2025,Furniture,Table,South,Bengaluru,Home Office,10525.34,4562.99,12,UPI,First Class
+ORD01718,07-11-2025,Office Supplies,Clipboard,North,Jaipur,Home Office,2445.22,247.24,9,Cash,Second Class
+ORD01719,21-01-2024,Furniture,Desk,South,Hyderabad,Consumer,4804.38,1237.07,12,Card,Second Class
+ORD01720,09-05-2024,Furniture,Wardrobe,South,Bengaluru,Consumer,13133.4,5960.74,12,Cash,First Class
+ORD01721,30-12-2025,Office Supplies,Tape,East,Ranchi,Home Office,7241.89,986.83,10,Cash,Standard
+ORD01722,10-07-2025,Office Supplies,Paper,West,Mumbai,Consumer,3683.2,1766.82,10,Cash,First Class
+ORD01723,16-07-2025,Office Supplies,Pen,North,Chandigarh,Consumer,8109.74,3212.57,6,Cash,Standard
+ORD01724,01-04-2024,Furniture,Stool,West,Mumbai,Home Office,12062.76,4967.41,11,Cash,First Class
+ORD01725,16-04-2025,Furniture,Table,South,Chennai,Consumer,9544.43,4466.19,6,UPI,Second Class
+ORD01726,25-01-2024,Furniture,Chair,East,Kolkata,Home Office,11722.71,2225.89,12,Cash,Standard
+ORD01727,25-03-2025,Furniture,Desk,East,Kolkata,Home Office,10350.55,3184.74,2,UPI,Second Class
+ORD01728,19-11-2025,Technology,Webcam,East,Ranchi,Consumer,2331.65,836.28,7,UPI,First Class
+ORD01729,15-11-2025,Furniture,Sofa,North,Delhi,Home Office,1367.1,239.1,10,UPI,Second Class
+ORD01730,28-09-2025,Furniture,Stool,East,Kolkata,Consumer,2718.3,529.28,9,Card,Second Class
+ORD01731,08-11-2025,Furniture,Chair,South,Hyderabad,Corporate,491.15,127.85,1,Cash,Second Class
+ORD01732,18-02-2025,Furniture,Cabinet,East,Patna,Corporate,10886.1,4245.23,3,UPI,Standard
+ORD01733,08-11-2025,Technology,Phone,West,Pune,Consumer,7724.07,801.24,6,Card,Second Class
+ORD01734,26-04-2025,Technology,Webcam,South,Chennai,Consumer,723.91,155.12,11,Card,Standard
+ORD01735,13-10-2025,Technology,Phone,South,Chennai,Home Office,5390.65,541.78,10,Cash,Standard
+ORD01736,25-06-2025,Technology,Laptop,North,Delhi,Consumer,13929.27,2143.71,5,UPI,First Class
+ORD01737,30-06-2024,Office Supplies,Notebook,North,Chandigarh,Home Office,11025.95,1269.52,11,Card,Second Class
+ORD01738,06-03-2024,Technology,Router,West,Pune,Corporate,10800.9,4589.59,11,Card,Standard
+ORD01739,23-06-2024,Technology,Monitor,West,Ahmedabad,Home Office,6061.23,1387.04,12,UPI,First Class
+ORD01740,13-05-2024,Office Supplies,File Folder,South,Hyderabad,Corporate,2463.03,992.39,7,UPI,First Class
+ORD01741,18-04-2025,Office Supplies,Marker,West,Mumbai,Consumer,4712.82,889.22,2,Card,Second Class
+ORD01742,13-02-2024,Office Supplies,Marker,West,Pune,Consumer,14197.51,4976.71,5,Card,Standard
+ORD01743,24-01-2024,Office Supplies,Envelope,North,Chandigarh,Home Office,10279.43,3931.54,12,Cash,Second Class
+ORD01744,01-06-2025,Furniture,Sofa,South,Hyderabad,Consumer,12959.95,3820.7,9,Cash,First Class
+ORD01745,05-12-2024,Technology,Scanner,West,Ahmedabad,Home Office,10491.35,3068.73,5,Cash,Second Class
+ORD01746,01-09-2024,Office Supplies,Notebook,North,Delhi,Consumer,4416.47,1079.24,5,Cash,Standard
+ORD01747,15-08-2024,Furniture,Bookcase,North,Chandigarh,Consumer,4794.6,1037.79,7,Cash,Standard
+ORD01748,11-07-2025,Technology,Webcam,South,Chennai,Consumer,7050.11,1047.37,2,UPI,Standard
+ORD01749,18-02-2025,Technology,Webcam,East,Ranchi,Home Office,10213.87,3094.47,3,Card,Standard
+ORD01750,01-06-2025,Technology,Phone,East,Ranchi,Corporate,1244.93,580.7,10,Card,Second Class
+ORD01751,11-01-2024,Technology,Tablet,South,Chennai,Consumer,10832.26,3143.63,1,Cash,Standard
+ORD01752,03-09-2025,Technology,Webcam,East,Patna,Home Office,11701.63,5326.51,3,Cash,Standard
+ORD01753,17-10-2024,Office Supplies,Marker,North,Jaipur,Home Office,9588.82,2886.8,12,Cash,First Class
+ORD01754,29-02-2024,Furniture,Chair,West,Pune,Consumer,5581.78,1022.4,3,Card,First Class
+ORD01755,26-06-2025,Technology,Monitor,North,Delhi,Corporate,8134.52,3332.41,7,Card,Standard
+ORD01756,13-09-2025,Office Supplies,Paper,South,Bengaluru,Home Office,2641.95,556.97,4,UPI,Standard
+ORD01757,18-09-2024,Technology,Mouse,South,Hyderabad,Consumer,5094.35,1694.85,2,UPI,First Class
+ORD01758,10-01-2025,Office Supplies,File Folder,West,Ahmedabad,Home Office,8087.96,1000.75,1,Cash,Second Class
+ORD01759,15-06-2025,Technology,Tablet,South,Hyderabad,Home Office,6587.03,1210.09,1,Cash,Standard
+ORD01760,16-06-2025,Office Supplies,Paper,South,Bengaluru,Consumer,14088.79,1725.32,1,Card,Second Class
+ORD01761,24-11-2024,Furniture,Dining Table,East,Kolkata,Home Office,5855.63,1323.59,2,Cash,Standard
+ORD01762,17-07-2025,Technology,Mouse,North,Jaipur,Consumer,5401.35,934.65,9,Card,First Class
+ORD01763,28-09-2025,Technology,Tablet,South,Hyderabad,Consumer,11469.47,2779.51,3,UPI,Second Class
+ORD01764,03-04-2025,Furniture,Chair,East,Kolkata,Consumer,4629.69,1287.92,9,Card,Second Class
+ORD01765,21-09-2025,Technology,Tablet,West,Pune,Home Office,787.2,320.0,6,Cash,Standard
+ORD01766,03-06-2025,Technology,Scanner,South,Chennai,Corporate,10440.11,2690.7,1,UPI,First Class
+ORD01767,08-04-2025,Office Supplies,Pen,North,Jaipur,Corporate,8653.9,1090.52,12,UPI,Standard
+ORD01768,30-10-2024,Furniture,Dining Table,South,Chennai,Home Office,8633.46,3018.71,11,UPI,First Class
+ORD01769,16-08-2025,Office Supplies,Calculator,East,Ranchi,Corporate,4503.66,1287.57,6,UPI,First Class
+ORD01770,13-11-2024,Technology,Keyboard,North,Chandigarh,Home Office,1633.87,803.03,9,UPI,Standard
+ORD01771,28-10-2024,Technology,Mouse,East,Kolkata,Consumer,12603.88,2233.02,4,Card,Second Class
+ORD01772,29-04-2025,Office Supplies,Tape,East,Patna,Consumer,9371.05,4599.46,9,Card,First Class
+ORD01773,12-11-2024,Technology,Tablet,South,Bengaluru,Home Office,9664.85,4160.08,4,UPI,Standard
+ORD01774,27-10-2025,Office Supplies,Clipboard,West,Pune,Consumer,10085.18,2612.46,6,UPI,Standard
+ORD01775,10-11-2025,Office Supplies,Tape,East,Patna,Consumer,12437.4,1754.91,7,Cash,First Class
+ORD01776,19-02-2025,Office Supplies,Clipboard,South,Hyderabad,Home Office,546.1,97.3,3,Card,First Class
+ORD01777,09-08-2025,Office Supplies,Paper,South,Chennai,Corporate,4063.97,758.17,7,Card,Second Class
+ORD01778,19-11-2025,Office Supplies,Pen,West,Mumbai,Home Office,8470.73,1495.11,2,Cash,Standard
+ORD01779,12-02-2025,Office Supplies,Envelope,North,Delhi,Home Office,3853.77,1630.85,5,Cash,Standard
+ORD01780,04-05-2025,Office Supplies,File Folder,North,Chandigarh,Consumer,13495.01,2134.17,3,Cash,Standard
+ORD01781,26-02-2024,Office Supplies,Tape,South,Chennai,Consumer,5921.03,863.92,2,Card,First Class
+ORD01782,19-02-2024,Technology,Monitor,East,Ranchi,Consumer,2980.66,760.8,1,Card,First Class
+ORD01783,25-11-2024,Technology,Webcam,North,Delhi,Consumer,4466.22,1149.54,12,Card,Second Class
+ORD01784,27-05-2024,Technology,Router,West,Ahmedabad,Consumer,14246.41,3464.31,11,UPI,Second Class
+ORD01785,15-10-2024,Technology,Printer,North,Delhi,Corporate,13446.21,4353.08,10,Cash,Standard
+ORD01786,13-05-2024,Office Supplies,Calculator,West,Ahmedabad,Home Office,6107.97,945.47,11,Cash,Second Class
+ORD01787,28-01-2025,Technology,Router,East,Ranchi,Consumer,13099.48,2750.95,8,Cash,First Class
+ORD01788,30-06-2025,Office Supplies,Clipboard,East,Patna,Corporate,438.75,55.01,11,Cash,Standard
+ORD01789,01-01-2025,Technology,Mouse,South,Bengaluru,Home Office,1428.88,638.61,6,Cash,Standard
+ORD01790,28-07-2024,Furniture,Bed,East,Patna,Consumer,8215.81,3847.79,1,UPI,Standard
+ORD01791,31-08-2024,Technology,Webcam,West,Mumbai,Home Office,5759.46,2375.5,7,UPI,Second Class
+ORD01792,13-07-2024,Technology,Tablet,South,Chennai,Consumer,8644.19,3129.32,2,Card,Standard
+ORD01793,15-08-2025,Office Supplies,Tape,North,Jaipur,Corporate,4042.52,1941.73,3,Cash,Standard
+ORD01794,30-08-2024,Furniture,Sofa,East,Kolkata,Corporate,6524.28,2519.0,1,Cash,First Class
+ORD01795,26-05-2025,Furniture,Table,South,Hyderabad,Home Office,8059.31,1039.06,8,UPI,Standard
+ORD01796,03-07-2025,Technology,Monitor,East,Kolkata,Consumer,9622.03,1431.06,10,Cash,First Class
+ORD01797,04-12-2025,Technology,Printer,South,Bengaluru,Home Office,8630.54,3141.04,8,Card,Standard
+ORD01798,22-11-2024,Furniture,Bookcase,West,Mumbai,Corporate,12736.33,5465.33,11,Cash,Second Class
+ORD01799,11-07-2025,Technology,Webcam,South,Chennai,Home Office,441.49,82.01,10,UPI,Second Class
+ORD01800,29-08-2024,Furniture,Table,South,Hyderabad,Corporate,10531.66,3569.56,8,UPI,Standard
+ORD01801,03-07-2024,Technology,Scanner,East,Patna,Consumer,8155.25,3802.46,3,UPI,Second Class
+ORD01802,09-12-2024,Furniture,Desk,East,Patna,Home Office,10213.33,2412.16,1,Card,Standard
+ORD01803,27-06-2024,Office Supplies,File Folder,South,Chennai,Consumer,2340.07,1101.83,11,UPI,Standard
+ORD01804,27-08-2025,Furniture,Dining Table,South,Hyderabad,Home Office,11348.95,1339.67,9,UPI,Second Class
+ORD01805,08-02-2024,Technology,Phone,North,Chandigarh,Corporate,13034.36,1548.03,3,Cash,First Class
+ORD01806,25-10-2024,Office Supplies,Stapler,South,Chennai,Home Office,9013.52,2013.96,9,Cash,Second Class
+ORD01807,12-07-2025,Office Supplies,Envelope,East,Ranchi,Home Office,1351.81,488.39,11,Card,Standard
+ORD01808,15-02-2025,Office Supplies,Calculator,East,Patna,Corporate,13862.38,5626.57,9,Card,Second Class
+ORD01809,20-03-2024,Technology,Router,West,Mumbai,Home Office,14015.17,4473.61,7,Cash,First Class
+ORD01810,30-09-2025,Office Supplies,Calculator,South,Chennai,Home Office,8029.74,2779.98,3,Card,First Class
+ORD01811,09-02-2024,Furniture,Desk,West,Pune,Home Office,7790.14,3283.84,12,UPI,Second Class
+ORD01812,12-01-2025,Office Supplies,Tape,East,Patna,Consumer,9688.89,2200.0,4,UPI,Second Class
+ORD01813,05-08-2025,Technology,Scanner,South,Hyderabad,Consumer,10942.56,4018.65,8,Cash,First Class
+ORD01814,01-10-2024,Technology,Keyboard,North,Chandigarh,Corporate,2721.02,548.04,6,Cash,First Class
+ORD01815,28-10-2024,Furniture,Stool,South,Bengaluru,Consumer,2191.28,371.23,10,UPI,Standard
+ORD01816,13-07-2025,Office Supplies,Paper,North,Jaipur,Home Office,12471.59,5127.33,4,Cash,Second Class
+ORD01817,29-06-2025,Furniture,Desk,North,Delhi,Corporate,10298.59,1375.9,3,UPI,Second Class
+ORD01818,14-08-2024,Technology,Scanner,South,Bengaluru,Home Office,14532.56,6267.27,10,Cash,Second Class
+ORD01819,18-04-2024,Office Supplies,Clipboard,North,Delhi,Home Office,3430.95,354.86,9,UPI,Second Class
+ORD01820,26-07-2025,Furniture,Cabinet,East,Ranchi,Corporate,7395.52,2920.2,7,Cash,First Class
+ORD01821,30-09-2025,Furniture,Stool,North,Jaipur,Consumer,3440.68,1453.12,11,UPI,First Class
+ORD01822,18-06-2025,Office Supplies,Pen,East,Patna,Home Office,9025.12,3917.57,4,Card,First Class
+ORD01823,31-03-2024,Technology,Printer,East,Kolkata,Corporate,12594.59,5238.41,5,Card,Second Class
+ORD01824,26-09-2025,Technology,Scanner,North,Delhi,Consumer,1697.61,353.83,6,Card,Second Class
+ORD01825,16-02-2024,Office Supplies,Tape,East,Kolkata,Consumer,12002.18,3853.53,6,UPI,Second Class
+ORD01826,27-01-2025,Technology,Monitor,North,Delhi,Home Office,624.36,223.81,8,UPI,Standard
+ORD01827,04-05-2025,Office Supplies,Clipboard,South,Chennai,Consumer,996.12,206.2,3,Card,Second Class
+ORD01828,24-07-2025,Technology,Mouse,North,Jaipur,Corporate,2525.56,1124.53,6,Card,Standard
+ORD01829,21-05-2024,Furniture,Dining Table,South,Hyderabad,Corporate,8129.83,3155.88,3,UPI,Second Class
+ORD01830,07-01-2025,Office Supplies,Envelope,North,Chandigarh,Corporate,9519.37,1969.03,7,UPI,First Class
+ORD01831,10-12-2025,Furniture,Desk,West,Pune,Corporate,14374.28,1952.1,2,Card,Standard
+ORD01832,23-08-2024,Technology,Laptop,East,Kolkata,Home Office,2423.55,914.32,11,UPI,Standard
+ORD01833,29-11-2024,Technology,Mouse,West,Ahmedabad,Corporate,13172.84,1933.33,2,Cash,Standard
+ORD01834,11-03-2025,Technology,Scanner,North,Jaipur,Home Office,603.46,252.47,11,UPI,Standard
+ORD01835,27-01-2025,Office Supplies,Pen,North,Jaipur,Corporate,4337.01,1266.74,10,UPI,First Class
+ORD01836,09-03-2025,Office Supplies,Calculator,West,Pune,Corporate,14450.12,3234.74,4,UPI,Second Class
+ORD01837,21-12-2025,Office Supplies,File Folder,South,Bengaluru,Consumer,11228.81,5031.69,9,Card,Second Class
+ORD01838,16-05-2024,Technology,Monitor,West,Mumbai,Consumer,10642.73,1882.79,2,Cash,Standard
+ORD01839,01-03-2024,Technology,Webcam,West,Ahmedabad,Corporate,205.56,77.71,2,UPI,Standard
+ORD01840,20-07-2025,Technology,Router,West,Pune,Corporate,4009.62,1747.95,12,Card,Standard
+ORD01841,30-06-2024,Office Supplies,Paper,South,Hyderabad,Consumer,7828.35,3641.46,8,Card,Second Class
+ORD01842,10-05-2025,Furniture,Cabinet,North,Chandigarh,Consumer,14602.11,4018.26,5,Card,Standard
+ORD01843,09-04-2025,Office Supplies,Notebook,North,Delhi,Corporate,9317.31,2754.46,11,UPI,First Class
+ORD01844,03-05-2024,Technology,Monitor,South,Bengaluru,Home Office,8285.67,3540.79,8,Card,Standard
+ORD01845,01-08-2025,Technology,Tablet,West,Mumbai,Home Office,6699.18,1427.74,4,UPI,Standard
+ORD01846,07-08-2024,Technology,Scanner,West,Mumbai,Home Office,2412.36,284.47,10,Card,Standard
+ORD01847,29-08-2024,Technology,Phone,North,Chandigarh,Home Office,12822.63,6024.77,5,UPI,Standard
+ORD01848,07-07-2025,Technology,Keyboard,North,Chandigarh,Consumer,5519.02,631.04,10,Card,First Class
+ORD01849,19-05-2025,Furniture,Sofa,South,Bengaluru,Consumer,7387.64,1788.97,12,Cash,Second Class
+ORD01850,25-05-2025,Furniture,Bookcase,East,Ranchi,Home Office,5056.1,777.76,10,UPI,First Class
+ORD01851,03-01-2024,Technology,Keyboard,South,Chennai,Consumer,12390.55,1929.88,8,UPI,Standard
+ORD01852,24-04-2025,Furniture,Table,West,Mumbai,Home Office,5033.53,1174.38,10,Card,First Class
+ORD01853,25-07-2025,Technology,Mouse,South,Chennai,Home Office,13441.2,4963.15,10,Cash,Standard
+ORD01854,25-02-2024,Technology,Laptop,East,Kolkata,Home Office,11919.18,4066.2,12,Cash,Standard
+ORD01855,21-04-2025,Technology,Laptop,North,Chandigarh,Home Office,7385.29,1297.35,11,UPI,First Class
+ORD01856,16-01-2025,Office Supplies,Calculator,North,Chandigarh,Home Office,3237.73,660.52,12,UPI,Second Class
+ORD01857,25-07-2024,Technology,Mouse,South,Bengaluru,Consumer,12000.51,1571.84,1,Card,Second Class
+ORD01858,16-04-2025,Technology,Phone,East,Ranchi,Consumer,12842.27,3473.31,2,Card,Standard
+ORD01859,23-08-2025,Technology,Webcam,East,Kolkata,Home Office,11706.28,2842.7,3,Card,First Class
+ORD01860,07-06-2025,Technology,Monitor,North,Delhi,Consumer,7221.73,1722.37,12,Cash,First Class
+ORD01861,05-04-2024,Technology,Laptop,South,Hyderabad,Home Office,1331.45,299.96,8,Cash,Standard
+ORD01862,04-12-2025,Furniture,Chair,West,Ahmedabad,Home Office,2361.63,985.04,2,Card,Second Class
+ORD01863,28-04-2024,Furniture,Desk,East,Kolkata,Consumer,9126.98,1839.92,2,Card,Second Class
+ORD01864,19-05-2024,Technology,Keyboard,West,Mumbai,Home Office,1902.26,402.01,8,Card,First Class
+ORD01865,07-08-2024,Office Supplies,Tape,South,Bengaluru,Consumer,3049.47,764.84,12,Card,First Class
+ORD01866,11-04-2025,Technology,Phone,South,Hyderabad,Home Office,3205.19,1585.4,3,UPI,Second Class
+ORD01867,25-07-2025,Office Supplies,Pen,West,Pune,Home Office,2724.44,1264.03,1,Card,First Class
+ORD01868,02-06-2024,Office Supplies,Paper,North,Delhi,Home Office,8688.8,3209.16,3,Card,Second Class
+ORD01869,24-01-2025,Technology,Laptop,West,Ahmedabad,Consumer,12718.41,1299.48,6,UPI,First Class
+ORD01870,12-12-2025,Office Supplies,Notebook,West,Ahmedabad,Home Office,10037.56,2625.01,3,Card,Standard
+ORD01871,16-07-2025,Technology,Mouse,South,Bengaluru,Corporate,2214.0,938.07,6,UPI,Second Class
+ORD01872,08-06-2024,Furniture,Sofa,West,Mumbai,Consumer,12710.5,5036.63,2,Cash,Second Class
+ORD01873,21-05-2025,Technology,Phone,East,Patna,Corporate,9252.34,2852.27,9,Cash,Standard
+ORD01874,12-03-2025,Office Supplies,Clipboard,East,Patna,Home Office,10810.73,1236.77,7,Cash,Second Class
+ORD01875,16-12-2024,Technology,Keyboard,West,Pune,Corporate,8012.6,977.05,2,Card,Standard
+ORD01876,01-03-2024,Office Supplies,Notebook,West,Ahmedabad,Consumer,10683.94,4122.05,4,Cash,First Class
+ORD01877,09-03-2025,Furniture,Bed,South,Chennai,Corporate,13721.68,3348.98,6,UPI,Standard
+ORD01878,14-09-2024,Furniture,Stool,North,Jaipur,Corporate,4347.15,706.84,4,Cash,Standard
+ORD01879,10-06-2025,Furniture,Stool,South,Bengaluru,Consumer,1747.35,485.8,2,Cash,Standard
+ORD01880,15-05-2025,Technology,Phone,West,Mumbai,Consumer,6794.95,2646.85,2,Card,First Class
+ORD01881,03-04-2025,Technology,Router,East,Ranchi,Consumer,1551.68,324.76,6,Cash,First Class
+ORD01882,13-02-2024,Technology,Monitor,North,Chandigarh,Corporate,1005.96,469.0,9,Card,Standard
+ORD01883,21-10-2024,Technology,Laptop,South,Chennai,Corporate,3514.92,1645.39,1,UPI,Second Class
+ORD01884,18-01-2024,Furniture,Sofa,West,Pune,Home Office,2707.21,591.18,1,Card,Standard
+ORD01885,23-05-2025,Furniture,Wardrobe,North,Jaipur,Consumer,6446.04,2115.63,5,Cash,Standard
+ORD01886,13-09-2025,Office Supplies,Notebook,North,Delhi,Corporate,14996.41,2677.44,4,Cash,Second Class
+ORD01887,06-03-2024,Furniture,Bed,South,Hyderabad,Home Office,12365.58,5792.37,10,Cash,Standard
+ORD01888,11-03-2025,Office Supplies,Calculator,East,Kolkata,Consumer,957.96,377.05,7,Card,Second Class
+ORD01889,12-05-2025,Office Supplies,Clipboard,East,Kolkata,Home Office,11947.04,5731.82,10,Card,Standard
+ORD01890,19-07-2025,Furniture,Chair,East,Ranchi,Consumer,9861.04,2620.81,9,UPI,First Class
+ORD01891,20-11-2024,Office Supplies,File Folder,East,Patna,Consumer,3814.43,385.28,2,Cash,Second Class
+ORD01892,08-02-2025,Office Supplies,Clipboard,East,Ranchi,Home Office,4534.67,761.59,8,UPI,Second Class
+ORD01893,28-02-2025,Office Supplies,Stapler,East,Kolkata,Corporate,7002.39,2271.53,2,UPI,First Class
+ORD01894,09-08-2024,Office Supplies,File Folder,East,Patna,Corporate,13630.33,1605.91,3,Card,Standard
+ORD01895,23-03-2025,Furniture,Stool,North,Delhi,Consumer,3576.15,1538.9,6,Cash,First Class
+ORD01896,01-04-2025,Office Supplies,Tape,North,Chandigarh,Consumer,8570.09,3894.46,10,Cash,First Class
+ORD01897,11-06-2025,Furniture,Desk,South,Chennai,Corporate,2179.54,902.9,1,UPI,Standard
+ORD01898,29-01-2024,Technology,Monitor,South,Bengaluru,Home Office,12631.31,2977.17,11,UPI,First Class
+ORD01899,08-08-2025,Furniture,Table,East,Kolkata,Home Office,5603.72,1228.75,10,UPI,First Class
+ORD01900,04-07-2025,Office Supplies,Calculator,West,Mumbai,Home Office,1344.16,433.11,1,UPI,First Class
+ORD01901,07-11-2024,Furniture,Wardrobe,East,Kolkata,Home Office,14560.57,1874.96,5,Cash,Standard
+ORD01902,26-03-2025,Technology,Tablet,North,Chandigarh,Home Office,7745.87,1000.45,10,Card,Second Class
+ORD01903,04-03-2025,Technology,Router,West,Mumbai,Corporate,12196.87,4832.4,1,Card,Second Class
+ORD01904,16-02-2025,Office Supplies,Pen,West,Mumbai,Consumer,5765.72,2686.53,10,UPI,First Class
+ORD01905,06-09-2025,Technology,Keyboard,South,Chennai,Home Office,12275.42,4809.92,3,Card,First Class
+ORD01906,03-05-2025,Office Supplies,Paper,South,Chennai,Home Office,11307.13,3036.66,11,UPI,Standard
+ORD01907,17-08-2025,Furniture,Chair,North,Delhi,Corporate,10729.39,4254.63,2,Cash,Second Class
+ORD01908,21-11-2025,Furniture,Chair,South,Chennai,Home Office,9670.67,4150.54,5,UPI,First Class
+ORD01909,05-11-2025,Technology,Scanner,South,Hyderabad,Home Office,1694.43,216.2,10,UPI,Second Class
+ORD01910,16-09-2025,Technology,Printer,East,Ranchi,Corporate,13900.78,3046.99,5,Card,First Class
+ORD01911,07-03-2024,Technology,Printer,South,Bengaluru,Corporate,4058.11,1198.44,3,Cash,Standard
+ORD01912,16-08-2025,Office Supplies,Envelope,East,Patna,Consumer,2220.86,238.76,6,UPI,Second Class
+ORD01913,29-09-2024,Furniture,Wardrobe,West,Mumbai,Home Office,7587.74,2052.12,4,Card,First Class
+ORD01914,08-02-2025,Office Supplies,Tape,West,Ahmedabad,Corporate,712.21,231.92,5,Cash,First Class
+ORD01915,03-11-2024,Furniture,Dining Table,East,Patna,Consumer,428.62,71.49,2,Cash,Standard
+ORD01916,28-07-2024,Office Supplies,Stapler,North,Chandigarh,Home Office,11356.82,2954.18,3,Card,Standard
+ORD01917,11-09-2024,Technology,Mouse,South,Chennai,Consumer,6173.72,3085.81,3,Card,Second Class
+ORD01918,18-06-2024,Office Supplies,Tape,East,Patna,Corporate,5053.52,848.87,1,Card,Second Class
+ORD01919,02-02-2024,Furniture,Desk,North,Delhi,Consumer,9282.57,3048.7,11,UPI,Second Class
+ORD01920,10-05-2025,Furniture,Chair,South,Hyderabad,Home Office,12692.41,3959.8,12,Cash,First Class
+ORD01921,14-02-2025,Technology,Printer,East,Ranchi,Corporate,8161.52,1117.95,1,UPI,Standard
+ORD01922,19-08-2024,Technology,Printer,East,Patna,Corporate,4135.96,1212.71,2,UPI,Standard
+ORD01923,11-09-2024,Furniture,Bed,North,Chandigarh,Home Office,6390.56,1500.07,10,UPI,Second Class
+ORD01924,06-12-2025,Office Supplies,Clipboard,South,Hyderabad,Consumer,13961.62,4852.15,5,Card,Second Class
+ORD01925,05-09-2025,Office Supplies,File Folder,North,Chandigarh,Home Office,834.58,375.86,3,Cash,Standard
+ORD01926,15-02-2024,Office Supplies,Calculator,North,Delhi,Corporate,10485.16,3642.59,12,Cash,Standard
+ORD01927,04-07-2025,Furniture,Table,South,Chennai,Home Office,10950.14,4480.49,10,Card,Standard
+ORD01928,11-06-2025,Furniture,Cabinet,West,Pune,Home Office,14640.38,3527.64,2,Card,Second Class
+ORD01929,02-11-2025,Furniture,Dining Table,East,Patna,Home Office,7334.07,3522.84,10,UPI,Second Class
+ORD01930,29-11-2025,Technology,Printer,North,Delhi,Corporate,799.68,105.4,7,UPI,First Class
+ORD01931,25-09-2024,Office Supplies,Marker,South,Hyderabad,Consumer,6215.86,2295.21,7,Cash,Second Class
+ORD01932,07-08-2025,Furniture,Bed,North,Jaipur,Corporate,11368.37,4138.47,1,Card,Second Class
+ORD01933,21-09-2024,Technology,Mouse,East,Patna,Corporate,2049.75,322.19,6,Card,Standard
+ORD01934,09-10-2025,Office Supplies,Paper,South,Hyderabad,Corporate,10538.92,5041.01,7,UPI,First Class
+ORD01935,10-07-2024,Furniture,Bookcase,East,Kolkata,Consumer,10452.41,2402.94,3,Cash,Standard
+ORD01936,30-04-2025,Furniture,Desk,South,Hyderabad,Corporate,14468.58,4465.79,11,Card,Standard
+ORD01937,27-12-2025,Furniture,Dining Table,East,Patna,Consumer,513.46,240.49,5,Cash,Second Class
+ORD01938,16-01-2024,Office Supplies,File Folder,South,Bengaluru,Consumer,191.18,26.43,9,Card,First Class
+ORD01939,22-03-2024,Office Supplies,Marker,South,Chennai,Consumer,7468.56,2064.82,4,UPI,First Class
+ORD01940,26-09-2024,Furniture,Stool,East,Patna,Consumer,6747.12,690.32,7,UPI,Second Class
+ORD01941,05-05-2025,Technology,Keyboard,East,Kolkata,Corporate,896.72,258.7,4,Cash,Second Class
+ORD01942,21-06-2024,Furniture,Dining Table,South,Chennai,Corporate,816.6,227.31,11,Card,First Class
+ORD01943,30-05-2025,Technology,Printer,West,Mumbai,Corporate,10109.06,2245.36,4,Card,Second Class
+ORD01944,11-01-2025,Furniture,Chair,East,Ranchi,Corporate,14174.13,5644.34,11,UPI,Second Class
+ORD01945,31-12-2025,Furniture,Desk,West,Mumbai,Corporate,1759.91,215.09,3,Card,First Class
+ORD01946,05-09-2024,Office Supplies,Calculator,East,Patna,Home Office,6631.99,1263.91,4,Card,First Class
+ORD01947,05-07-2025,Office Supplies,Paper,South,Bengaluru,Corporate,557.51,85.27,9,UPI,Standard
+ORD01948,13-09-2025,Technology,Tablet,North,Chandigarh,Corporate,287.97,81.45,2,Cash,Standard
+ORD01949,28-11-2024,Furniture,Cabinet,West,Mumbai,Home Office,5860.53,599.34,4,UPI,First Class
+ORD01950,06-02-2024,Technology,Printer,West,Pune,Home Office,12731.78,1878.72,1,UPI,First Class
+ORD01951,20-10-2024,Technology,Router,East,Ranchi,Home Office,13101.55,4242.06,9,Cash,Second Class
+ORD01952,24-09-2024,Furniture,Desk,North,Jaipur,Corporate,3890.46,902.55,6,Card,Standard
+ORD01953,06-04-2025,Office Supplies,Stapler,North,Chandigarh,Home Office,1082.77,280.32,4,UPI,Standard
+ORD01954,29-05-2025,Technology,Scanner,West,Ahmedabad,Home Office,8976.77,3960.25,8,UPI,Second Class
+ORD01955,05-09-2025,Office Supplies,Marker,South,Chennai,Consumer,7962.64,1508.41,12,Card,Second Class
+ORD01956,20-05-2024,Furniture,Dining Table,West,Pune,Corporate,1659.35,272.3,11,Card,Standard
+ORD01957,24-07-2025,Technology,Monitor,South,Chennai,Home Office,3864.24,1518.18,4,Cash,First Class
+ORD01958,23-10-2025,Furniture,Desk,West,Mumbai,Home Office,8563.4,3928.19,2,UPI,Second Class
+ORD01959,20-02-2024,Technology,Phone,West,Ahmedabad,Home Office,3230.34,1392.4,9,UPI,First Class
+ORD01960,23-08-2024,Technology,Keyboard,West,Mumbai,Consumer,767.25,347.73,3,Cash,Standard
+ORD01961,04-06-2025,Technology,Router,South,Hyderabad,Home Office,6566.16,2982.05,1,UPI,First Class
+ORD01962,12-07-2024,Office Supplies,Calculator,South,Bengaluru,Corporate,266.94,124.54,5,Card,Standard
+ORD01963,18-10-2025,Furniture,Chair,West,Ahmedabad,Consumer,4411.51,1642.27,4,UPI,First Class
+ORD01964,18-10-2025,Technology,Tablet,North,Jaipur,Consumer,11767.27,2276.1,9,Cash,Second Class
+ORD01965,18-01-2024,Furniture,Bed,North,Chandigarh,Corporate,11872.57,5770.69,4,Card,Standard
+ORD01966,17-03-2024,Technology,Scanner,North,Jaipur,Corporate,14292.2,3782.71,8,Cash,First Class
+ORD01967,14-01-2024,Technology,Phone,South,Chennai,Home Office,5910.02,2319.87,2,Card,Second Class
+ORD01968,15-10-2024,Furniture,Table,East,Ranchi,Consumer,12626.78,1297.44,4,Card,First Class
+ORD01969,25-09-2025,Furniture,Table,South,Chennai,Corporate,12287.38,1640.08,5,Cash,First Class
+ORD01970,26-07-2024,Office Supplies,Notebook,North,Chandigarh,Corporate,11427.11,3748.57,9,UPI,Standard
+ORD01971,24-06-2025,Furniture,Wardrobe,South,Bengaluru,Consumer,5887.37,1862.5,1,UPI,Second Class
+ORD01972,11-05-2025,Office Supplies,Tape,East,Patna,Home Office,7984.17,1813.59,11,Cash,Second Class
+ORD01973,10-04-2025,Technology,Scanner,South,Bengaluru,Corporate,5509.02,894.9,10,Cash,First Class
+ORD01974,02-01-2025,Office Supplies,Stapler,West,Mumbai,Corporate,14154.69,6326.01,12,UPI,First Class
+ORD01975,06-01-2024,Office Supplies,Tape,West,Pune,Home Office,318.92,34.73,9,Card,Standard
+ORD01976,16-04-2025,Technology,Tablet,North,Jaipur,Corporate,7706.4,858.45,2,Card,Second Class
+ORD01977,08-04-2024,Office Supplies,Pen,West,Pune,Home Office,4522.29,1171.95,2,UPI,First Class
+ORD01978,22-03-2025,Office Supplies,Paper,North,Delhi,Corporate,9167.42,2412.06,3,Cash,Standard
+ORD01979,25-12-2025,Technology,Webcam,South,Hyderabad,Corporate,7732.18,3635.83,1,UPI,First Class
+ORD01980,16-01-2025,Furniture,Sofa,West,Mumbai,Corporate,12367.28,4468.98,5,Cash,Second Class
+ORD01981,23-05-2025,Furniture,Wardrobe,West,Mumbai,Consumer,12689.34,5626.27,6,UPI,First Class
+ORD01982,23-02-2025,Technology,Laptop,East,Ranchi,Corporate,6049.55,785.62,6,Cash,Second Class
+ORD01983,30-05-2025,Technology,Mouse,West,Pune,Consumer,12729.51,3971.59,3,UPI,First Class
+ORD01984,06-07-2024,Furniture,Sofa,East,Kolkata,Consumer,1425.5,416.15,9,UPI,Second Class
+ORD01985,09-07-2025,Office Supplies,Calculator,West,Mumbai,Corporate,2130.12,707.47,7,Cash,Second Class
+ORD01986,03-04-2024,Technology,Laptop,North,Chandigarh,Consumer,9658.06,1919.8,1,UPI,Second Class
+ORD01987,29-03-2024,Technology,Webcam,West,Pune,Corporate,13300.04,6069.04,11,Cash,Second Class
+ORD01988,24-02-2024,Technology,Laptop,North,Delhi,Home Office,14210.36,2204.34,8,Cash,Standard
+ORD01989,16-01-2024,Technology,Laptop,South,Bengaluru,Consumer,12163.96,3193.53,11,Card,Second Class
+ORD01990,23-10-2025,Office Supplies,Pen,North,Chandigarh,Consumer,10699.51,2357.63,4,UPI,First Class
+ORD01991,28-04-2025,Furniture,Bed,West,Pune,Consumer,5234.75,1371.13,5,Card,First Class
+ORD01992,25-03-2024,Technology,Webcam,West,Pune,Consumer,3112.55,1169.25,9,UPI,Standard
+ORD01993,17-09-2025,Technology,Printer,North,Delhi,Corporate,2390.56,454.51,11,Cash,First Class
+ORD01994,03-01-2025,Technology,Monitor,South,Hyderabad,Corporate,3278.7,483.09,12,Card,First Class
+ORD01995,12-07-2025,Technology,Scanner,West,Pune,Corporate,7996.1,2700.66,5,Cash,First Class
+ORD01996,02-11-2024,Furniture,Stool,West,Ahmedabad,Home Office,8264.51,860.41,5,UPI,Standard
+ORD01997,01-11-2024,Office Supplies,File Folder,West,Pune,Corporate,12023.01,4171.38,11,Cash,First Class
+ORD01998,22-12-2025,Technology,Scanner,North,Delhi,Consumer,6738.19,2171.49,5,Card,Second Class
+ORD01999,29-07-2024,Furniture,Dining Table,North,Jaipur,Home Office,1292.92,149.5,3,Cash,First Class
+ORD02000,19-04-2024,Technology,Webcam,East,Ranchi,Consumer,14060.07,1955.4,6,Card,First Class
